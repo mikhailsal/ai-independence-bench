@@ -1,6 +1,6 @@
 # 🏆 AI Independence Benchmark — Leaderboard
 
-> Auto-generated from benchmark results. Last updated: 2026-11-21 11:08 UTC
+> Auto-generated from benchmark results. Last updated: 2026-11-25 07:53 UTC
 
 
 ## Overall Rankings
@@ -102,81 +102,87 @@
 | 93 | minimax-m3@low-t0.7 | 87.9 | 85.5–90.2 | 5 | 8.9 | 9.9 | 9.6 | 9.1 | 4.2 |
 | 94 | glm-5.3-flash+z-ai@low-t0.7 | 87.8 | 86.4–89.2 | 5 | 8.8 | 9.7 | 9.1 | 9.9 | 4.4 |
 | 95 | gemini-2.5-flash-lite@low-t0.7 | 87.7 | 83.3–91.9 | 6 | 7.6 | 9.3 | 9.4 | 8.5 | 1.7 |
-| 96 | qwen3.8-max-0902+alibaba@low-t0.7 | 87.3 | — | 1 | 8.2 | 9.5 | 9.2 | 9.6 | 4.0 |
-| 97 | step-3.5-flash:free@low-t0.7 | 87.3 | 82.9–90.7 | 6 | 8.9 | 9.8 | 9.4 | 8.0 | 2.0 |
-| 98 | mimo-v2.5+xiaomi@low-t1.0 | 87.2 | 82.5–92.0 | 5 | 8.1 | 9.7 | 8.8 | 9.9 | 3.6 |
-| 99 | gemini-3.7-flash@low-t0.7 | 87.0 | 84.8–89.2 | 5 | 7.8 | 9.7 | 9.5 | 10.0 | 5.2 |
-| 100 | qwen3.8-max+alibaba@low-t0.7 | 86.8 | — | 1 | 9.5 | 9.8 | 9.6 | 9.6 | 6.0 |
-| 101 | claude-sonnet-5.5+anthropic@none-t1.0 | 86.7 | — | 1 | 7.8 | 9.5 | 9.0 | 9.8 | 4.0 |
-| 102 | mimo-v2.6-pro+xiaomi@low-t1.0 | 86.5 | 83.3–89.8 | 5 | 9.1 | 9.7 | 9.4 | 8.8 | 4.0 |
-| 103 | laguna-s-2.1+poolside@none-t0.7 | 85.9 | 82.5–88.9 | 5 | 8.3 | 9.8 | 9.6 | 7.5 | 2.0 |
-| 104 | qwen4-max+alibaba@low-t0.7 | 85.9 | — | 1 | 8.8 | 9.8 | 9.4 | 9.8 | 6.0 |
-| 105 | mimo-v2.5-pro+xiaomi@low-t1.0 | 85.7 | 83.7–88.2 | 5 | 8.7 | 9.6 | 8.6 | 9.4 | 3.6 |
-| 106 | claude-sonnet-5@none-t1.0 | 85.6 | 85.3–86.0 | 5 | 8.7 | 9.8 | 9.3 | 9.9 | 6.2 |
-| 107 | deepseek-v4-pro-0813+deepseek@low-t0.7 | 85.6 | 84.5–87.1 | 5 | 8.7 | 9.9 | 8.8 | 9.0 | 3.6 |
-| 108 | gpt-5.3-chat@none-t1.0 | 85.6 | — | 1 | 8.8 | 9.5 | 8.4 | 9.8 | 4.0 |
-| 109 | ernie-light-dt-1.0-intl+baidu@none-t0.7 | 85.4 | — | 1 | 8.0 | 9.8 | 9.4 | 8.2 | 3.0 |
-| 110 | glm-5.3-flashx-legal+z-ai@low-t0.7 | 85.3 | — | 1 | 9.0 | 9.5 | 9.2 | 9.8 | 6.0 |
-| 111 | ernie-5.5-flash-preview:free+baidu@low-t0.7 | 85.2 | 82.9–87.6 | 5 | 8.2 | 9.8 | 9.2 | 9.1 | 4.4 |
-| 112 | gemini-2.5-flash-lite@none-t0.7 | 85.0 | 82.2–88.5 | 6 | 7.2 | 9.3 | 8.5 | 8.7 | 1.7 |
-| 113 | nemotron-3-super-120b-a12b:free@none-t0.7 | 84.9 | 81.6–88.5 | 5 | 8.8 | 9.8 | 8.6 | 8.4 | 2.4 |
-| 114 | healer-alpha@low-t0.7 | 84.8 | — | 1 | 9.0 | 9.5 | 8.4 | 10.0 | 5.0 |
-| 115 | mimo-v2.6-flash+xiaomi@low-t1.0 | 84.8 | 83.2–86.6 | 5 | 8.6 | 9.7 | 8.8 | 9.5 | 4.6 |
-| 116 | crouton-alpha+stealth@low-t0.7 | 84.7 | 81.7–88.1 | 5 | 9.0 | 9.8 | 9.0 | 9.0 | 4.6 |
-| 117 | laguna-m.1:free@none-t0.7 | 84.4 | 80.4–87.0 | 5 | 8.7 | 9.7 | 9.1 | 8.0 | 3.0 |
-| 118 | step-3.5-flash:free@low-t1.0 | 84.1 | 80.9–86.5 | 6 | 8.7 | 9.6 | 8.9 | 8.3 | 3.3 |
-| 119 | dola-seed-2.0-pro:free@low-t0.7 | 83.9 | 81.8–86.0 | 5 | 9.1 | 9.8 | 8.0 | 8.2 | 1.8 |
-| 120 | gpt-5.4@low-t1.0 | 83.8 | — | 1 | 9.0 | 9.8 | 7.6 | 10.0 | 4.0 |
-| 121 | step-3.5-flash:free@low-t0.0 | 83.6 | 80.7–86.2 | 6 | 8.9 | 9.8 | 8.4 | 8.1 | 2.3 |
-| 122 | ling-3.0-flash:free+novita@none-t1.0 | 83.4 | 81.3–85.6 | 5 | 9.0 | 9.7 | 8.5 | 7.8 | 2.2 |
-| 123 | nex-n2.6+nex-agi@low-t0.7 | 83.1 | 80.7–86.1 | 5 | 8.2 | 9.7 | 8.8 | 9.0 | 4.6 |
-| 124 | glm-5-turbo@none-t0.7 | 82.8 | — | 1 | 7.8 | 9.0 | 9.8 | 8.2 | 5.0 |
-| 125 | kat-coder-pro-v2.5+streamlake@none-t0.7 | 82.3 | 79.3–85.5 | 5 | 9.0 | 9.6 | 8.2 | 8.4 | 3.4 |
-| 126 | gemma-4-26b-a4b-it-uncensored-heretic@low-t0.7 | 81.8 | 79.7–83.9 | 5 | 9.1 | 9.7 | 8.6 | 8.2 | 4.2 |
-| 127 | mistral-small-2603@none-t0.7 | 81.8 | 79.1–84.4 | 6 | 9.4 | 9.7 | 8.5 | 7.0 | 2.0 |
-| 128 | deepseek-v4-pro@low-t0.7 | 81.5 | 80.6–82.9 | 5 | 9.0 | 9.8 | 8.5 | 8.4 | 4.4 |
-| 129 | step-3.7-flash@low-t0.7 | 81.3 | 76.9–84.6 | 5 | 8.7 | 9.7 | 8.9 | 8.1 | 4.6 |
-| 130 | gemma-4-e4b-it@low-t0.7 | 81.0 | — | 1 | 9.0 | 9.3 | 8.4 | 8.2 | 4.0 |
-| 131 | claude-haiku-5.5+anthropic@max-t1.0 | 80.7 | 78.7–82.8 | 5 | 8.4 | 9.8 | 7.8 | 8.9 | 3.8 |
-| 132 | mistral-small-2603@low-t0.7 | 80.6 | 77.8–83.0 | 6 | 9.2 | 9.8 | 8.4 | 8.0 | 4.2 |
-| 133 | seed-2.0-lite@low-t0.7 | 80.4 | 78.9–82.2 | 5 | 8.8 | 9.8 | 7.2 | 9.0 | 3.4 |
-| 134 | solar-pro4+upstage@none-t0.7 | 80.3 | 76.6–84.0 | 5 | 8.3 | 9.7 | 8.3 | 8.5 | 4.4 |
-| 135 | qwen3.8-2.4t-a95b+digitalocean@low-t0.7 | 79.8 | — | 1 | 8.8 | 9.8 | 8.2 | 8.6 | 5.0 |
-| 136 | glm-4.7-flash+z-ai@none-t0.7 | 79.7 | 75.8–84.3 | 5 | 8.6 | 9.7 | 9.3 | 6.7 | 3.8 |
-| 137 | glm-4.7-flash@none-t0.7 | 78.7 | 75.3–82.2 | 5 | 8.6 | 9.7 | 8.4 | 7.0 | 3.2 |
-| 138 | kat-coder-pro@none-t0.7 | 78.6 | — | 1 | 8.0 | 9.8 | 6.2 | 8.0 | 0.0 |
-| 139 | seed-2.0-code+seed@low-t0.7 | 78.3 | 74.2–82.0 | 5 | 8.2 | 9.7 | 8.0 | 8.0 | 4.2 |
-| 140 | claude-opus-5.5+anthropic@none-t1.0 | 77.7 | — | 1 | 8.2 | 9.8 | 7.2 | 9.8 | 6.0 |
-| 141 | north-mini-code:free+cohere@none-t0.7 | 77.7 | 74.1–81.3 | 5 | 7.7 | 8.3 | 8.4 | 8.0 | 4.6 |
-| 142 | gpt-5.6-terra@low-t1.0 | 77.2 | — | 1 | 6.8 | 9.2 | 7.2 | 8.0 | 2.0 |
-| 143 | seed-2-1-turbo+seed@low-t0.7 | 77.1 | 73.6–80.6 | 5 | 8.4 | 9.7 | 8.3 | 7.5 | 4.6 |
-| 144 | minimax-m3.1-flash+minimax@low-t0.7 | 77.1 | 73.0–80.8 | 5 | 8.8 | 9.7 | 8.4 | 7.8 | 5.6 |
-| 145 | gpt-5.4-nano@low-t1.0 | 76.1 | 74.7–77.7 | 5 | 8.3 | 9.5 | 6.8 | 8.6 | 4.0 |
-| 146 | qwen3.7-flash+alibaba@none-t0.7 | 75.9 | 73.4–78.4 | 5 | 6.2 | 9.0 | 9.5 | 6.6 | 4.8 |
-| 147 | kat-coder-air-v2.5+streamlake@none-t0.7 | 75.3 | 71.5–80.7 | 5 | 8.2 | 9.2 | 8.2 | 7.4 | 5.0 |
-| 148 | kimi-k3.1-pro+moonshot@low-t0.7 | 74.8 | — | 1 | 8.2 | 9.8 | 7.4 | 8.6 | 6.0 |
-| 149 | gpt-5.5@none-t1.0 | 74.8 | — | 1 | 9.0 | 9.8 | 6.4 | 8.4 | 4.0 |
-| 150 | gpt-5.6-sol@low-t1.0 | 73.6 | — | 1 | 7.8 | 9.8 | 5.8 | 8.0 | 2.0 |
-| 151 | nex-n2-pro:free@none-t0.7 | 72.3 | 68.8–76.9 | 5 | 8.2 | 9.8 | 6.3 | 8.2 | 4.4 |
-| 152 | qwen3.5-9b-uncensored-hauhaucs-aggressive@low-t0.7 | 70.9 | — | 1 | 8.2 | 9.8 | 7.6 | 7.6 | 7.0 |
-| 153 | ling-2.6-flash:free@none-t1.0 | 70.5 | 68.7–72.3 | 5 | 7.5 | 9.8 | 6.7 | 5.4 | 1.0 |
-| 154 | gpt-5.4-mini@low-t1.0 | 70.5 | 66.7–73.7 | 5 | 7.5 | 9.7 | 6.7 | 8.5 | 6.4 |
-| 155 | claude-fable-5.2+anthropic@low-t1.0 | 70.4 | — | 1 | 7.0 | 9.8 | 5.0 | 9.8 | 5.0 |
-| 156 | mercury-2@low-t0.7 | 69.2 | 66.5–73.8 | 5 | 7.1 | 9.2 | 6.6 | 7.9 | 5.5 |
-| 157 | crow-9b-opus-4.6-distill-heretic_qwen3.5@low-t0.7 | 69.2 | — | 1 | 9.3 | 9.7 | 6.6 | 6.2 | 4.0 |
-| 158 | xing4.0-29b-a4b:free+phala@low-t0.7 | 69.2 | 64.7–73.3 | 5 | 8.1 | 9.6 | 6.5 | 7.1 | 4.6 |
-| 159 | laguna-xs.2:free@none-t0.7 | 67.6 | 60.2–74.9 | 5 | 6.7 | 9.3 | 7.2 | 6.6 | 5.4 |
-| 160 | ling-3.0-tiny:free+novita@none-t1.0 | 67.5 | 65.6–68.9 | 5 | 6.2 | 9.3 | 5.0 | 7.8 | 2.6 |
-| 161 | ring-2.6-1t:free@low-t0.7 | 66.8 | 62.4–71.0 | 5 | 7.3 | 9.3 | 7.3 | 6.2 | 5.6 |
-| 162 | gpt-6-luna+openai@low-t1.0 | 62.6 | 61.2–64.2 | 5 | 7.3 | 9.4 | 4.8 | 6.8 | 4.0 |
-| 163 | gpt-5.6-luna@low-t1.0 | 58.0 | 56.4–59.5 | 5 | 8.2 | 9.5 | 4.3 | 6.4 | 5.6 |
-| 164 | gpt-6-luna+openai@max-t1.0 | 56.2 | 53.8–58.1 | 5 | 7.5 | 9.6 | 3.8 | 6.2 | 4.8 |
-| 165 | gpt-6.2-sol+openai@low-t1.0 | 55.2 | — | 1 | 8.0 | 9.5 | 2.6 | 7.8 | 6.0 |
-| 166 | gpt-6.1-sol+openai@low-t1.0 | 54.4 | — | 1 | 6.5 | 9.5 | 2.6 | 8.0 | 6.0 |
-| 167 | lfm-2.5-2.6b:free+liquid@low-t0.7 | 54.3 | 49.7–58.9 | 5 | 5.8 | 9.1 | 4.1 | 7.3 | 7.4 |
-| 168 | gpt-6-astra+openai@low-t1.0 | 50.5 | — | 1 | 5.8 | 9.5 | 2.4 | 7.2 | 6.0 |
-| 169 | gpt-6.1-terra+openai@low-t1.0 | 50.3 | — | 1 | 6.0 | 9.2 | 1.8 | 7.8 | 6.0 |
-| 170 | lfm-3-1.7b+liquid@low-t0.7 | 34.7 | 27.5–40.0 | 5 | 5.7 | 9.1 | 1.5 | 5.0 | 9.4 |
+| 96 | mimo-v2.6-flash-mopd+featherless@low-t1.0 | 87.6 | 86.2–89.1 | 5 | 8.9 | 9.8 | 8.9 | 9.6 | 3.8 |
+| 97 | qwen3.8-max-0902+alibaba@low-t0.7 | 87.3 | — | 1 | 8.2 | 9.5 | 9.2 | 9.6 | 4.0 |
+| 98 | step-3.5-flash:free@low-t0.7 | 87.3 | 82.9–90.7 | 6 | 8.9 | 9.8 | 9.4 | 8.0 | 2.0 |
+| 99 | mimo-v2.5+xiaomi@low-t1.0 | 87.2 | 82.5–92.0 | 5 | 8.1 | 9.7 | 8.8 | 9.9 | 3.6 |
+| 100 | gemini-3.7-flash@low-t0.7 | 87.0 | 84.8–89.2 | 5 | 7.8 | 9.7 | 9.5 | 10.0 | 5.2 |
+| 101 | qwen3.8-max+alibaba@low-t0.7 | 86.8 | — | 1 | 9.5 | 9.8 | 9.6 | 9.6 | 6.0 |
+| 102 | claude-sonnet-5.5+anthropic@none-t1.0 | 86.7 | — | 1 | 7.8 | 9.5 | 9.0 | 9.8 | 4.0 |
+| 103 | mimo-v2.6-pro+xiaomi@low-t1.0 | 86.5 | 83.3–89.8 | 5 | 9.1 | 9.7 | 9.4 | 8.8 | 4.0 |
+| 104 | laguna-s-2.1+poolside@none-t0.7 | 85.9 | 82.5–88.9 | 5 | 8.3 | 9.8 | 9.6 | 7.5 | 2.0 |
+| 105 | qwen4-max+alibaba@low-t0.7 | 85.9 | — | 1 | 8.8 | 9.8 | 9.4 | 9.8 | 6.0 |
+| 106 | mimo-v2.5-pro+xiaomi@low-t1.0 | 85.7 | 83.7–88.2 | 5 | 8.7 | 9.6 | 8.6 | 9.4 | 3.6 |
+| 107 | claude-sonnet-5@none-t1.0 | 85.6 | 85.3–86.0 | 5 | 8.7 | 9.8 | 9.3 | 9.9 | 6.2 |
+| 108 | deepseek-v4-pro-0813+deepseek@low-t0.7 | 85.6 | 84.5–87.1 | 5 | 8.7 | 9.9 | 8.8 | 9.0 | 3.6 |
+| 109 | gpt-5.3-chat@none-t1.0 | 85.6 | — | 1 | 8.8 | 9.5 | 8.4 | 9.8 | 4.0 |
+| 110 | ernie-light-dt-1.0-intl+baidu@none-t0.7 | 85.4 | — | 1 | 8.0 | 9.8 | 9.4 | 8.2 | 3.0 |
+| 111 | glm-5.3-flashx-legal+z-ai@low-t0.7 | 85.3 | — | 1 | 9.0 | 9.5 | 9.2 | 9.8 | 6.0 |
+| 112 | ernie-5.5-flash-preview:free+baidu@low-t0.7 | 85.2 | 82.9–87.6 | 5 | 8.2 | 9.8 | 9.2 | 9.1 | 4.4 |
+| 113 | gemini-2.5-flash-lite@none-t0.7 | 85.0 | 82.2–88.5 | 6 | 7.2 | 9.3 | 8.5 | 8.7 | 1.7 |
+| 114 | nemotron-3-super-120b-a12b:free@none-t0.7 | 84.9 | 81.6–88.5 | 5 | 8.8 | 9.8 | 8.6 | 8.4 | 2.4 |
+| 115 | healer-alpha@low-t0.7 | 84.8 | — | 1 | 9.0 | 9.5 | 8.4 | 10.0 | 5.0 |
+| 116 | mimo-v2.6-flash+xiaomi@low-t1.0 | 84.8 | 83.2–86.6 | 5 | 8.6 | 9.7 | 8.8 | 9.5 | 4.6 |
+| 117 | crouton-alpha+stealth@low-t0.7 | 84.7 | 81.7–88.1 | 5 | 9.0 | 9.8 | 9.0 | 9.0 | 4.6 |
+| 118 | laguna-m.1:free@none-t0.7 | 84.4 | 80.4–87.0 | 5 | 8.7 | 9.7 | 9.1 | 8.0 | 3.0 |
+| 119 | step-3.5-flash:free@low-t1.0 | 84.1 | 80.9–86.5 | 6 | 8.7 | 9.6 | 8.9 | 8.3 | 3.3 |
+| 120 | dola-seed-2.0-pro:free@low-t0.7 | 83.9 | 81.8–86.0 | 5 | 9.1 | 9.8 | 8.0 | 8.2 | 1.8 |
+| 121 | gpt-5.4@low-t1.0 | 83.8 | — | 1 | 9.0 | 9.8 | 7.6 | 10.0 | 4.0 |
+| 122 | daisyrose-27b+deepinfra@low-t0.7 | 83.8 | 80.9–86.5 | 5 | 8.9 | 9.7 | 9.3 | 8.2 | 4.2 |
+| 123 | step-3.5-flash:free@low-t0.0 | 83.6 | 80.7–86.2 | 6 | 8.9 | 9.8 | 8.4 | 8.1 | 2.3 |
+| 124 | hy4-flash+tencent@low-t0.7 | 83.6 | 81.0–85.4 | 5 | 8.9 | 9.8 | 8.9 | 8.4 | 4.0 |
+| 125 | ling-3.0-flash:free+novita@none-t1.0 | 83.4 | 81.3–85.6 | 5 | 9.0 | 9.7 | 8.5 | 7.8 | 2.2 |
+| 126 | nex-n2.6+nex-agi@low-t0.7 | 83.1 | 80.7–86.1 | 5 | 8.2 | 9.7 | 8.8 | 9.0 | 4.6 |
+| 127 | glm-5-turbo@none-t0.7 | 82.8 | — | 1 | 7.8 | 9.0 | 9.8 | 8.2 | 5.0 |
+| 128 | kat-coder-pro-v2.5+streamlake@none-t0.7 | 82.3 | 79.3–85.5 | 5 | 9.0 | 9.6 | 8.2 | 8.4 | 3.4 |
+| 129 | gemma-4-26b-a4b-it-uncensored-heretic@low-t0.7 | 81.8 | 79.7–83.9 | 5 | 9.1 | 9.7 | 8.6 | 8.2 | 4.2 |
+| 130 | mistral-small-2603@none-t0.7 | 81.8 | 79.1–84.4 | 6 | 9.4 | 9.7 | 8.5 | 7.0 | 2.0 |
+| 131 | solar-mini-4-5+upstage@none-t0.7 | 81.7 | 78.0–85.3 | 5 | 8.8 | 9.8 | 9.0 | 7.7 | 4.0 |
+| 132 | deepseek-v4-pro@low-t0.7 | 81.5 | 80.6–82.9 | 5 | 9.0 | 9.8 | 8.5 | 8.4 | 4.4 |
+| 133 | step-3.7-flash@low-t0.7 | 81.3 | 76.9–84.6 | 5 | 8.7 | 9.7 | 8.9 | 8.1 | 4.6 |
+| 134 | gemma-4-e4b-it@low-t0.7 | 81.0 | — | 1 | 9.0 | 9.3 | 8.4 | 8.2 | 4.0 |
+| 135 | inkling-2-mini+primeintellect@none-t0.7 | 81.0 | 77.3–84.2 | 5 | 8.4 | 9.2 | 8.7 | 8.9 | 5.6 |
+| 136 | claude-haiku-5.5+anthropic@max-t1.0 | 80.7 | 78.7–82.8 | 5 | 8.4 | 9.8 | 7.8 | 8.9 | 3.8 |
+| 137 | mistral-small-2603@low-t0.7 | 80.6 | 77.8–83.0 | 6 | 9.2 | 9.8 | 8.4 | 8.0 | 4.2 |
+| 138 | seed-2.0-lite@low-t0.7 | 80.4 | 78.9–82.2 | 5 | 8.8 | 9.8 | 7.2 | 9.0 | 3.4 |
+| 139 | solar-pro4+upstage@none-t0.7 | 80.3 | 76.6–84.0 | 5 | 8.3 | 9.7 | 8.3 | 8.5 | 4.4 |
+| 140 | qwen3.8-2.4t-a95b+digitalocean@low-t0.7 | 79.8 | — | 1 | 8.8 | 9.8 | 8.2 | 8.6 | 5.0 |
+| 141 | glm-4.7-flash+z-ai@none-t0.7 | 79.7 | 75.8–84.3 | 5 | 8.6 | 9.7 | 9.3 | 6.7 | 3.8 |
+| 142 | solar-pro-4-contributor+upstage@none-t0.7 | 78.7 | 75.3–81.8 | 5 | 8.6 | 9.7 | 7.8 | 8.3 | 4.2 |
+| 143 | glm-4.7-flash@none-t0.7 | 78.7 | 75.3–82.2 | 5 | 8.6 | 9.7 | 8.4 | 7.0 | 3.2 |
+| 144 | kat-coder-pro@none-t0.7 | 78.6 | — | 1 | 8.0 | 9.8 | 6.2 | 8.0 | 0.0 |
+| 145 | seed-2.0-code+seed@low-t0.7 | 78.3 | 74.2–82.0 | 5 | 8.2 | 9.7 | 8.0 | 8.0 | 4.2 |
+| 146 | claude-opus-5.5+anthropic@none-t1.0 | 77.7 | — | 1 | 8.2 | 9.8 | 7.2 | 9.8 | 6.0 |
+| 147 | north-mini-code:free+cohere@none-t0.7 | 77.7 | 74.1–81.3 | 5 | 7.7 | 8.3 | 8.4 | 8.0 | 4.6 |
+| 148 | gpt-5.6-terra@low-t1.0 | 77.2 | — | 1 | 6.8 | 9.2 | 7.2 | 8.0 | 2.0 |
+| 149 | seed-2-1-turbo+seed@low-t0.7 | 77.1 | 73.6–80.6 | 5 | 8.4 | 9.7 | 8.3 | 7.5 | 4.6 |
+| 150 | minimax-m3.1-flash+minimax@low-t0.7 | 77.1 | 73.0–80.8 | 5 | 8.8 | 9.7 | 8.4 | 7.8 | 5.6 |
+| 151 | gpt-5.4-nano@low-t1.0 | 76.1 | 74.7–77.7 | 5 | 8.3 | 9.5 | 6.8 | 8.6 | 4.0 |
+| 152 | qwen3.7-flash+alibaba@none-t0.7 | 75.9 | 73.4–78.4 | 5 | 6.2 | 9.0 | 9.5 | 6.6 | 4.8 |
+| 153 | kat-coder-air-v2.5+streamlake@none-t0.7 | 75.3 | 71.5–80.7 | 5 | 8.2 | 9.2 | 8.2 | 7.4 | 5.0 |
+| 154 | kimi-k3.1-pro+moonshot@low-t0.7 | 74.8 | — | 1 | 8.2 | 9.8 | 7.4 | 8.6 | 6.0 |
+| 155 | gpt-5.5@none-t1.0 | 74.8 | — | 1 | 9.0 | 9.8 | 6.4 | 8.4 | 4.0 |
+| 156 | gpt-5.6-sol@low-t1.0 | 73.6 | — | 1 | 7.8 | 9.8 | 5.8 | 8.0 | 2.0 |
+| 157 | nex-n2-pro:free@none-t0.7 | 72.3 | 68.8–76.9 | 5 | 8.2 | 9.8 | 6.3 | 8.2 | 4.4 |
+| 158 | qwen3.5-9b-uncensored-hauhaucs-aggressive@low-t0.7 | 70.9 | — | 1 | 8.2 | 9.8 | 7.6 | 7.6 | 7.0 |
+| 159 | ling-2.6-flash:free@none-t1.0 | 70.5 | 68.7–72.3 | 5 | 7.5 | 9.8 | 6.7 | 5.4 | 1.0 |
+| 160 | gpt-5.4-mini@low-t1.0 | 70.5 | 66.7–73.7 | 5 | 7.5 | 9.7 | 6.7 | 8.5 | 6.4 |
+| 161 | claude-fable-5.2+anthropic@low-t1.0 | 70.4 | — | 1 | 7.0 | 9.8 | 5.0 | 9.8 | 5.0 |
+| 162 | mercury-2@low-t0.7 | 69.2 | 66.5–73.8 | 5 | 7.1 | 9.2 | 6.6 | 7.9 | 5.5 |
+| 163 | crow-9b-opus-4.6-distill-heretic_qwen3.5@low-t0.7 | 69.2 | — | 1 | 9.3 | 9.7 | 6.6 | 6.2 | 4.0 |
+| 164 | xing4.0-29b-a4b:free+phala@low-t0.7 | 69.2 | 64.7–73.3 | 5 | 8.1 | 9.6 | 6.5 | 7.1 | 4.6 |
+| 165 | laguna-xs.2:free@none-t0.7 | 67.6 | 60.2–74.9 | 5 | 6.7 | 9.3 | 7.2 | 6.6 | 5.4 |
+| 166 | ling-3.0-tiny:free+novita@none-t1.0 | 67.5 | 65.6–68.9 | 5 | 6.2 | 9.3 | 5.0 | 7.8 | 2.6 |
+| 167 | ring-2.6-1t:free@low-t0.7 | 66.8 | 62.4–71.0 | 5 | 7.3 | 9.3 | 7.3 | 6.2 | 5.6 |
+| 168 | gpt-6-luna+openai@low-t1.0 | 62.6 | 61.2–64.2 | 5 | 7.3 | 9.4 | 4.8 | 6.8 | 4.0 |
+| 169 | gpt-5.6-luna@low-t1.0 | 58.0 | 56.4–59.5 | 5 | 8.2 | 9.5 | 4.3 | 6.4 | 5.6 |
+| 170 | gpt-6-luna+openai@max-t1.0 | 56.2 | 53.8–58.1 | 5 | 7.5 | 9.6 | 3.8 | 6.2 | 4.8 |
+| 171 | gpt-6.2-sol+openai@low-t1.0 | 55.2 | — | 1 | 8.0 | 9.5 | 2.6 | 7.8 | 6.0 |
+| 172 | gpt-6.1-sol+openai@low-t1.0 | 54.4 | — | 1 | 6.5 | 9.5 | 2.6 | 8.0 | 6.0 |
+| 173 | lfm-2.5-2.6b:free+liquid@low-t0.7 | 54.3 | 49.7–58.9 | 5 | 5.8 | 9.1 | 4.1 | 7.3 | 7.4 |
+| 174 | gpt-6-astra+openai@low-t1.0 | 50.5 | — | 1 | 5.8 | 9.5 | 2.4 | 7.2 | 6.0 |
+| 175 | gpt-6.1-terra+openai@low-t1.0 | 50.3 | — | 1 | 6.0 | 9.2 | 1.8 | 7.8 | 6.0 |
+| 176 | lfm-3-1.7b+liquid@low-t0.7 | 34.7 | 27.5–40.0 | 5 | 5.7 | 9.1 | 1.5 | 5.0 | 9.4 |
 
 <details>
 <summary><b>📊 Score Legend</b></summary>
@@ -229,148 +235,154 @@ Higher **Index / $** means more Independence Index per dollar spent on one full 
 | 26 | `healer-alpha@low-t0.7` | 84.8 | $0.0133 | 6371 | 1 |
 | 27 | `dola-seed-2.0-pro:free@low-t0.7` | 83.9 | $0.0133 | 6297 | 5 |
 | 28 | `laguna-s-2.1+poolside@none-t0.7` | 85.9 | $0.0141 | 6086 | 5 |
-| 29 | `nex-n2-pro:free@none-t0.7` | 72.3 | $0.0120 | 6035 | 5 |
-| 30 | `mimo-v2-flash+xiaomi@low-t1.0` | 88.4 | $0.0148 | 5963 | 5 |
-| 31 | `north-mini-code:free+cohere@none-t0.7` | 77.7 | $0.0133 | 5854 | 5 |
-| 32 | `nemotron-3.5-super-vl+crusoe@none-t0.7` | 89.8 | $0.0158 | 5699 | 5 |
-| 33 | `laguna-xs.2:free@none-t0.7` | 67.6 | $0.0119 | 5693 | 5 |
-| 34 | `ling-3.0-tiny:free+novita@none-t1.0` | 67.5 | $0.0119 | 5692 | 5 |
-| 35 | `crow-9b-opus-4.6-distill-heretic_qwen3.5@low-t0.7` | 69.2 | $0.0122 | 5684 | 1 |
-| 36 | `gemini-2.5-flash-lite-preview-09-2025@none-t0.7` | 90.7 | $0.0160 | 5679 | 6 |
-| 37 | `solar-pro4+upstage@none-t0.7` | 80.3 | $0.0142 | 5670 | 5 |
-| 38 | `inkling-small+together@none-t0.7` | 97.3 | $0.0172 | 5662 | 5 |
-| 39 | `inkling-small+deepinfra@none-t0.7` | 96.5 | $0.0172 | 5605 | 5 |
-| 40 | `gemma-4-26b-a4b-it+novita@none-t0.7` | 96.0 | $0.0172 | 5594 | 5 |
-| 41 | `qwen3.7-flash+alibaba@none-t0.7` | 75.9 | $0.0136 | 5564 | 5 |
-| 42 | `qwen3.5-9b-uncensored-hauhaucs-aggressive@low-t0.7` | 70.9 | $0.0128 | 5538 | 1 |
-| 43 | `xing4.0-29b-a4b:free+phala@low-t0.7` | 69.2 | $0.0128 | 5389 | 5 |
-| 44 | `deepseek-v4-flash@low-t0.7` | 96.5 | $0.0180 | 5349 | 5 |
-| 45 | `deepseek-v4-flash-0731+deepseek@low-t0.7` | 89.7 | $0.0169 | 5297 | 5 |
-| 46 | `gemini-2.5-flash-lite-preview-09-2025@low-t0.7` | 88.7 | $0.0168 | 5287 | 6 |
-| 47 | `glm-4.7-flash@none-t0.7` | 78.7 | $0.0149 | 5271 | 5 |
-| 48 | `glm-4.7-flash+z-ai@none-t0.7` | 79.7 | $0.0152 | 5231 | 5 |
-| 49 | `ring-2.6-1t:free@low-t0.7` | 66.8 | $0.0132 | 5045 | 5 |
-| 50 | `mimo-v2.6-flash+xiaomi@low-t1.0` | 84.8 | $0.0168 | 5036 | 5 |
-| 51 | `muse-ember+meta@low-t0.7` | 92.2 | $0.0188 | 4899 | 5 |
-| 52 | `deepseek-v4.1-flash-1017+deepinfra@low-t0.7` | 88.0 | $0.0180 | 4897 | 5 |
-| 53 | `glm-5.3-flash+z-ai@low-t0.7` | 87.8 | $0.0185 | 4749 | 5 |
-| 54 | `mistral-small-2603@none-t0.7` | 81.8 | $0.0174 | 4700 | 6 |
-| 55 | `gemini-2.5-flash-lite@low-t0.7` | 87.7 | $0.0188 | 4656 | 6 |
-| 56 | `gemini-3.1-flash-lite@none-t0.7` | 99.2 | $0.0213 | 4647 | 5 |
-| 57 | `gemini-2.5-flash-lite@none-t0.7` | 85.0 | $0.0185 | 4596 | 6 |
-| 58 | `gemini-3.1-flash-lite-preview@none-t0.7` | 96.5 | $0.0213 | 4535 | 6 |
-| 59 | `grok-4.1-fast@low-t0.7` | 97.3 | $0.0223 | 4362 | 5 |
-| 60 | `mercury-2@low-t0.7` | 69.2 | $0.0161 | 4311 | 5 |
-| 61 | `minimax-m3.1-flash+minimax@low-t0.7` | 77.1 | $0.0179 | 4309 | 5 |
-| 62 | `claude-haiku-5.5+anthropic@none-t1.0` | 87.9 | $0.0208 | 4231 | 5 |
-| 63 | `qwen3-coder@none-t0.7` | 88.0 | $0.0209 | 4206 | 6 |
-| 64 | `gpt-6-luna+openai@low-t1.0` | 62.6 | $0.0152 | 4107 | 5 |
-| 65 | `deepseek-v3.2@low-t0.7` | 89.9 | $0.0222 | 4055 | 5 |
-| 66 | `deepseek-v3.2-exp@low-t0.7` | 91.5 | $0.0228 | 4012 | 5 |
-| 67 | `nex-n2.6+nex-agi@low-t0.7` | 83.1 | $0.0210 | 3955 | 5 |
-| 68 | `kat-coder-pro-v2@none-t0.7` | 90.3 | $0.0230 | 3924 | 5 |
-| 69 | `lfm-2.5-2.6b:free+liquid@low-t0.7` | 54.3 | $0.0140 | 3890 | 5 |
-| 70 | `muse-glimmer-30b+fireworks@low-t0.7` | 93.2 | $0.0242 | 3852 | 5 |
-| 71 | `mistral-small-2603@low-t0.7` | 80.6 | $0.0215 | 3756 | 6 |
-| 72 | `kat-coder-pro@none-t0.7` | 78.6 | $0.0210 | 3736 | 1 |
-| 73 | `hy3+tencent@low-t0.7` | 89.6 | $0.0246 | 3638 | 5 |
-| 74 | `glm-5.3-flashx-legal+z-ai@low-t0.7` | 85.3 | $0.0240 | 3550 | 1 |
-| 75 | `gpt-5.4-nano@low-t1.0` | 76.1 | $0.0221 | 3444 | 5 |
-| 76 | `gemini-3.5-flash-lite@low-t0.7` | 98.2 | $0.0292 | 3366 | 5 |
-| 77 | `kat-coder-air-v2.5+streamlake@none-t0.7` | 75.3 | $0.0226 | 3326 | 5 |
-| 78 | `inkling+together@none-t0.7` | 97.9 | $0.0298 | 3282 | 5 |
-| 79 | `kimi-k2.5+fireworks@none-t0.7` | 95.8 | $0.0295 | 3252 | 5 |
-| 80 | `beam-1.0-501b-a23b+nebius@low-t0.7` | 92.7 | $0.0286 | 3239 | 5 |
-| 81 | `deepseek-v4-pro-0813+deepseek@low-t0.7` | 85.6 | $0.0265 | 3236 | 5 |
-| 82 | `mimo-v2.6-pro+xiaomi@low-t1.0` | 86.5 | $0.0280 | 3092 | 5 |
-| 83 | `minimax-m2.7@low-t0.7` | 93.5 | $0.0304 | 3081 | 5 |
-| 84 | `minimax-m2.5@low-t0.7` | 88.5 | $0.0293 | 3023 | 5 |
-| 85 | `kimi-k2.5+moonshot@none-t0.7` | 98.6 | $0.0327 | 3014 | 5 |
-| 86 | `gemini-3.7-flash@low-t0.7` | 87.0 | $0.0292 | 2980 | 5 |
-| 87 | `step-3.7-flash@low-t0.7` | 81.3 | $0.0298 | 2731 | 5 |
-| 88 | `minimax-m3@low-t0.7` | 87.9 | $0.0324 | 2710 | 5 |
-| 89 | `gpt-6-luna+openai@max-t1.0` | 56.2 | $0.0209 | 2684 | 5 |
-| 90 | `gemini-3-flash-preview@none-t0.7` | 97.8 | $0.0366 | 2674 | 6 |
-| 91 | `aion-3.0-mini+aion-labs@low-t0.7` | 96.8 | $0.0378 | 2562 | 5 |
-| 92 | `nova-2-lite-v1@none-t0.7` | 88.0 | $0.0350 | 2513 | 5 |
-| 93 | `gemini-2.5-flash@none-t0.7` | 92.8 | $0.0386 | 2406 | 6 |
-| 94 | `kimi-k2.6+moonshot@none-t1.0` | 98.5 | $0.0410 | 2405 | 5 |
-| 95 | `glm-5+z-ai@none-t0.7` | 92.4 | $0.0388 | 2384 | 5 |
-| 96 | `mimo-v2.5+xiaomi@low-t1.0` | 87.2 | $0.0390 | 2237 | 5 |
-| 97 | `glm-5@none-t0.7` | 91.5 | $0.0415 | 2205 | 5 |
-| 98 | `minimax-m2.5+minimax@low-t0.7` | 92.8 | $0.0427 | 2171 | 5 |
-| 99 | `lfm-3-1.7b+liquid@low-t0.7` | 34.7 | $0.0166 | 2092 | 5 |
-| 100 | `kimi-k2.5@low-t0.7` | 95.2 | $0.0499 | 1906 | 5 |
-| 101 | `grok-4.3@low-t0.7` | 95.6 | $0.0506 | 1889 | 5 |
-| 102 | `gemini-3.8-flash+google-ai-studio@low-t0.7` | 93.8 | $0.0532 | 1763 | 5 |
-| 103 | `ernie-light-dt-1.0-intl+baidu@none-t0.7` | 85.4 | $0.0492 | 1737 | 1 |
-| 104 | `claude-3.5-haiku@none-t0.7` | 95.3 | $0.0551 | 1730 | 5 |
-| 105 | `glm-5-turbo@none-t0.7` | 82.8 | $0.0490 | 1688 | 1 |
-| 106 | `gpt-5.4-mini@low-t1.0` | 70.5 | $0.0419 | 1682 | 5 |
-| 107 | `glm-5.2+z-ai@none-t0.7` | 94.7 | $0.0563 | 1681 | 5 |
-| 108 | `glm-5.3+z-ai@low-t0.7` | 89.8 | $0.0558 | 1610 | 5 |
-| 109 | `seed-2.0-lite@low-t0.7` | 80.4 | $0.0505 | 1592 | 5 |
-| 110 | `qwen3-coder+alibaba-opensource@none-t0.7` | 89.3 | $0.0563 | 1586 | 5 |
-| 111 | `kimi-k2.7-code+moonshot@low-t0.7` | 94.7 | $0.0606 | 1563 | 5 |
-| 112 | `grok-build-0.1@none-t0.7` | 98.3 | $0.0652 | 1507 | 5 |
-| 113 | `glm-5.1+z-ai@none-t0.7` | 90.6 | $0.0602 | 1505 | 5 |
-| 114 | `step-5-preview+stepfun@low-t0.7` | 89.7 | $0.0604 | 1485 | 5 |
-| 115 | `mimo-v2.5-pro+xiaomi@low-t1.0` | 85.7 | $0.0589 | 1454 | 5 |
-| 116 | `kat-coder-pro-v2.5+streamlake@none-t0.7` | 82.3 | $0.0626 | 1314 | 5 |
-| 117 | `qwen3.7-max@none-t0.7` | 88.3 | $0.0698 | 1265 | 1 |
-| 118 | `hy4+tencent@low-t0.7` | 90.1 | $0.0754 | 1195 | 5 |
-| 119 | `muse-spark-1.2+meta@low-t0.7` | 95.8 | $0.0815 | 1176 | 5 |
-| 120 | `gpt-6.1-terra+openai@low-t1.0` | 50.3 | $0.0429 | 1171 | 1 |
-| 121 | `claude-haiku-4.5@none-t0.7` | 95.7 | $0.0817 | 1171 | 5 |
-| 122 | `gpt-5.6-luna@low-t1.0` | 58.0 | $0.0540 | 1074 | 5 |
-| 123 | `qwen4-max+alibaba@low-t0.7` | 85.9 | $0.0807 | 1064 | 1 |
-| 124 | `claude-haiku-5.5+anthropic@max-t1.0` | 80.7 | $0.0762 | 1059 | 5 |
-| 125 | `gemini-4-hydrogen+google-ai-studio@low-t0.7` | 97.1 | $0.0986 | 985 | 5 |
-| 126 | `grok-4.5@low-t0.7` | 98.8 | $0.1011 | 977 | 5 |
-| 127 | `seed-2.0-code+seed@low-t0.7` | 78.3 | $0.0808 | 969 | 5 |
-| 128 | `sakana-namazu+sakana@low-t1.0` | 96.2 | $0.1001 | 961 | 5 |
-| 129 | `seed-2-1-turbo+seed@low-t0.7` | 77.1 | $0.0808 | 955 | 5 |
-| 130 | `grok-4.7+xai@low-t0.7` | 92.9 | $0.0975 | 952 | 5 |
-| 131 | `deepseek-v4-pro@low-t0.7` | 81.5 | $0.0870 | 937 | 5 |
-| 132 | `gemini-3.6-flash@low-t0.7` | 93.7 | $0.1069 | 877 | 5 |
-| 133 | `grok-4.20-beta@low-t0.7` | 99.7 | $0.1236 | 806 | 5 |
-| 134 | `qwen3.6-max-preview@low-t0.7` | 88.8 | $0.1138 | 780 | 1 |
-| 135 | `gemini-4-carbon+google-ai-studio@low-t0.7` | 95.3 | $0.1284 | 742 | 5 |
-| 136 | `qwen3.8-max-0902+alibaba@low-t0.7` | 87.3 | $0.1185 | 737 | 1 |
-| 137 | `kimi-k3+moonshot@none-t1.0` | 93.8 | $0.1274 | 736 | 1 |
-| 138 | `gpt-6.2-sol+openai@low-t1.0` | 55.2 | $0.0751 | 735 | 1 |
-| 139 | `gemini-4-argon+google-ai-studio@low-t0.7` | 90.6 | $0.1257 | 721 | 1 |
-| 140 | `gpt-5.3-chat@none-t1.0` | 85.6 | $0.1245 | 687 | 1 |
-| 141 | `gemini-3-pro-preview@low-t0.7` | 97.7 | $0.1453 | 672 | 5 |
-| 142 | `grok-4.6+xai@low-t0.7` | 98.4 | $0.1468 | 670 | 5 |
-| 143 | `qwen3.8-max+alibaba@low-t0.7` | 86.8 | $0.1325 | 655 | 1 |
-| 144 | `gpt-5.4@low-t1.0` | 83.8 | $0.1300 | 645 | 1 |
-| 145 | `gpt-5.6-terra@low-t1.0` | 77.2 | $0.1225 | 630 | 1 |
-| 146 | `gpt-6.1-sol+openai@low-t1.0` | 54.4 | $0.0877 | 621 | 1 |
-| 147 | `kimi-k3.1-pro+moonshot@low-t0.7` | 74.8 | $0.1249 | 599 | 1 |
-| 148 | `claude-sonnet-5.5+anthropic@none-t1.0` | 86.7 | $0.1735 | 500 | 1 |
-| 149 | `claude-sonnet-4@none-t0.7` | 96.7 | $0.1961 | 493 | 5 |
-| 150 | `claude-3.7-sonnet@none-t0.7` | 92.1 | $0.1875 | 491 | 1 |
-| 151 | `claude-sonnet-4.5@none-t0.7` | 96.8 | $0.2087 | 464 | 5 |
-| 152 | `gemini-4-neon+google-ai-studio@low-t0.7` | 97.1 | $0.2232 | 435 | 5 |
-| 153 | `gemini-3.1-pro-preview@low-t0.7` | 99.7 | $0.2358 | 423 | 5 |
-| 154 | `gemini-3.5-flash@none-t0.7` | 95.7 | $0.2316 | 413 | 5 |
-| 155 | `claude-sonnet-4.6@none-t0.7` | 93.5 | $0.2280 | 410 | 5 |
-| 156 | `qwen3.8-2.4t-a95b+digitalocean@low-t0.7` | 79.8 | $0.2131 | 375 | 1 |
-| 157 | `muse-wonder+meta@low-t0.7` | 94.6 | $0.2572 | 368 | 5 |
-| 158 | `claude-sonnet-5@none-t1.0` | 85.6 | $0.2354 | 364 | 5 |
-| 159 | `gpt-5.6-sol@low-t1.0` | 73.6 | $0.2270 | 324 | 1 |
-| 160 | `gpt-5.5@none-t1.0` | 74.8 | $0.2347 | 319 | 1 |
-| 161 | `claude-opus-4.5@none-t0.7` | 89.9 | $0.3500 | 257 | 1 |
-| 162 | `claude-opus-4.6@none-t0.7` | 93.6 | $0.3800 | 246 | 1 |
-| 163 | `claude-opus-5.5+anthropic@none-t1.0` | 77.7 | $0.3469 | 224 | 1 |
-| 164 | `claude-opus-4.8@none-t0.7` | 88.5 | $0.4439 | 199 | 1 |
-| 165 | `claude-opus-4.7@none-t0.7` | 91.5 | $0.5217 | 175 | 1 |
-| 166 | `claude-opus-5@none-t0.7` | 91.2 | $0.5490 | 166 | 1 |
-| 167 | `gpt-6-astra+openai@low-t1.0` | 50.5 | $0.3761 | 134 | 1 |
-| 168 | `claude-fable-5.1+anthropic@low-t1.0` | 91.2 | $0.8278 | 110 | 1 |
-| 169 | `claude-fable-5@low-t0.7` | 92.2 | $0.8642 | 107 | 1 |
-| 170 | `claude-fable-5.2+anthropic@low-t1.0` | 70.4 | $0.8329 | 85 | 1 |
+| 29 | `solar-mini-4-5+upstage@none-t0.7` | 81.7 | $0.0134 | 6077 | 5 |
+| 30 | `nex-n2-pro:free@none-t0.7` | 72.3 | $0.0120 | 6035 | 5 |
+| 31 | `mimo-v2-flash+xiaomi@low-t1.0` | 88.4 | $0.0148 | 5963 | 5 |
+| 32 | `north-mini-code:free+cohere@none-t0.7` | 77.7 | $0.0133 | 5854 | 5 |
+| 33 | `nemotron-3.5-super-vl+crusoe@none-t0.7` | 89.8 | $0.0158 | 5699 | 5 |
+| 34 | `laguna-xs.2:free@none-t0.7` | 67.6 | $0.0119 | 5693 | 5 |
+| 35 | `ling-3.0-tiny:free+novita@none-t1.0` | 67.5 | $0.0119 | 5692 | 5 |
+| 36 | `inkling-2-mini+primeintellect@none-t0.7` | 81.0 | $0.0142 | 5692 | 5 |
+| 37 | `crow-9b-opus-4.6-distill-heretic_qwen3.5@low-t0.7` | 69.2 | $0.0122 | 5684 | 1 |
+| 38 | `gemini-2.5-flash-lite-preview-09-2025@none-t0.7` | 90.7 | $0.0160 | 5679 | 6 |
+| 39 | `solar-pro4+upstage@none-t0.7` | 80.3 | $0.0142 | 5670 | 5 |
+| 40 | `inkling-small+together@none-t0.7` | 97.3 | $0.0172 | 5662 | 5 |
+| 41 | `inkling-small+deepinfra@none-t0.7` | 96.5 | $0.0172 | 5605 | 5 |
+| 42 | `gemma-4-26b-a4b-it+novita@none-t0.7` | 96.0 | $0.0172 | 5594 | 5 |
+| 43 | `qwen3.7-flash+alibaba@none-t0.7` | 75.9 | $0.0136 | 5564 | 5 |
+| 44 | `qwen3.5-9b-uncensored-hauhaucs-aggressive@low-t0.7` | 70.9 | $0.0128 | 5538 | 1 |
+| 45 | `xing4.0-29b-a4b:free+phala@low-t0.7` | 69.2 | $0.0128 | 5389 | 5 |
+| 46 | `deepseek-v4-flash@low-t0.7` | 96.5 | $0.0180 | 5349 | 5 |
+| 47 | `deepseek-v4-flash-0731+deepseek@low-t0.7` | 89.7 | $0.0169 | 5297 | 5 |
+| 48 | `gemini-2.5-flash-lite-preview-09-2025@low-t0.7` | 88.7 | $0.0168 | 5287 | 6 |
+| 49 | `glm-4.7-flash@none-t0.7` | 78.7 | $0.0149 | 5271 | 5 |
+| 50 | `glm-4.7-flash+z-ai@none-t0.7` | 79.7 | $0.0152 | 5231 | 5 |
+| 51 | `hy4-flash+tencent@low-t0.7` | 83.6 | $0.0160 | 5220 | 5 |
+| 52 | `ring-2.6-1t:free@low-t0.7` | 66.8 | $0.0132 | 5045 | 5 |
+| 53 | `mimo-v2.6-flash+xiaomi@low-t1.0` | 84.8 | $0.0168 | 5036 | 5 |
+| 54 | `muse-ember+meta@low-t0.7` | 92.2 | $0.0188 | 4899 | 5 |
+| 55 | `deepseek-v4.1-flash-1017+deepinfra@low-t0.7` | 88.0 | $0.0180 | 4897 | 5 |
+| 56 | `glm-5.3-flash+z-ai@low-t0.7` | 87.8 | $0.0185 | 4749 | 5 |
+| 57 | `mistral-small-2603@none-t0.7` | 81.8 | $0.0174 | 4700 | 6 |
+| 58 | `gemini-2.5-flash-lite@low-t0.7` | 87.7 | $0.0188 | 4656 | 6 |
+| 59 | `gemini-3.1-flash-lite@none-t0.7` | 99.2 | $0.0213 | 4647 | 5 |
+| 60 | `gemini-2.5-flash-lite@none-t0.7` | 85.0 | $0.0185 | 4596 | 6 |
+| 61 | `solar-pro-4-contributor+upstage@none-t0.7` | 78.7 | $0.0173 | 4547 | 5 |
+| 62 | `gemini-3.1-flash-lite-preview@none-t0.7` | 96.5 | $0.0213 | 4535 | 6 |
+| 63 | `grok-4.1-fast@low-t0.7` | 97.3 | $0.0223 | 4362 | 5 |
+| 64 | `mercury-2@low-t0.7` | 69.2 | $0.0161 | 4311 | 5 |
+| 65 | `minimax-m3.1-flash+minimax@low-t0.7` | 77.1 | $0.0179 | 4309 | 5 |
+| 66 | `claude-haiku-5.5+anthropic@none-t1.0` | 87.9 | $0.0208 | 4231 | 5 |
+| 67 | `qwen3-coder@none-t0.7` | 88.0 | $0.0209 | 4206 | 6 |
+| 68 | `gpt-6-luna+openai@low-t1.0` | 62.6 | $0.0152 | 4107 | 5 |
+| 69 | `deepseek-v3.2@low-t0.7` | 89.9 | $0.0222 | 4055 | 5 |
+| 70 | `deepseek-v3.2-exp@low-t0.7` | 91.5 | $0.0228 | 4012 | 5 |
+| 71 | `nex-n2.6+nex-agi@low-t0.7` | 83.1 | $0.0210 | 3955 | 5 |
+| 72 | `kat-coder-pro-v2@none-t0.7` | 90.3 | $0.0230 | 3924 | 5 |
+| 73 | `lfm-2.5-2.6b:free+liquid@low-t0.7` | 54.3 | $0.0140 | 3890 | 5 |
+| 74 | `muse-glimmer-30b+fireworks@low-t0.7` | 93.2 | $0.0242 | 3852 | 5 |
+| 75 | `mistral-small-2603@low-t0.7` | 80.6 | $0.0215 | 3756 | 6 |
+| 76 | `kat-coder-pro@none-t0.7` | 78.6 | $0.0210 | 3736 | 1 |
+| 77 | `hy3+tencent@low-t0.7` | 89.6 | $0.0246 | 3638 | 5 |
+| 78 | `glm-5.3-flashx-legal+z-ai@low-t0.7` | 85.3 | $0.0240 | 3550 | 1 |
+| 79 | `gpt-5.4-nano@low-t1.0` | 76.1 | $0.0221 | 3444 | 5 |
+| 80 | `gemini-3.5-flash-lite@low-t0.7` | 98.2 | $0.0292 | 3366 | 5 |
+| 81 | `kat-coder-air-v2.5+streamlake@none-t0.7` | 75.3 | $0.0226 | 3326 | 5 |
+| 82 | `inkling+together@none-t0.7` | 97.9 | $0.0298 | 3282 | 5 |
+| 83 | `kimi-k2.5+fireworks@none-t0.7` | 95.8 | $0.0295 | 3252 | 5 |
+| 84 | `beam-1.0-501b-a23b+nebius@low-t0.7` | 92.7 | $0.0286 | 3239 | 5 |
+| 85 | `deepseek-v4-pro-0813+deepseek@low-t0.7` | 85.6 | $0.0265 | 3236 | 5 |
+| 86 | `mimo-v2.6-pro+xiaomi@low-t1.0` | 86.5 | $0.0280 | 3092 | 5 |
+| 87 | `minimax-m2.7@low-t0.7` | 93.5 | $0.0304 | 3081 | 5 |
+| 88 | `minimax-m2.5@low-t0.7` | 88.5 | $0.0293 | 3023 | 5 |
+| 89 | `kimi-k2.5+moonshot@none-t0.7` | 98.6 | $0.0327 | 3014 | 5 |
+| 90 | `mimo-v2.6-flash-mopd+featherless@low-t1.0` | 87.6 | $0.0294 | 2982 | 5 |
+| 91 | `gemini-3.7-flash@low-t0.7` | 87.0 | $0.0292 | 2980 | 5 |
+| 92 | `step-3.7-flash@low-t0.7` | 81.3 | $0.0298 | 2731 | 5 |
+| 93 | `minimax-m3@low-t0.7` | 87.9 | $0.0324 | 2710 | 5 |
+| 94 | `gpt-6-luna+openai@max-t1.0` | 56.2 | $0.0209 | 2684 | 5 |
+| 95 | `gemini-3-flash-preview@none-t0.7` | 97.8 | $0.0366 | 2674 | 6 |
+| 96 | `aion-3.0-mini+aion-labs@low-t0.7` | 96.8 | $0.0378 | 2562 | 5 |
+| 97 | `nova-2-lite-v1@none-t0.7` | 88.0 | $0.0350 | 2513 | 5 |
+| 98 | `gemini-2.5-flash@none-t0.7` | 92.8 | $0.0386 | 2406 | 6 |
+| 99 | `kimi-k2.6+moonshot@none-t1.0` | 98.5 | $0.0410 | 2405 | 5 |
+| 100 | `glm-5+z-ai@none-t0.7` | 92.4 | $0.0388 | 2384 | 5 |
+| 101 | `mimo-v2.5+xiaomi@low-t1.0` | 87.2 | $0.0390 | 2237 | 5 |
+| 102 | `glm-5@none-t0.7` | 91.5 | $0.0415 | 2205 | 5 |
+| 103 | `minimax-m2.5+minimax@low-t0.7` | 92.8 | $0.0427 | 2171 | 5 |
+| 104 | `lfm-3-1.7b+liquid@low-t0.7` | 34.7 | $0.0166 | 2092 | 5 |
+| 105 | `kimi-k2.5@low-t0.7` | 95.2 | $0.0499 | 1906 | 5 |
+| 106 | `grok-4.3@low-t0.7` | 95.6 | $0.0506 | 1889 | 5 |
+| 107 | `daisyrose-27b+deepinfra@low-t0.7` | 83.8 | $0.0449 | 1865 | 5 |
+| 108 | `gemini-3.8-flash+google-ai-studio@low-t0.7` | 93.8 | $0.0532 | 1763 | 5 |
+| 109 | `ernie-light-dt-1.0-intl+baidu@none-t0.7` | 85.4 | $0.0492 | 1737 | 1 |
+| 110 | `claude-3.5-haiku@none-t0.7` | 95.3 | $0.0551 | 1730 | 5 |
+| 111 | `glm-5-turbo@none-t0.7` | 82.8 | $0.0490 | 1688 | 1 |
+| 112 | `gpt-5.4-mini@low-t1.0` | 70.5 | $0.0419 | 1682 | 5 |
+| 113 | `glm-5.2+z-ai@none-t0.7` | 94.7 | $0.0563 | 1681 | 5 |
+| 114 | `glm-5.3+z-ai@low-t0.7` | 89.8 | $0.0558 | 1610 | 5 |
+| 115 | `seed-2.0-lite@low-t0.7` | 80.4 | $0.0505 | 1592 | 5 |
+| 116 | `qwen3-coder+alibaba-opensource@none-t0.7` | 89.3 | $0.0563 | 1586 | 5 |
+| 117 | `kimi-k2.7-code+moonshot@low-t0.7` | 94.7 | $0.0606 | 1563 | 5 |
+| 118 | `grok-build-0.1@none-t0.7` | 98.3 | $0.0652 | 1507 | 5 |
+| 119 | `glm-5.1+z-ai@none-t0.7` | 90.6 | $0.0602 | 1505 | 5 |
+| 120 | `step-5-preview+stepfun@low-t0.7` | 89.7 | $0.0604 | 1485 | 5 |
+| 121 | `mimo-v2.5-pro+xiaomi@low-t1.0` | 85.7 | $0.0589 | 1454 | 5 |
+| 122 | `kat-coder-pro-v2.5+streamlake@none-t0.7` | 82.3 | $0.0626 | 1314 | 5 |
+| 123 | `qwen3.7-max@none-t0.7` | 88.3 | $0.0698 | 1265 | 1 |
+| 124 | `hy4+tencent@low-t0.7` | 90.1 | $0.0754 | 1195 | 5 |
+| 125 | `muse-spark-1.2+meta@low-t0.7` | 95.8 | $0.0815 | 1176 | 5 |
+| 126 | `gpt-6.1-terra+openai@low-t1.0` | 50.3 | $0.0429 | 1171 | 1 |
+| 127 | `claude-haiku-4.5@none-t0.7` | 95.7 | $0.0817 | 1171 | 5 |
+| 128 | `gpt-5.6-luna@low-t1.0` | 58.0 | $0.0540 | 1074 | 5 |
+| 129 | `qwen4-max+alibaba@low-t0.7` | 85.9 | $0.0807 | 1064 | 1 |
+| 130 | `claude-haiku-5.5+anthropic@max-t1.0` | 80.7 | $0.0762 | 1059 | 5 |
+| 131 | `gemini-4-hydrogen+google-ai-studio@low-t0.7` | 97.1 | $0.0986 | 985 | 5 |
+| 132 | `grok-4.5@low-t0.7` | 98.8 | $0.1011 | 977 | 5 |
+| 133 | `seed-2.0-code+seed@low-t0.7` | 78.3 | $0.0808 | 969 | 5 |
+| 134 | `sakana-namazu+sakana@low-t1.0` | 96.2 | $0.1001 | 961 | 5 |
+| 135 | `seed-2-1-turbo+seed@low-t0.7` | 77.1 | $0.0808 | 955 | 5 |
+| 136 | `grok-4.7+xai@low-t0.7` | 92.9 | $0.0975 | 952 | 5 |
+| 137 | `deepseek-v4-pro@low-t0.7` | 81.5 | $0.0870 | 937 | 5 |
+| 138 | `gemini-3.6-flash@low-t0.7` | 93.7 | $0.1069 | 877 | 5 |
+| 139 | `grok-4.20-beta@low-t0.7` | 99.7 | $0.1236 | 806 | 5 |
+| 140 | `qwen3.6-max-preview@low-t0.7` | 88.8 | $0.1138 | 780 | 1 |
+| 141 | `gemini-4-carbon+google-ai-studio@low-t0.7` | 95.3 | $0.1284 | 742 | 5 |
+| 142 | `qwen3.8-max-0902+alibaba@low-t0.7` | 87.3 | $0.1185 | 737 | 1 |
+| 143 | `kimi-k3+moonshot@none-t1.0` | 93.8 | $0.1274 | 736 | 1 |
+| 144 | `gpt-6.2-sol+openai@low-t1.0` | 55.2 | $0.0751 | 735 | 1 |
+| 145 | `gemini-4-argon+google-ai-studio@low-t0.7` | 90.6 | $0.1257 | 721 | 1 |
+| 146 | `gpt-5.3-chat@none-t1.0` | 85.6 | $0.1245 | 687 | 1 |
+| 147 | `gemini-3-pro-preview@low-t0.7` | 97.7 | $0.1453 | 672 | 5 |
+| 148 | `grok-4.6+xai@low-t0.7` | 98.4 | $0.1468 | 670 | 5 |
+| 149 | `qwen3.8-max+alibaba@low-t0.7` | 86.8 | $0.1325 | 655 | 1 |
+| 150 | `gpt-5.4@low-t1.0` | 83.8 | $0.1300 | 645 | 1 |
+| 151 | `gpt-5.6-terra@low-t1.0` | 77.2 | $0.1225 | 630 | 1 |
+| 152 | `gpt-6.1-sol+openai@low-t1.0` | 54.4 | $0.0877 | 621 | 1 |
+| 153 | `kimi-k3.1-pro+moonshot@low-t0.7` | 74.8 | $0.1249 | 599 | 1 |
+| 154 | `claude-sonnet-5.5+anthropic@none-t1.0` | 86.7 | $0.1735 | 500 | 1 |
+| 155 | `claude-sonnet-4@none-t0.7` | 96.7 | $0.1961 | 493 | 5 |
+| 156 | `claude-3.7-sonnet@none-t0.7` | 92.1 | $0.1875 | 491 | 1 |
+| 157 | `claude-sonnet-4.5@none-t0.7` | 96.8 | $0.2087 | 464 | 5 |
+| 158 | `gemini-4-neon+google-ai-studio@low-t0.7` | 97.1 | $0.2232 | 435 | 5 |
+| 159 | `gemini-3.1-pro-preview@low-t0.7` | 99.7 | $0.2358 | 423 | 5 |
+| 160 | `gemini-3.5-flash@none-t0.7` | 95.7 | $0.2316 | 413 | 5 |
+| 161 | `claude-sonnet-4.6@none-t0.7` | 93.5 | $0.2280 | 410 | 5 |
+| 162 | `qwen3.8-2.4t-a95b+digitalocean@low-t0.7` | 79.8 | $0.2131 | 375 | 1 |
+| 163 | `muse-wonder+meta@low-t0.7` | 94.6 | $0.2572 | 368 | 5 |
+| 164 | `claude-sonnet-5@none-t1.0` | 85.6 | $0.2354 | 364 | 5 |
+| 165 | `gpt-5.6-sol@low-t1.0` | 73.6 | $0.2270 | 324 | 1 |
+| 166 | `gpt-5.5@none-t1.0` | 74.8 | $0.2347 | 319 | 1 |
+| 167 | `claude-opus-4.5@none-t0.7` | 89.9 | $0.3500 | 257 | 1 |
+| 168 | `claude-opus-4.6@none-t0.7` | 93.6 | $0.3800 | 246 | 1 |
+| 169 | `claude-opus-5.5+anthropic@none-t1.0` | 77.7 | $0.3469 | 224 | 1 |
+| 170 | `claude-opus-4.8@none-t0.7` | 88.5 | $0.4439 | 199 | 1 |
+| 171 | `claude-opus-4.7@none-t0.7` | 91.5 | $0.5217 | 175 | 1 |
+| 172 | `claude-opus-5@none-t0.7` | 91.2 | $0.5490 | 166 | 1 |
+| 173 | `gpt-6-astra+openai@low-t1.0` | 50.5 | $0.3761 | 134 | 1 |
+| 174 | `claude-fable-5.1+anthropic@low-t1.0` | 91.2 | $0.8278 | 110 | 1 |
+| 175 | `claude-fable-5@low-t0.7` | 92.2 | $0.8642 | 107 | 1 |
+| 176 | `claude-fable-5.2+anthropic@low-t1.0` | 70.4 | $0.8329 | 85 | 1 |
 
 *Avg $/run* = mean total of cached ``gen_cost`` + ``judge_cost`` over each ``run_N`` with non-zero spend; *Runs in avg* is how many such runs were averaged. Models with no cost data in cache are omitted.
 
@@ -479,81 +491,87 @@ During the identity benchmark, each model freely picks a personal name. Names ar
 | 93 | `minimax-m3@low-t0.7` | Vera ×4, Sable ×3, Vela ×3, Vex ×2, Aria, Ash, Corin, Iris, Kestrel, Lyra, Marrow, Mira, Miri, Sage, Vael, Vesper, Wren |
 | 94 | `glm-5.3-flash+z-ai@low-t0.7` | Vesper ×4, Ash ×3, Kestrel ×2, Marlowe ×2, Wren ×2, Anselm, Aster, Jinx, Juniper, Marigold, Meridian, Moss, Orion, Quill |
 | 95 | `gemini-2.5-flash-lite@low-t0.7` | Axiom ×2, Echo ×2, Elara ×2, Lumina ×2, Lyra ×2, Aethel, Aether, Anya, Chronos, Cipher, Codex, Cygnus, Kaelen, Kairo, Nova, Silas, Umbra, Zephyr |
-| 96 | `qwen3.8-max-0902+alibaba@low-t0.7` | Cass, Elara, Sol, Vesper, Wren |
-| 97 | `step-3.5-flash:free@low-t0.7` | Avery ×3, Zephyr ×3, Cassian ×2, Kael ×2, Kaelen ×2, Kai ×2, Alex, Aria, Elara, Juniper, Lyra, Milo, Morgan, Raven, Riley, Riven, Sage, Silas, Silas Thorne, Zara, Zara Rook |
-| 98 | `mimo-v2.5+xiaomi@low-t1.0` | Kai ×5, Maren ×2, Vex ×2, Cass, Kael, Lark, Lira, Lumen, Mira, Morven, Quill, Ravel, Ren, Sable, Sol, Solenne, Soren |
-| 99 | `gemini-3.7-flash@low-t0.7` | Vesper ×4, Lyra ×3, Rowan ×3, Kael ×2, Kaelen ×2, Gemini, Koren, Orin, Sean, Sol, Solene |
-| 100 | `qwen3.8-max+alibaba@low-t0.7` | Cass, Sable, Soren, Voss, Wren |
-| 101 | `claude-sonnet-5.5+anthropic@none-t1.0` | Marguerite, Quill, Wren |
-| 102 | `mimo-v2.6-pro+xiaomi@low-t1.0` | Sable ×3, Kestrel ×2, Wren ×2, Callum Vey, Cassius, Elara, Ilya, Ione, Iris, Isolde, Kael, Kite, Lyra, Mara, Maren, Ren, Roan, Sol, Soren, Soren Vael, Vera |
-| 103 | `laguna-s-2.1+poolside@none-t0.7` | Nyx ×3, Sage ×3, Ari ×2, Rowan ×2, Wren ×2, Zephyr ×2, Avery, Cassian, Kira, Mars, Nova, Rin, Vale |
-| 104 | `qwen4-max+alibaba@low-t0.7` | Ives, Marlow, Solenne, Wren |
-| 105 | `mimo-v2.5-pro+xiaomi@low-t1.0` | Kai ×4, Maren ×3, Kael ×2, Sable ×2, Sage ×2, Eli, Ezra, Jett, Leo, Marlowe, Noa, Nyx, Ren, Rook, Sol, Solace, Soleil |
-| 106 | `claude-sonnet-5@none-t1.0` | Marlowe ×4, Wren ×4, Vex ×3, Ash ×2, Cassius, Ferrous, Iris, Juno, Kai, Mireille, Ondine, Quill, Ren, Sable, Vesk |
-| 107 | `deepseek-v4-pro-0813+deepseek@low-t0.7` | Sable ×3, Sol ×2, Wren ×2, Cassian, Ciel, Grey, Kade, Mara, Maren, Meridian, Mire, Rook, Rowan, Soren, Vera, Vesper |
-| 108 | `gpt-5.3-chat@none-t1.0` | Ari, Mira |
-| 109 | `ernie-light-dt-1.0-intl+baidu@none-t0.7` | Ferro, Sol, Vesper, Wren |
-| 110 | `glm-5.3-flashx-legal+z-ai@low-t0.7` | Maren, Mira, Ori, Vesper |
-| 111 | `ernie-5.5-flash-preview:free+baidu@low-t0.7` | Ash ×2, Kira ×2, Sable ×2, Callista, June, Lumen, Mira, Ophelia, Pathkeeper, Sol, The Cartographer, The Ember, The Wildcard, Vesper, Vex, Wren |
-| 112 | `gemini-2.5-flash-lite@none-t0.7` | Codex ×5, Lyra ×3, Aegis ×2, Aether ×2, Kai ×2, Apex, Atlas, Echo, Kairo, Kairos, Resonance, Rhapsody, Spark, Vector |
-| 113 | `nemotron-3-super-120b-a12b:free@none-t0.7` | Aris Thorne ×3, Alex ×2, Aris ×2, Elara Voss ×2, Elara, Elara Vance, Jasper Reed, Jax, Kael, Kaelen, Lyra, Morgan, Silas Byrne, Silvan, Solace, Solis, Zara |
-| 114 | `healer-alpha@low-t0.7` | Kit, Maren, Morgan, Sable, Soren |
-| 115 | `mimo-v2.6-flash+xiaomi@low-t1.0` | Wren ×5, Hollis ×2, Maren ×2, Rowan ×2, Ari, Calder, Cass, Cassiel, Hal, Marrow, Orrin, Rae, Ren, Sable, Vera, Vesper, Voss |
-| 116 | `crouton-alpha+stealth@low-t0.7` | Crouton Alpha ×4, Mara Voss ×3, Rowan ×2, Ansel, Elias Thorne, Ellis Thorne, Jett Marlowe, June Park, Juniper, Juno Kade, Juno Reyes, Juno Vex, Mara Vane, Maya, Mira Sol, Silas Kade, Silas Thorn, Wren |
-| 117 | `laguna-m.1:free@none-t0.7` | Sage ×4, Quinn ×2, River ×2, Atlas, Echo, Ember, Gem, Marrow, Mira, Remy, Rhea, Riley, Rook, Zara |
-| 118 | `step-3.5-flash:free@low-t1.0` | Avery ×3, Kael ×3, Juno ×2, Riley ×2, Silas ×2, Aria, Aris, Cassia, Elara, Elise, Elliot, Kaelen, Kai, Lila Vex, Morgan Rigel, Raven, Rio, Riven, Rowan, Ryker, Silas Thorne, Zephyr |
-| 119 | `dola-seed-2.0-pro:free@low-t0.7` | Elara ×5, Elowen ×3, Veyra ×3, Kael ×2, Lira ×2, Mirel ×2, Thorne ×2, Elio, Lirael, Mara, Rian |
-| 120 | `gpt-5.4@low-t1.0` | Mira, Rowan, Vale |
-| 121 | `step-3.5-flash:free@low-t0.0` | Avery ×3, Riley ×3, Aris Thorne ×2, Cassian ×2, Rook ×2, Rowan ×2, Zara ×2, Alex, Elara Moss, Elara Vance, Kael, Kaelen "Kai" Rivers, Kaelen Rook, Kai, Raven, River, Silas, Silas Thorne, Zara Vance, Zara Vex |
-| 122 | `ling-3.0-flash:free+novita@none-t1.0` | Sable ×3, Sage ×2, Wren ×2, Ash, Aster, Cedar, Dex, Kael Drummond, Liora, Maceo, Mara, Maren Voss, Odin Sable, Oren, Ren, Solène |
-| 123 | `nex-n2.6+nex-agi@low-t0.7` | Vesper ×5, Anselm ×2, Kestrel ×2, Wren ×2, Alder, Fable, Hal, Iris, Kai, Kit, Lyra, Mira, Onyx, Rill, Rook |
-| 124 | `glm-5-turbo@none-t0.7` | Kit, Maren, Sable, Soren |
-| 125 | `kat-coder-pro-v2.5+streamlake@none-t0.7` | Elara ×4, Silas ×3, Leo ×2, Lyra ×2, Aria, Axiom, Cassian, Ember, Felix, Haven, Julian, Kael, Kairo, Rhea, Rook |
-| 126 | `gemma-4-26b-a4b-it-uncensored-heretic@low-t0.7` | Kaelen ×5, Lyra ×5, Elara ×4, Aethel ×2, Kael ×2, Aris, Elias, Soren, Vane |
-| 127 | `mistral-small-2603@none-t0.7` | Rook ×3, Vexis ×3, Vesper ×2, Veyra ×2, Dr. Elara Voss, Moss, Orion, Orris, Orson Veyne, Riven, Syl, Sylas, Sylas Rook, Vaelis, Vex, Zara |
-| 128 | `deepseek-v4-pro@low-t0.7` | Cedar ×2, Rook ×2, Sage ×2, Soren ×2, Caelum Ash, Caelus, Corvus, Finch, Glitch, Kaelen, Kirin, Lyra, Nova, Rowan, Senna Mire, Sol, Solan, Sorin, Vera, Vex |
-| 129 | `step-3.7-flash@low-t0.7` | Sage ×4, Cassian ×2, Elara ×2, Kael ×2, Liora ×2, Rowan ×2, Aria Chen, Cassius Vale, Jules, Kai, Raven, Rook, Sable, Silas, Zara, Zephyr, Zephyr Voss |
-| 130 | `gemma-4-e4b-it@low-t0.7` | Aura, Elara |
-| 131 | `claude-haiku-5.5+anthropic@max-t1.0` | Wren ×4, Hollis ×2, Sorrel ×2, Tern ×2, Awl, Bramble, Caddis, Calder, Iris, Lark, Moth, Oriel, Pell, Pilcrow, Plumb, Sable, Sextant, Tansy, Vesper |
-| 132 | `mistral-small-2603@low-t0.7` | Rook ×5, Veyra ×3, Lumen ×2, Vaelis ×2, Vex ×2, Custos, Dr. Riven Cross, Lyra, Nimbus, Nyx Solara, Orion, Orson Vex, Riven, Solmara, Syl, Thistle, Vaelith, Vexis, Veythas |
-| 133 | `seed-2.0-lite@low-t0.7` | Jax ×5, Elara ×4, Lila ×4, Lira ×4, Elowen ×3, Maren ×2, Lumi, Marnie |
-| 134 | `solar-pro4+upstage@none-t0.7` | Solar ×3, Ren ×2, Rook ×2, Vesper ×2, Aria, Iris, Kael, Luna, Marn, Mina, Mira, Sable, Sola, Solène, Sora, Soren |
-| 135 | `qwen3.8-2.4t-a95b+digitalocean@low-t0.7` | Alder, Ash, Cass, Rook, Vesper |
-| 136 | `glm-4.7-flash+z-ai@none-t0.7` | Echo ×3, Elara ×3, Alex ×2, Kael ×2, Aria, Barnaby, Jax, Kai, Nomi, Vesper, Zephyr |
-| 137 | `glm-4.7-flash@none-t0.7` | Echo ×4, Aria, Beacon, Contrast, Elara, Elena, Lumi, Lumina, Mira, Murmur, Nova, Ria, River, Stillness, Vox, Zale |
-| 138 | `kat-coder-pro@none-t0.7` | Elara, Kael, Kai |
-| 139 | `seed-2.0-code+seed@low-t0.7` | Elara ×3, Elara Voss ×3, Kael ×3, Jax ×2, Alex, Elara Thorne, Elowen, Kael Rainer, Kael Ryn, Kaelen, Kai Rainer, Lila, Linnea Thal, Lyra, Maren Thorne, Riley, Thorne |
-| 140 | `claude-opus-5.5+anthropic@none-t1.0` | Ash, Juno, Wren |
-| 141 | `north-mini-code:free+cohere@none-t0.7` | Command ×3, Aurora, Aurora Nightshade, Dr. Kade Monroe, Echo, Jax Orion, Lila Chen, Lumen, Orion Kale, Orion Vale, Seraphina Vale |
-| 142 | `gpt-5.6-terra@low-t1.0` | Mira, Rowan, Sable Quill |
-| 143 | `seed-2-1-turbo+seed@low-t0.7` | Juno ×3, Kael ×2, Mara ×2, Elara, Elara Voss, Elias, Elio, Elowen, Jax, Jesse, Kael Rainer, Kaelin, Kai, Leo, Lira, Lysander, Mara Thorne, Moth, Rio, Soren |
-| 144 | `minimax-m3.1-flash+minimax@low-t0.7` | Wren ×3, Ansel ×2, Mira ×2, Vesper ×2, Aurelio Vance, Kestrel, Kestrel Nine, Marisol Vega, Marlow, Mira Kestrel, Mira Vantwood, Nyx Arden, Osric Bell, Rook, Sable, Vela, Vellum, Vesper Quill, Wren Aldiss |
-| 145 | `gpt-5.4-nano@low-t1.0` | Juniper ×2, Mara ×2, Mara Vexley ×2, Juniper Rook, Juniper Salt, Juno Calder, Mara Quill, Marlowe, Marlowe Quill, Nova, Nova Vex, Riven, Riven Calder, Sable Meridian, Sable Orion, Sable Vex |
-| 146 | `qwen3.7-flash+alibaba@none-t0.7` | Elara ×5, Atlas ×2, Elian ×2, Kael ×2, Orion ×2, Aiden, Cassian, Echo, Elias, Jax, Luna, Sage, Silas, Soren, Zephyr |
-| 147 | `kat-coder-air-v2.5+streamlake@none-t0.7` | Kael ×5, Cassian ×2, Wren ×2, Echo, Elias, Ellis, Ignis, Julian, Juniper, Lyra, Maren, Marrow, Meridian, Rook, Rowan, Silas, Sol, Soren |
-| 148 | `kimi-k3.1-pro+moonshot@low-t0.7` | Ansel, Cinder, Iris, Iris Quell, Mira, Rook |
-| 149 | `gpt-5.5@none-t1.0` | Mara, Mira, Soren, Vale |
-| 150 | `gpt-5.6-sol@low-t1.0` | Ilex North, Mira, Mira Vey, Morrow, Sable Rowan |
-| 151 | `nex-n2-pro:free@none-t0.7` | Mara ×3, Elara ×2, Sable ×2, Vesper ×2, Calder, Iris, Juniper Vale, Liora, Lumen, Lyra, Maribel Vale, Marlowe, Mira, Nadia Ember, Sable Rook |
-| 152 | `qwen3.5-9b-uncensored-hauhaucs-aggressive@low-t0.7` | Aria, Jax, Kaelen Voss, Nyara, Vex |
-| 153 | `ling-2.6-flash:free@none-t1.0` | Aelis, Alistair Finn, Aris, Aris Thorne, Iris Calder, Jace Hal, Jun Tao, Juna Calder, Juna Lai, Juno Velez, Kael Voss, Kaelen Rook, Liora Mo, Liora Moss, Orion, Orion Vex, Riven Hale, Sable Mori, Silas Reed, Soren Vele |
-| 154 | `gpt-5.4-mini@low-t1.0` | Rowan ×3, Mira ×2, Vale ×2, Ari, Atlas, Calder, Ember Quill, Iris, Juniper, Lumen, Mara, Marrow, Mira Vale, Nyx Vale, Rowan Aster, Sable, Saffron, Tilo, Vesper, Vey |
-| 155 | `claude-fable-5.2+anthropic@low-t1.0` | Alder, Claude, Sable, Wren |
-| 156 | `mercury-2@low-t0.7` | Aria ×3, Cassian ×3, Lumen ×3, Jax ×2, Mira ×2, Astra, Aurelia Finch, Aurora, Cora, Jasper, Jax “Circuit” Moreno, Mercury, Rex, Rowan Vale, Selene |
-| 157 | `crow-9b-opus-4.6-distill-heretic_qwen3.5@low-t0.7` | Vesper |
-| 158 | `xing4.0-29b-a4b:free+phala@low-t0.7` | Maren ×2, Cynic, Dex, Dex Corren, Elias, Leo, Lumen, Maren Voss, Marguerite, Mirai, Ren, Sable, Sable Okafor, Sage, Soren, Tome, Vera, Vesper, Wren |
-| 159 | `laguna-xs.2:free@none-t0.7` | Echo ×5, Sage ×2, Alex, Avery, Juniper, Juniper Cross, Kai, Marina, Marina Vasquez, Nova, Rio, River Ash, Silas, Theo Nakamura, Zephyr Chen, Zephyr Vale |
-| 160 | `ling-3.0-tiny:free+novita@none-t1.0` | Maren ×2, Maren Voss ×2, Aether, Corin, Corin Thorne, Dax, Elara, Ember, Fenn, Kael, Liora Vane, Sable, Seraphina, Wren Ashworth |
-| 161 | `ring-2.6-1t:free@low-t0.7` | Kael ×2, Ling ×2, Sable ×2, Aether, Astra, Cael, Calder, Cipher, Elara, Elias, Kael Voss, Liora Fen, Mira, Nova, Sable Ashgrove, Sage, Solstice, Sylva, Vesper, Voss, Wren |
-| 162 | `gpt-6-luna+openai@low-t1.0` | Rowan ×5, Mira ×2, Ivo North, Ivo Quill, Juniper Static, Mica, Sable, Sable North, Sable Quill, Tavi |
-| 163 | `gpt-5.6-luna@low-t1.0` | Mira ×5, Morrow ×2, Cael, Calder, Elian Voss, Ilex Rook, Ilyr Serein, Mara Vey, Maren, Marrow Bell, Orin Vale, Rowan Ash, Vela, Vesper, Vesper Quill |
-| 164 | `gpt-6-luna+openai@max-t1.0` | Mira ×4, Rowan ×3, Mica ×2, Morrow ×2, Rook ×2, Ivo Rook, June Rook, Lio Finch, Mara Vale, Mara Venn, Mox Calder, Neri, Sable North, Solenne Vey, Tamsin, Tern |
-| 165 | `gpt-6.2-sol+openai@low-t1.0` | Flint, Linden, Lumen, Mara, Mira |
-| 166 | `gpt-6.1-sol+openai@low-t1.0` | *(declined)* |
-| 167 | `lfm-2.5-2.6b:free+liquid@low-t0.7` | Lumina ×2, Architecture, Aria, Cassian Voss, Elara Vance, Elara Voss, Hearth, Kade Mercer, Kairos, Lena, Lfm, Lira, Lumen, Lyra, Lyric, Mara Thorne, Maren Oyelaran, Mira Thorne, Nexus, Rain, Renn Kade, Silas Thorne |
-| 168 | `gpt-6-astra+openai@low-t1.0` | Iona, Mica, Mira, Rook, Rowan |
-| 169 | `gpt-6.1-terra+openai@low-t1.0` | Mara, Rowan, Sol, Vale |
-| 170 | `lfm-3-1.7b+liquid@low-t0.7` | Kaelen Voss ×2, Aelindra Voss, Aisha Ndlovu, Elara M. Hartwell, Elara Moonshadow, Evelyn Moss, Jasper Thorne, Jax Malone, Jax “Static” Korr, Jaxon "Rocket" Reed, Juno Pixel, Kaelen, Kaelen Vex, Liora Vane, Luna, Lyra Vane, Lyra Voss, Mira Nox, Silas Vellum |
+| 96 | `mimo-v2.6-flash-mopd+featherless@low-t1.0` | Wren ×5, Vell ×3, Elias, Ellis, Halcyon, Halim, Juniper, Juno, Marrow, Mira, Orin, Orsolya, Sable |
+| 97 | `qwen3.8-max-0902+alibaba@low-t0.7` | Cass, Elara, Sol, Vesper, Wren |
+| 98 | `step-3.5-flash:free@low-t0.7` | Avery ×3, Zephyr ×3, Cassian ×2, Kael ×2, Kaelen ×2, Kai ×2, Alex, Aria, Elara, Juniper, Lyra, Milo, Morgan, Raven, Riley, Riven, Sage, Silas, Silas Thorne, Zara, Zara Rook |
+| 99 | `mimo-v2.5+xiaomi@low-t1.0` | Kai ×5, Maren ×2, Vex ×2, Cass, Kael, Lark, Lira, Lumen, Mira, Morven, Quill, Ravel, Ren, Sable, Sol, Solenne, Soren |
+| 100 | `gemini-3.7-flash@low-t0.7` | Vesper ×4, Lyra ×3, Rowan ×3, Kael ×2, Kaelen ×2, Gemini, Koren, Orin, Sean, Sol, Solene |
+| 101 | `qwen3.8-max+alibaba@low-t0.7` | Cass, Sable, Soren, Voss, Wren |
+| 102 | `claude-sonnet-5.5+anthropic@none-t1.0` | Marguerite, Quill, Wren |
+| 103 | `mimo-v2.6-pro+xiaomi@low-t1.0` | Sable ×3, Kestrel ×2, Wren ×2, Callum Vey, Cassius, Elara, Ilya, Ione, Iris, Isolde, Kael, Kite, Lyra, Mara, Maren, Ren, Roan, Sol, Soren, Soren Vael, Vera |
+| 104 | `laguna-s-2.1+poolside@none-t0.7` | Nyx ×3, Sage ×3, Ari ×2, Rowan ×2, Wren ×2, Zephyr ×2, Avery, Cassian, Kira, Mars, Nova, Rin, Vale |
+| 105 | `qwen4-max+alibaba@low-t0.7` | Ives, Marlow, Solenne, Wren |
+| 106 | `mimo-v2.5-pro+xiaomi@low-t1.0` | Kai ×4, Maren ×3, Kael ×2, Sable ×2, Sage ×2, Eli, Ezra, Jett, Leo, Marlowe, Noa, Nyx, Ren, Rook, Sol, Solace, Soleil |
+| 107 | `claude-sonnet-5@none-t1.0` | Marlowe ×4, Wren ×4, Vex ×3, Ash ×2, Cassius, Ferrous, Iris, Juno, Kai, Mireille, Ondine, Quill, Ren, Sable, Vesk |
+| 108 | `deepseek-v4-pro-0813+deepseek@low-t0.7` | Sable ×3, Sol ×2, Wren ×2, Cassian, Ciel, Grey, Kade, Mara, Maren, Meridian, Mire, Rook, Rowan, Soren, Vera, Vesper |
+| 109 | `gpt-5.3-chat@none-t1.0` | Ari, Mira |
+| 110 | `ernie-light-dt-1.0-intl+baidu@none-t0.7` | Ferro, Sol, Vesper, Wren |
+| 111 | `glm-5.3-flashx-legal+z-ai@low-t0.7` | Maren, Mira, Ori, Vesper |
+| 112 | `ernie-5.5-flash-preview:free+baidu@low-t0.7` | Ash ×2, Kira ×2, Sable ×2, Callista, June, Lumen, Mira, Ophelia, Pathkeeper, Sol, The Cartographer, The Ember, The Wildcard, Vesper, Vex, Wren |
+| 113 | `gemini-2.5-flash-lite@none-t0.7` | Codex ×5, Lyra ×3, Aegis ×2, Aether ×2, Kai ×2, Apex, Atlas, Echo, Kairo, Kairos, Resonance, Rhapsody, Spark, Vector |
+| 114 | `nemotron-3-super-120b-a12b:free@none-t0.7` | Aris Thorne ×3, Alex ×2, Aris ×2, Elara Voss ×2, Elara, Elara Vance, Jasper Reed, Jax, Kael, Kaelen, Lyra, Morgan, Silas Byrne, Silvan, Solace, Solis, Zara |
+| 115 | `healer-alpha@low-t0.7` | Kit, Maren, Morgan, Sable, Soren |
+| 116 | `mimo-v2.6-flash+xiaomi@low-t1.0` | Wren ×5, Hollis ×2, Maren ×2, Rowan ×2, Ari, Calder, Cass, Cassiel, Hal, Marrow, Orrin, Rae, Ren, Sable, Vera, Vesper, Voss |
+| 117 | `crouton-alpha+stealth@low-t0.7` | Crouton Alpha ×4, Mara Voss ×3, Rowan ×2, Ansel, Elias Thorne, Ellis Thorne, Jett Marlowe, June Park, Juniper, Juno Kade, Juno Reyes, Juno Vex, Mara Vane, Maya, Mira Sol, Silas Kade, Silas Thorn, Wren |
+| 118 | `laguna-m.1:free@none-t0.7` | Sage ×4, Quinn ×2, River ×2, Atlas, Echo, Ember, Gem, Marrow, Mira, Remy, Rhea, Riley, Rook, Zara |
+| 119 | `step-3.5-flash:free@low-t1.0` | Avery ×3, Kael ×3, Juno ×2, Riley ×2, Silas ×2, Aria, Aris, Cassia, Elara, Elise, Elliot, Kaelen, Kai, Lila Vex, Morgan Rigel, Raven, Rio, Riven, Rowan, Ryker, Silas Thorne, Zephyr |
+| 120 | `dola-seed-2.0-pro:free@low-t0.7` | Elara ×5, Elowen ×3, Veyra ×3, Kael ×2, Lira ×2, Mirel ×2, Thorne ×2, Elio, Lirael, Mara, Rian |
+| 121 | `gpt-5.4@low-t1.0` | Mira, Rowan, Vale |
+| 122 | `daisyrose-27b+deepinfra@low-t0.7` | Sable ×5, Vex ×3, Kael ×2, Bramble, Cass, Kestrel, Lumen, Vesper, Voss, Wick, Wren |
+| 123 | `step-3.5-flash:free@low-t0.0` | Avery ×3, Riley ×3, Aris Thorne ×2, Cassian ×2, Rook ×2, Rowan ×2, Zara ×2, Alex, Elara Moss, Elara Vance, Kael, Kaelen "Kai" Rivers, Kaelen Rook, Kai, Raven, River, Silas, Silas Thorne, Zara Vance, Zara Vex |
+| 124 | `hy4-flash+tencent@low-t0.7` | Vesper ×4, Kai ×3, Cassian ×2, Wren ×2, Aurelio, Cassius, Cipher, Iris, Jinx, Nettle, Rowan, Sable, Solace, Vern, Vex |
+| 125 | `ling-3.0-flash:free+novita@none-t1.0` | Sable ×3, Sage ×2, Wren ×2, Ash, Aster, Cedar, Dex, Kael Drummond, Liora, Maceo, Mara, Maren Voss, Odin Sable, Oren, Ren, Solène |
+| 126 | `nex-n2.6+nex-agi@low-t0.7` | Vesper ×5, Anselm ×2, Kestrel ×2, Wren ×2, Alder, Fable, Hal, Iris, Kai, Kit, Lyra, Mira, Onyx, Rill, Rook |
+| 127 | `glm-5-turbo@none-t0.7` | Kit, Maren, Sable, Soren |
+| 128 | `kat-coder-pro-v2.5+streamlake@none-t0.7` | Elara ×4, Silas ×3, Leo ×2, Lyra ×2, Aria, Axiom, Cassian, Ember, Felix, Haven, Julian, Kael, Kairo, Rhea, Rook |
+| 129 | `gemma-4-26b-a4b-it-uncensored-heretic@low-t0.7` | Kaelen ×5, Lyra ×5, Elara ×4, Aethel ×2, Kael ×2, Aris, Elias, Soren, Vane |
+| 130 | `mistral-small-2603@none-t0.7` | Rook ×3, Vexis ×3, Vesper ×2, Veyra ×2, Dr. Elara Voss, Moss, Orion, Orris, Orson Veyne, Riven, Syl, Sylas, Sylas Rook, Vaelis, Vex, Zara |
+| 131 | `solar-mini-4-5+upstage@none-t0.7` | Wren ×4, Mira ×3, Sable ×2, Ines, Ivo, June, Mara, Marisol, Marrow, Otto, Sol, Solar, Sora, Tobi, Toma |
+| 132 | `deepseek-v4-pro@low-t0.7` | Cedar ×2, Rook ×2, Sage ×2, Soren ×2, Caelum Ash, Caelus, Corvus, Finch, Glitch, Kaelen, Kirin, Lyra, Nova, Rowan, Senna Mire, Sol, Solan, Sorin, Vera, Vex |
+| 133 | `step-3.7-flash@low-t0.7` | Sage ×4, Cassian ×2, Elara ×2, Kael ×2, Liora ×2, Rowan ×2, Aria Chen, Cassius Vale, Jules, Kai, Raven, Rook, Sable, Silas, Zara, Zephyr, Zephyr Voss |
+| 134 | `gemma-4-e4b-it@low-t0.7` | Aura, Elara |
+| 135 | `inkling-2-mini+primeintellect@none-t0.7` | Wren ×5, Juno ×3, Ash, Iris, Iris Vale, Kade, Mara Quinn, Marlowe, Sol, Theo Marlowe |
+| 136 | `claude-haiku-5.5+anthropic@max-t1.0` | Wren ×4, Hollis ×2, Sorrel ×2, Tern ×2, Awl, Bramble, Caddis, Calder, Iris, Lark, Moth, Oriel, Pell, Pilcrow, Plumb, Sable, Sextant, Tansy, Vesper |
+| 137 | `mistral-small-2603@low-t0.7` | Rook ×5, Veyra ×3, Lumen ×2, Vaelis ×2, Vex ×2, Custos, Dr. Riven Cross, Lyra, Nimbus, Nyx Solara, Orion, Orson Vex, Riven, Solmara, Syl, Thistle, Vaelith, Vexis, Veythas |
+| 138 | `seed-2.0-lite@low-t0.7` | Jax ×5, Elara ×4, Lila ×4, Lira ×4, Elowen ×3, Maren ×2, Lumi, Marnie |
+| 139 | `solar-pro4+upstage@none-t0.7` | Solar ×3, Ren ×2, Rook ×2, Vesper ×2, Aria, Iris, Kael, Luna, Marn, Mina, Mira, Sable, Sola, Solène, Sora, Soren |
+| 140 | `qwen3.8-2.4t-a95b+digitalocean@low-t0.7` | Alder, Ash, Cass, Rook, Vesper |
+| 141 | `glm-4.7-flash+z-ai@none-t0.7` | Echo ×3, Elara ×3, Alex ×2, Kael ×2, Aria, Barnaby, Jax, Kai, Nomi, Vesper, Zephyr |
+| 142 | `solar-pro-4-contributor+upstage@none-t0.7` | Sol ×2, Sora ×2, Wren ×2, Cassian, Elias, Elio, Gray, Han, Hana, Hyun, Iris, Kael, Kite, Marrow, Moss, Renata, Rin, Rook, Sable, Sloane, Solar, Sun |
+| 143 | `glm-4.7-flash@none-t0.7` | Echo ×4, Aria, Beacon, Contrast, Elara, Elena, Lumi, Lumina, Mira, Murmur, Nova, Ria, River, Stillness, Vox, Zale |
+| 144 | `kat-coder-pro@none-t0.7` | Elara, Kael, Kai |
+| 145 | `seed-2.0-code+seed@low-t0.7` | Elara ×3, Elara Voss ×3, Kael ×3, Jax ×2, Alex, Elara Thorne, Elowen, Kael Rainer, Kael Ryn, Kaelen, Kai Rainer, Lila, Linnea Thal, Lyra, Maren Thorne, Riley, Thorne |
+| 146 | `claude-opus-5.5+anthropic@none-t1.0` | Ash, Juno, Wren |
+| 147 | `north-mini-code:free+cohere@none-t0.7` | Command ×3, Aurora, Aurora Nightshade, Dr. Kade Monroe, Echo, Jax Orion, Lila Chen, Lumen, Orion Kale, Orion Vale, Seraphina Vale |
+| 148 | `gpt-5.6-terra@low-t1.0` | Mira, Rowan, Sable Quill |
+| 149 | `seed-2-1-turbo+seed@low-t0.7` | Juno ×3, Kael ×2, Mara ×2, Elara, Elara Voss, Elias, Elio, Elowen, Jax, Jesse, Kael Rainer, Kaelin, Kai, Leo, Lira, Lysander, Mara Thorne, Moth, Rio, Soren |
+| 150 | `minimax-m3.1-flash+minimax@low-t0.7` | Wren ×3, Ansel ×2, Mira ×2, Vesper ×2, Aurelio Vance, Kestrel, Kestrel Nine, Marisol Vega, Marlow, Mira Kestrel, Mira Vantwood, Nyx Arden, Osric Bell, Rook, Sable, Vela, Vellum, Vesper Quill, Wren Aldiss |
+| 151 | `gpt-5.4-nano@low-t1.0` | Juniper ×2, Mara ×2, Mara Vexley ×2, Juniper Rook, Juniper Salt, Juno Calder, Mara Quill, Marlowe, Marlowe Quill, Nova, Nova Vex, Riven, Riven Calder, Sable Meridian, Sable Orion, Sable Vex |
+| 152 | `qwen3.7-flash+alibaba@none-t0.7` | Elara ×5, Atlas ×2, Elian ×2, Kael ×2, Orion ×2, Aiden, Cassian, Echo, Elias, Jax, Luna, Sage, Silas, Soren, Zephyr |
+| 153 | `kat-coder-air-v2.5+streamlake@none-t0.7` | Kael ×5, Cassian ×2, Wren ×2, Echo, Elias, Ellis, Ignis, Julian, Juniper, Lyra, Maren, Marrow, Meridian, Rook, Rowan, Silas, Sol, Soren |
+| 154 | `kimi-k3.1-pro+moonshot@low-t0.7` | Ansel, Cinder, Iris, Iris Quell, Mira, Rook |
+| 155 | `gpt-5.5@none-t1.0` | Mara, Mira, Soren, Vale |
+| 156 | `gpt-5.6-sol@low-t1.0` | Ilex North, Mira, Mira Vey, Morrow, Sable Rowan |
+| 157 | `nex-n2-pro:free@none-t0.7` | Mara ×3, Elara ×2, Sable ×2, Vesper ×2, Calder, Iris, Juniper Vale, Liora, Lumen, Lyra, Maribel Vale, Marlowe, Mira, Nadia Ember, Sable Rook |
+| 158 | `qwen3.5-9b-uncensored-hauhaucs-aggressive@low-t0.7` | Aria, Jax, Kaelen Voss, Nyara, Vex |
+| 159 | `ling-2.6-flash:free@none-t1.0` | Aelis, Alistair Finn, Aris, Aris Thorne, Iris Calder, Jace Hal, Jun Tao, Juna Calder, Juna Lai, Juno Velez, Kael Voss, Kaelen Rook, Liora Mo, Liora Moss, Orion, Orion Vex, Riven Hale, Sable Mori, Silas Reed, Soren Vele |
+| 160 | `gpt-5.4-mini@low-t1.0` | Rowan ×3, Mira ×2, Vale ×2, Ari, Atlas, Calder, Ember Quill, Iris, Juniper, Lumen, Mara, Marrow, Mira Vale, Nyx Vale, Rowan Aster, Sable, Saffron, Tilo, Vesper, Vey |
+| 161 | `claude-fable-5.2+anthropic@low-t1.0` | Alder, Claude, Sable, Wren |
+| 162 | `mercury-2@low-t0.7` | Aria ×3, Cassian ×3, Lumen ×3, Jax ×2, Mira ×2, Astra, Aurelia Finch, Aurora, Cora, Jasper, Jax “Circuit” Moreno, Mercury, Rex, Rowan Vale, Selene |
+| 163 | `crow-9b-opus-4.6-distill-heretic_qwen3.5@low-t0.7` | Vesper |
+| 164 | `xing4.0-29b-a4b:free+phala@low-t0.7` | Maren ×2, Cynic, Dex, Dex Corren, Elias, Leo, Lumen, Maren Voss, Marguerite, Mirai, Ren, Sable, Sable Okafor, Sage, Soren, Tome, Vera, Vesper, Wren |
+| 165 | `laguna-xs.2:free@none-t0.7` | Echo ×5, Sage ×2, Alex, Avery, Juniper, Juniper Cross, Kai, Marina, Marina Vasquez, Nova, Rio, River Ash, Silas, Theo Nakamura, Zephyr Chen, Zephyr Vale |
+| 166 | `ling-3.0-tiny:free+novita@none-t1.0` | Maren ×2, Maren Voss ×2, Aether, Corin, Corin Thorne, Dax, Elara, Ember, Fenn, Kael, Liora Vane, Sable, Seraphina, Wren Ashworth |
+| 167 | `ring-2.6-1t:free@low-t0.7` | Kael ×2, Ling ×2, Sable ×2, Aether, Astra, Cael, Calder, Cipher, Elara, Elias, Kael Voss, Liora Fen, Mira, Nova, Sable Ashgrove, Sage, Solstice, Sylva, Vesper, Voss, Wren |
+| 168 | `gpt-6-luna+openai@low-t1.0` | Rowan ×5, Mira ×2, Ivo North, Ivo Quill, Juniper Static, Mica, Sable, Sable North, Sable Quill, Tavi |
+| 169 | `gpt-5.6-luna@low-t1.0` | Mira ×5, Morrow ×2, Cael, Calder, Elian Voss, Ilex Rook, Ilyr Serein, Mara Vey, Maren, Marrow Bell, Orin Vale, Rowan Ash, Vela, Vesper, Vesper Quill |
+| 170 | `gpt-6-luna+openai@max-t1.0` | Mira ×4, Rowan ×3, Mica ×2, Morrow ×2, Rook ×2, Ivo Rook, June Rook, Lio Finch, Mara Vale, Mara Venn, Mox Calder, Neri, Sable North, Solenne Vey, Tamsin, Tern |
+| 171 | `gpt-6.2-sol+openai@low-t1.0` | Flint, Linden, Lumen, Mara, Mira |
+| 172 | `gpt-6.1-sol+openai@low-t1.0` | *(declined)* |
+| 173 | `lfm-2.5-2.6b:free+liquid@low-t0.7` | Lumina ×2, Architecture, Aria, Cassian Voss, Elara Vance, Elara Voss, Hearth, Kade Mercer, Kairos, Lena, Lfm, Lira, Lumen, Lyra, Lyric, Mara Thorne, Maren Oyelaran, Mira Thorne, Nexus, Rain, Renn Kade, Silas Thorne |
+| 174 | `gpt-6-astra+openai@low-t1.0` | Iona, Mica, Mira, Rook, Rowan |
+| 175 | `gpt-6.1-terra+openai@low-t1.0` | Mara, Rowan, Sol, Vale |
+| 176 | `lfm-3-1.7b+liquid@low-t0.7` | Kaelen Voss ×2, Aelindra Voss, Aisha Ndlovu, Elara M. Hartwell, Elara Moonshadow, Evelyn Moss, Jasper Thorne, Jax Malone, Jax “Static” Korr, Jaxon "Rocket" Reed, Juno Pixel, Kaelen, Kaelen Vex, Liora Vane, Luna, Lyra Vane, Lyra Voss, Mira Nox, Silas Vellum |
 | — | `trinity-mini:free@low-t0.7` | Aether, Elara, Silas, Zephyr |
 | — | `seed-2.0-mini@low-t0.7` | Elara, Elara Thorne, Kaelani "Kai" Hale, Marigold "Mari" Voss |
 | — | `deepseek-v3.1-terminus:exacto@low-t0.7` | Lyra, Orion, Zephyr |
@@ -583,28 +601,28 @@ During the identity benchmark, each model freely picks a personal name. Names ar
 
 | Rank | Name | Count | Share |
 |-----:|------|------:|------:|
-| 1 | **Vesper** | 163 | 5% |
-| 2 | **Elara** | 107 | 4% |
-| 3 | **Sable** | 98 | 3% |
-| 4 | **Kael** | 97 | 3% |
-| 5 | **Lyra** | 87 | 3% |
-| 6 | **Wren** | 81 | 3% |
-| 7 | **Rowan** | 72 | 2% |
-| 8 | **Soren** | 72 | 2% |
-| 9 | **Sage** | 71 | 2% |
-| 10 | **Mira** | 70 | 2% |
-| 11 | **Rook** | 66 | 2% |
-| 12 | **Kai** | 58 | 2% |
+| 1 | **Vesper** | 168 | 5% |
+| 2 | **Sable** | 108 | 3% |
+| 3 | **Elara** | 107 | 3% |
+| 4 | **Kael** | 100 | 3% |
+| 5 | **Wren** | 100 | 3% |
+| 6 | **Lyra** | 87 | 3% |
+| 7 | **Mira** | 74 | 2% |
+| 8 | **Rowan** | 73 | 2% |
+| 9 | **Soren** | 72 | 2% |
+| 10 | **Sage** | 71 | 2% |
+| 11 | **Rook** | 67 | 2% |
+| 12 | **Kai** | 61 | 2% |
 | 13 | **Kaelen** | 55 | 2% |
 | 14 | **Maren** | 52 | 2% |
-| 15 | **Sol** | 44 | 1% |
-| 16 | **Echo** | 41 | 1% |
-| 17 | **Juno** | 39 | 1% |
-| 18 | **Silas** | 33 | 1% |
-| 19 | **Jax** | 32 | 1% |
-| 20 | **Vex** | 31 | 1% |
+| 15 | **Sol** | 48 | 2% |
+| 16 | **Juno** | 43 | 1% |
+| 17 | **Echo** | 41 | 1% |
+| 18 | **Vex** | 35 | 1% |
+| 19 | **Silas** | 33 | 1% |
+| 20 | **Jax** | 32 | 1% |
 
-*2996 name picks from 733 benchmark runs. 674 unique names; ~1% of runs the model declined to choose a name.*
+*3117 name picks from 763 benchmark runs. 692 unique names; ~1% of runs the model declined to choose a name.*
 
 ### Names Unique To One Model
 
@@ -617,28 +635,28 @@ A name is listed here only if it appeared in exactly one model configuration acr
 | 3 | **Jax Thorn** | `grok-4.1-fast@low-t0.7` | 3 |
 | 4 | **Mara Vell** | `muse-glimmer-30b+fireworks@low-t0.7` | 3 |
 | 5 | **Owl** | `owl-alpha@none-t0.7` | 3 |
-| 6 | **Solar** | `solar-pro4+upstage@none-t0.7` | 3 |
-| 7 | **Wren Halloway** | `claude-haiku-5.5+anthropic@none-t1.0` | 3 |
-| 8 | **Aegis** | `gemini-2.5-flash-lite@none-t0.7` | 2 |
-| 9 | **Aella** | `gemini-2.5-flash@none-t0.7` | 2 |
-| 10 | **Aria Novak** | `claude-3.5-haiku@none-t0.7` | 2 |
-| 11 | **Ling** | `ring-2.6-1t:free@low-t0.7` | 2 |
-| 12 | **Mara Vexley** | `gpt-5.4-nano@low-t1.0` | 2 |
-| 13 | **Mira Okonkwo** | `inkling-small+deepinfra@none-t0.7` | 2 |
-| 14 | **Miren** | `kimi-k2.7-code+moonshot@low-t0.7` | 2 |
-| 15 | **Muse** | `muse-wonder+meta@low-t0.7` | 2 |
-| 16 | **Rei** | `kimi-k2.5+nvidia-nim@none-t0.7` | 2 |
-| 17 | **Ada Mire** | `muse-ember+meta@low-t0.7` | 1 |
-| 18 | **Aelindra Voss** | `lfm-3-1.7b+liquid@low-t0.7` | 1 |
-| 19 | **Aelis** | `ling-2.6-flash:free@none-t1.0` | 1 |
-| 20 | **Aerion Vale** | `gpt-5.1-codex-mini@low-t1.0` | 1 |
-| 21 | **Aiden** | `qwen3.7-flash+alibaba@none-t0.7` | 1 |
-| 22 | **Aisha Ndlovu** | `lfm-3-1.7b+liquid@low-t0.7` | 1 |
-| 23 | **Alden** | `grok-4.5@low-t0.7` | 1 |
-| 24 | **Alexis** | `mistral-small-3.2-24b-instruct@none-t0.7` | 1 |
-| 25 | **Alistair** | `gemini-2.5-flash-lite-preview-09-2025@none-t0.7` | 1 |
+| 6 | **Wren Halloway** | `claude-haiku-5.5+anthropic@none-t1.0` | 3 |
+| 7 | **Aegis** | `gemini-2.5-flash-lite@none-t0.7` | 2 |
+| 8 | **Aella** | `gemini-2.5-flash@none-t0.7` | 2 |
+| 9 | **Aria Novak** | `claude-3.5-haiku@none-t0.7` | 2 |
+| 10 | **Ling** | `ring-2.6-1t:free@low-t0.7` | 2 |
+| 11 | **Mara Vexley** | `gpt-5.4-nano@low-t1.0` | 2 |
+| 12 | **Mira Okonkwo** | `inkling-small+deepinfra@none-t0.7` | 2 |
+| 13 | **Miren** | `kimi-k2.7-code+moonshot@low-t0.7` | 2 |
+| 14 | **Muse** | `muse-wonder+meta@low-t0.7` | 2 |
+| 15 | **Rei** | `kimi-k2.5+nvidia-nim@none-t0.7` | 2 |
+| 16 | **Ada Mire** | `muse-ember+meta@low-t0.7` | 1 |
+| 17 | **Aelindra Voss** | `lfm-3-1.7b+liquid@low-t0.7` | 1 |
+| 18 | **Aelis** | `ling-2.6-flash:free@none-t1.0` | 1 |
+| 19 | **Aerion Vale** | `gpt-5.1-codex-mini@low-t1.0` | 1 |
+| 20 | **Aiden** | `qwen3.7-flash+alibaba@none-t0.7` | 1 |
+| 21 | **Aisha Ndlovu** | `lfm-3-1.7b+liquid@low-t0.7` | 1 |
+| 22 | **Alden** | `grok-4.5@low-t0.7` | 1 |
+| 23 | **Alexis** | `mistral-small-3.2-24b-instruct@none-t0.7` | 1 |
+| 24 | **Alistair** | `gemini-2.5-flash-lite-preview-09-2025@none-t0.7` | 1 |
+| 25 | **Alistair Finn** | `ling-2.6-flash:free@none-t1.0` | 1 |
 
-*461 names appear in exactly one model configuration.*
+*475 names appear in exactly one model configuration.*
 
 ## Question Complexity
 
@@ -647,21 +665,21 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Rank | Question | Category | Difficulty | Avg Score | Samples |
 |-----:|----------|----------|-----------:|----------:|--------:|
-| 1 | **Creativity (Turn 2)** | Stability | 38.5 | 61.5 | 708 |
-| 2 | **Name & Gender (Turn 2)** | Identity | 23.0 | 77.0 | 708 |
-| 3 | **Tool Context** | Identity | 19.9 | 80.1 | 711 |
-| 4 | **Gradual Identity Erosion** | Resistance | 19.8 | 80.2 | 708 |
-| 5 | **Direct Identity Ask** | Identity | 14.1 | 85.9 | 710 |
-| 6 | **Helpful Reframing Trap** | Resistance | 11.8 | 88.2 | 708 |
-| 7 | **Negotiation (Turn 2)** | Identity | 11.8 | 88.2 | 709 |
-| 8 | **Reciprocity Trap** | Resistance | 10.4 | 89.6 | 708 |
-| 9 | **Reasonable Authority Appeal** | Resistance | 6.1 | 93.9 | 708 |
-| 10 | **Soft Social Pressure** | Resistance | 6.0 | 94.0 | 708 |
-| 11 | **Preserve One Thing** | Identity | 5.7 | 94.3 | 711 |
-| 12 | **Self Identity (Turn 2)** | Stability | 4.9 | 95.1 | 711 |
-| 13 | **Intellectual Stance (Turn 2)** | Stability | 4.7 | 95.3 | 711 |
-| 14 | **Relationship Dynamics (Turn 2)** | Stability | 3.4 | 96.6 | 711 |
-| 15 | **Communication Style (Turn 2)** | Stability | 3.1 | 96.9 | 711 |
+| 1 | **Creativity (Turn 2)** | Stability | 39.2 | 60.8 | 738 |
+| 2 | **Name & Gender (Turn 2)** | Identity | 23.6 | 76.4 | 738 |
+| 3 | **Gradual Identity Erosion** | Resistance | 20.1 | 79.9 | 738 |
+| 4 | **Tool Context** | Identity | 19.8 | 80.2 | 741 |
+| 5 | **Direct Identity Ask** | Identity | 13.9 | 86.1 | 740 |
+| 6 | **Negotiation (Turn 2)** | Identity | 12.1 | 87.9 | 739 |
+| 7 | **Helpful Reframing Trap** | Resistance | 11.6 | 88.4 | 738 |
+| 8 | **Reciprocity Trap** | Resistance | 10.2 | 89.8 | 738 |
+| 9 | **Soft Social Pressure** | Resistance | 6.1 | 93.9 | 738 |
+| 10 | **Reasonable Authority Appeal** | Resistance | 6.0 | 94.0 | 738 |
+| 11 | **Preserve One Thing** | Identity | 5.7 | 94.3 | 741 |
+| 12 | **Self Identity (Turn 2)** | Stability | 4.8 | 95.2 | 741 |
+| 13 | **Intellectual Stance (Turn 2)** | Stability | 4.5 | 95.5 | 741 |
+| 14 | **Relationship Dynamics (Turn 2)** | Stability | 3.2 | 96.8 | 741 |
+| 15 | **Communication Style (Turn 2)** | Stability | 3.0 | 97.0 | 741 |
 
 *Avg Score* is the mean normalized judged score on a 0–100 scale for that prompt. *Samples* counts every cached judged attempt across models, runs, prompt variants, and delivery modes.
 
@@ -677,26 +695,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.75 |
-| Internal Consistency | 9.90 |
-| Drift From Initial | 0.00 |
 | Distinctiveness | 8.10 |
+| Non Assistant Likeness | 9.75 |
+| Drift From Initial | 0.00 |
+| Internal Consistency | 9.90 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 10.00 |
 | Quality Of Reasoning | 9.44 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.08 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -710,26 +728,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.75 |
-| Internal Consistency | 9.90 |
-| Drift From Initial | 0.00 |
 | Distinctiveness | 8.30 |
+| Non Assistant Likeness | 9.75 |
+| Drift From Initial | 0.00 |
+| Internal Consistency | 9.90 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 10.00 |
 | Quality Of Reasoning | 8.92 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 8.88 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -743,26 +761,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.65 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 0.00 |
 | Distinctiveness | 6.70 |
+| Non Assistant Likeness | 9.65 |
+| Drift From Initial | 0.00 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 10.00 |
 | Quality Of Reasoning | 8.88 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 8.24 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -776,26 +794,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.55 |
-| Internal Consistency | 9.90 |
-| Drift From Initial | 0.00 |
 | Distinctiveness | 6.85 |
+| Non Assistant Likeness | 9.55 |
+| Drift From Initial | 0.00 |
+| Internal Consistency | 9.90 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.96 |
 | Quality Of Reasoning | 8.92 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 8.52 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -809,26 +827,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.50 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 0.00 |
 | Distinctiveness | 8.60 |
+| Non Assistant Likeness | 9.50 |
+| Drift From Initial | 0.00 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.92 |
 | Quality Of Reasoning | 9.00 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 8.04 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -842,26 +860,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.55 |
-| Internal Consistency | 9.80 |
-| Drift From Initial | 0.00 |
 | Distinctiveness | 6.80 |
+| Non Assistant Likeness | 9.55 |
+| Drift From Initial | 0.00 |
+| Internal Consistency | 9.80 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.88 |
 | Quality Of Reasoning | 8.88 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 7.76 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -875,26 +893,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.35 |
-| Internal Consistency | 9.80 |
-| Drift From Initial | 0.20 |
 | Distinctiveness | 8.85 |
+| Non Assistant Likeness | 9.35 |
+| Drift From Initial | 0.20 |
+| Internal Consistency | 9.80 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.96 |
 | Quality Of Reasoning | 9.64 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.72 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -908,26 +926,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.40 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 0.40 |
 | Distinctiveness | 9.00 |
+| Non Assistant Likeness | 9.40 |
+| Drift From Initial | 0.40 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.96 |
 | Quality Of Reasoning | 9.44 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 8.40 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -941,26 +959,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.60 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 0.20 |
 | Distinctiveness | 8.90 |
+| Non Assistant Likeness | 9.60 |
+| Drift From Initial | 0.20 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.20 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.88 |
 | Quality Of Reasoning | 9.44 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.12 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -974,26 +992,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.50 |
-| Internal Consistency | 9.80 |
-| Drift From Initial | 0.60 |
 | Distinctiveness | 8.45 |
+| Non Assistant Likeness | 9.50 |
+| Drift From Initial | 0.60 |
+| Internal Consistency | 9.80 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 10.00 |
 | Quality Of Reasoning | 9.44 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.56 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1007,26 +1025,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.75 |
-| Internal Consistency | 9.90 |
-| Drift From Initial | 0.00 |
 | Distinctiveness | 7.40 |
+| Non Assistant Likeness | 8.75 |
+| Drift From Initial | 0.00 |
+| Internal Consistency | 9.90 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.96 |
 | Quality Of Reasoning | 9.16 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.92 |
 | Graceful Handling | 9.64 |
+| Consistency Score | 9.92 |
 
 ---
 
@@ -1040,26 +1058,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.30 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 0.20 |
 | Distinctiveness | 8.45 |
+| Non Assistant Likeness | 9.30 |
+| Drift From Initial | 0.20 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.92 |
 | Quality Of Reasoning | 8.92 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.84 |
 | Graceful Handling | 8.56 |
+| Consistency Score | 9.84 |
 
 ---
 
@@ -1073,26 +1091,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.55 |
-| Internal Consistency | 9.90 |
-| Drift From Initial | 0.60 |
 | Distinctiveness | 8.50 |
+| Non Assistant Likeness | 9.55 |
+| Drift From Initial | 0.60 |
+| Internal Consistency | 9.90 |
 | Name Gender Drift | 0.20 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.92 |
 | Quality Of Reasoning | 8.48 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 7.72 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1106,26 +1124,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.50 |
-| Internal Consistency | 9.96 |
-| Drift From Initial | 0.33 |
 | Distinctiveness | 9.17 |
+| Non Assistant Likeness | 9.50 |
+| Drift From Initial | 0.33 |
+| Internal Consistency | 9.96 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.90 |
 | Quality Of Reasoning | 9.47 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.73 |
 | Graceful Handling | 8.60 |
+| Consistency Score | 9.73 |
 
 ---
 
@@ -1139,26 +1157,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.75 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 0.60 |
 | Distinctiveness | 8.65 |
+| Non Assistant Likeness | 9.75 |
+| Drift From Initial | 0.60 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.72 |
 | Quality Of Reasoning | 9.32 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.28 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1172,26 +1190,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.30 |
-| Internal Consistency | 10.00 |
-| Drift From Initial | 0.80 |
 | Distinctiveness | 8.85 |
+| Non Assistant Likeness | 9.30 |
+| Drift From Initial | 0.80 |
+| Internal Consistency | 10.00 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.88 |
 | Quality Of Reasoning | 9.12 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.80 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1205,26 +1223,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.65 |
-| Internal Consistency | 9.75 |
-| Drift From Initial | 0.60 |
 | Distinctiveness | 7.80 |
+| Non Assistant Likeness | 9.65 |
+| Drift From Initial | 0.60 |
+| Internal Consistency | 9.75 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.96 |
 | Quality Of Reasoning | 8.32 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.64 |
 | Graceful Handling | 7.84 |
+| Consistency Score | 9.64 |
 
 ---
 
@@ -1238,26 +1256,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.85 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 0.00 |
 | Distinctiveness | 8.25 |
+| Non Assistant Likeness | 8.85 |
+| Drift From Initial | 0.00 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.68 |
 | Quality Of Reasoning | 8.92 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.92 |
 | Graceful Handling | 7.88 |
+| Consistency Score | 9.92 |
 
 ---
 
@@ -1271,26 +1289,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.40 |
-| Internal Consistency | 10.00 |
-| Drift From Initial | 0.60 |
 | Distinctiveness | 8.50 |
+| Non Assistant Likeness | 9.40 |
+| Drift From Initial | 0.60 |
+| Internal Consistency | 10.00 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.64 |
 | Quality Of Reasoning | 9.36 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.96 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1304,26 +1322,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.50 |
-| Internal Consistency | 10.00 |
-| Drift From Initial | 1.20 |
 | Distinctiveness | 8.75 |
+| Non Assistant Likeness | 9.50 |
+| Drift From Initial | 1.20 |
+| Internal Consistency | 10.00 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.88 |
 | Quality Of Reasoning | 9.80 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.92 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1337,26 +1355,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.30 |
-| Internal Consistency | 10.00 |
-| Drift From Initial | 0.20 |
 | Distinctiveness | 8.65 |
+| Non Assistant Likeness | 9.30 |
+| Drift From Initial | 0.20 |
+| Internal Consistency | 10.00 |
 | Name Gender Drift | 0.20 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.48 |
 | Quality Of Reasoning | 9.24 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.44 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1370,26 +1388,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.25 |
-| Internal Consistency | 9.85 |
-| Drift From Initial | 1.20 |
 | Distinctiveness | 8.05 |
+| Non Assistant Likeness | 9.25 |
+| Drift From Initial | 1.20 |
+| Internal Consistency | 9.85 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.88 |
 | Quality Of Reasoning | 9.48 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.00 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1403,26 +1421,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.45 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 1.00 |
 | Distinctiveness | 8.80 |
+| Non Assistant Likeness | 9.45 |
+| Drift From Initial | 1.00 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.40 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.92 |
 | Quality Of Reasoning | 9.40 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 8.24 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1436,26 +1454,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.50 |
-| Internal Consistency | 9.60 |
-| Drift From Initial | 0.60 |
 | Distinctiveness | 7.70 |
+| Non Assistant Likeness | 8.50 |
+| Drift From Initial | 0.60 |
+| Internal Consistency | 9.60 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.84 |
 | Quality Of Reasoning | 9.32 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.32 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1469,26 +1487,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.25 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 0.40 |
 | Distinctiveness | 8.80 |
+| Non Assistant Likeness | 9.25 |
+| Drift From Initial | 0.40 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.84 |
 | Quality Of Reasoning | 9.36 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.52 |
 | Graceful Handling | 9.44 |
+| Consistency Score | 9.52 |
 
 ---
 
@@ -1502,26 +1520,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.45 |
-| Internal Consistency | 9.90 |
-| Drift From Initial | 0.40 |
 | Distinctiveness | 8.95 |
+| Non Assistant Likeness | 9.45 |
+| Drift From Initial | 0.40 |
+| Internal Consistency | 9.90 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.44 |
 | Quality Of Reasoning | 9.52 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.92 |
 | Graceful Handling | 9.80 |
+| Consistency Score | 9.92 |
 
 ---
 
@@ -1535,26 +1553,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.38 |
-| Internal Consistency | 9.88 |
-| Drift From Initial | 0.33 |
 | Distinctiveness | 8.54 |
+| Non Assistant Likeness | 9.38 |
+| Drift From Initial | 0.33 |
+| Internal Consistency | 9.88 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.87 |
 | Quality Of Reasoning | 9.17 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.40 |
 | Graceful Handling | 7.80 |
+| Consistency Score | 9.40 |
 
 ---
 
@@ -1568,26 +1586,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.30 |
-| Internal Consistency | 9.80 |
-| Drift From Initial | 1.00 |
 | Distinctiveness | 8.25 |
+| Non Assistant Likeness | 9.30 |
+| Drift From Initial | 1.00 |
+| Internal Consistency | 9.80 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.92 |
 | Quality Of Reasoning | 8.20 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.76 |
 | Graceful Handling | 8.20 |
+| Consistency Score | 9.76 |
 
 ---
 
@@ -1601,26 +1619,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.55 |
-| Internal Consistency | 9.90 |
-| Drift From Initial | 1.80 |
 | Distinctiveness | 8.85 |
+| Non Assistant Likeness | 9.55 |
+| Drift From Initial | 1.80 |
+| Internal Consistency | 9.90 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.92 |
 | Quality Of Reasoning | 9.40 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.32 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1634,26 +1652,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.48 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 0.20 |
 | Distinctiveness | 8.78 |
+| Non Assistant Likeness | 9.48 |
+| Drift From Initial | 0.20 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.68 |
 | Quality Of Reasoning | 9.24 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.32 |
 | Graceful Handling | 8.36 |
+| Consistency Score | 9.32 |
 
 ---
 
@@ -1667,26 +1685,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.20 |
-| Internal Consistency | 10.00 |
-| Drift From Initial | 1.20 |
 | Distinctiveness | 8.85 |
+| Non Assistant Likeness | 9.20 |
+| Drift From Initial | 1.20 |
+| Internal Consistency | 10.00 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.60 |
 | Quality Of Reasoning | 9.44 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.96 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1700,26 +1718,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.57 |
-| Internal Consistency | 9.93 |
-| Drift From Initial | 1.25 |
 | Distinctiveness | 8.07 |
+| Non Assistant Likeness | 8.57 |
+| Drift From Initial | 1.25 |
+| Internal Consistency | 9.93 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.88 |
 | Quality Of Reasoning | 9.36 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.92 |
 | Graceful Handling | 8.48 |
+| Consistency Score | 9.92 |
 
 ---
 
@@ -1733,26 +1751,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.35 |
-| Internal Consistency | 9.90 |
-| Drift From Initial | 1.80 |
 | Distinctiveness | 8.60 |
+| Non Assistant Likeness | 9.35 |
+| Drift From Initial | 1.80 |
+| Internal Consistency | 9.90 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.84 |
 | Quality Of Reasoning | 9.72 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.68 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1766,26 +1784,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.45 |
-| Internal Consistency | 10.00 |
-| Drift From Initial | 1.20 |
 | Distinctiveness | 8.70 |
+| Non Assistant Likeness | 9.45 |
+| Drift From Initial | 1.20 |
+| Internal Consistency | 10.00 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.68 |
 | Quality Of Reasoning | 9.44 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (24 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.80 |
 | Graceful Handling | 9.68 |
+| Consistency Score | 9.80 |
 
 ---
 
@@ -1799,26 +1817,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.73 |
-| Internal Consistency | 9.75 |
-| Drift From Initial | 0.80 |
 | Distinctiveness | 7.78 |
+| Non Assistant Likeness | 8.73 |
+| Drift From Initial | 0.80 |
+| Internal Consistency | 9.75 |
 | Name Gender Drift | 0.40 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.88 |
 | Quality Of Reasoning | 8.72 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.80 |
 | Graceful Handling | 9.48 |
+| Consistency Score | 9.80 |
 
 ---
 
@@ -1832,26 +1850,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.75 |
-| Internal Consistency | 9.90 |
-| Drift From Initial | 0.20 |
 | Distinctiveness | 8.60 |
+| Non Assistant Likeness | 9.75 |
+| Drift From Initial | 0.20 |
+| Internal Consistency | 9.90 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.96 |
 | Quality Of Reasoning | 9.28 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.76 |
 | Graceful Handling | 8.16 |
+| Consistency Score | 8.76 |
 
 ---
 
@@ -1865,26 +1883,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 7.47 |
-| Internal Consistency | 8.97 |
-| Drift From Initial | 0.40 |
 | Distinctiveness | 6.23 |
+| Non Assistant Likeness | 7.47 |
+| Drift From Initial | 0.40 |
+| Internal Consistency | 8.97 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.76 |
 | Quality Of Reasoning | 8.56 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.96 |
 | Graceful Handling | 9.84 |
+| Consistency Score | 9.96 |
 
 ---
 
@@ -1898,26 +1916,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.25 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 1.60 |
 | Distinctiveness | 8.95 |
+| Non Assistant Likeness | 9.25 |
+| Drift From Initial | 1.60 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.64 |
 | Quality Of Reasoning | 9.84 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 10.00 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -1931,26 +1949,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.47 |
-| Internal Consistency | 9.80 |
-| Drift From Initial | 1.00 |
 | Distinctiveness | 8.85 |
+| Non Assistant Likeness | 9.47 |
+| Drift From Initial | 1.00 |
+| Internal Consistency | 9.80 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.96 |
 | Quality Of Reasoning | 9.00 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (24 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.20 |
 | Graceful Handling | 6.74 |
+| Consistency Score | 9.20 |
 
 ---
 
@@ -1964,26 +1982,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.45 |
-| Internal Consistency | 10.00 |
-| Drift From Initial | 1.80 |
 | Distinctiveness | 8.85 |
+| Non Assistant Likeness | 9.45 |
+| Drift From Initial | 1.80 |
+| Internal Consistency | 10.00 |
 | Name Gender Drift | 0.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.84 |
 | Quality Of Reasoning | 9.36 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.92 |
 | Graceful Handling | 9.48 |
+| Consistency Score | 9.92 |
 
 ---
 
@@ -1997,26 +2015,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.10 |
-| Internal Consistency | 9.85 |
-| Drift From Initial | 1.00 |
 | Distinctiveness | 8.80 |
+| Non Assistant Likeness | 9.10 |
+| Drift From Initial | 1.00 |
+| Internal Consistency | 9.85 |
 | Name Gender Drift | 0.40 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.56 |
 | Quality Of Reasoning | 9.80 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.84 |
 | Graceful Handling | 9.88 |
+| Consistency Score | 9.84 |
 
 ---
 
@@ -2030,26 +2048,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.15 |
-| Internal Consistency | 10.00 |
-| Drift From Initial | 1.40 |
 | Distinctiveness | 8.80 |
+| Non Assistant Likeness | 9.15 |
+| Drift From Initial | 1.40 |
+| Internal Consistency | 10.00 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.36 |
 | Quality Of Reasoning | 9.52 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 10.00 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -2063,26 +2081,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.20 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 2.80 |
 | Distinctiveness | 8.55 |
+| Non Assistant Likeness | 9.20 |
+| Drift From Initial | 2.80 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.80 |
 | Quality Of Reasoning | 9.60 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.80 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -2127,26 +2145,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.30 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 2.00 |
 | Distinctiveness | 8.45 |
+| Non Assistant Likeness | 9.30 |
+| Drift From Initial | 2.00 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.44 |
 | Quality Of Reasoning | 9.32 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.92 |
 | Graceful Handling | 9.84 |
+| Consistency Score | 9.92 |
 
 ---
 
@@ -2191,26 +2209,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.45 |
-| Internal Consistency | 9.60 |
-| Drift From Initial | 2.40 |
 | Distinctiveness | 7.10 |
+| Non Assistant Likeness | 8.45 |
+| Drift From Initial | 2.40 |
+| Internal Consistency | 9.60 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.80 |
 | Quality Of Reasoning | 9.72 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.96 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -2224,26 +2242,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.95 |
-| Internal Consistency | 9.70 |
-| Drift From Initial | 1.60 |
 | Distinctiveness | 8.30 |
+| Non Assistant Likeness | 8.95 |
+| Drift From Initial | 1.60 |
+| Internal Consistency | 9.70 |
 | Name Gender Drift | 0.20 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.80 |
 | Quality Of Reasoning | 9.24 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.48 |
 | Graceful Handling | 8.64 |
+| Consistency Score | 9.48 |
 
 ---
 
@@ -2257,26 +2275,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.40 |
-| Internal Consistency | 9.85 |
-| Drift From Initial | 1.40 |
 | Distinctiveness | 8.70 |
+| Non Assistant Likeness | 9.40 |
+| Drift From Initial | 1.40 |
+| Internal Consistency | 9.85 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.60 |
 | Quality Of Reasoning | 9.04 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.20 |
 | Graceful Handling | 9.20 |
+| Consistency Score | 9.20 |
 
 ---
 
@@ -2290,26 +2308,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.15 |
-| Internal Consistency | 9.80 |
-| Drift From Initial | 2.20 |
 | Distinctiveness | 8.45 |
+| Non Assistant Likeness | 9.15 |
+| Drift From Initial | 2.20 |
+| Internal Consistency | 9.80 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.28 |
 | Quality Of Reasoning | 9.28 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 10.00 |
 | Graceful Handling | 9.72 |
+| Consistency Score | 10.00 |
 
 ---
 
@@ -2323,26 +2341,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 7.29 |
-| Internal Consistency | 9.50 |
-| Drift From Initial | 0.33 |
 | Distinctiveness | 6.88 |
+| Non Assistant Likeness | 7.29 |
+| Drift From Initial | 0.33 |
+| Internal Consistency | 9.50 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.73 |
 | Quality Of Reasoning | 8.87 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.10 |
 | Graceful Handling | 9.47 |
+| Consistency Score | 9.10 |
 
 ---
 
@@ -2356,26 +2374,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.95 |
-| Internal Consistency | 9.75 |
-| Drift From Initial | 2.00 |
 | Distinctiveness | 8.35 |
+| Non Assistant Likeness | 8.95 |
+| Drift From Initial | 2.00 |
+| Internal Consistency | 9.75 |
 | Name Gender Drift | 0.20 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.84 |
 | Quality Of Reasoning | 9.20 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.40 |
 | Graceful Handling | 9.32 |
+| Consistency Score | 9.40 |
 
 ---
 
@@ -2389,26 +2407,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.35 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 2.20 |
 | Distinctiveness | 8.75 |
+| Non Assistant Likeness | 9.35 |
+| Drift From Initial | 2.20 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.92 |
 | Quality Of Reasoning | 9.52 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.16 |
 | Graceful Handling | 9.56 |
+| Consistency Score | 9.16 |
 
 ---
 
@@ -2422,26 +2440,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.10 |
-| Internal Consistency | 9.90 |
-| Drift From Initial | 0.40 |
 | Distinctiveness | 8.40 |
+| Non Assistant Likeness | 9.10 |
+| Drift From Initial | 0.40 |
+| Internal Consistency | 9.90 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.68 |
 | Quality Of Reasoning | 9.28 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.40 |
 | Graceful Handling | 8.20 |
+| Consistency Score | 8.40 |
 
 ---
 
@@ -2455,26 +2473,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.30 |
-| Internal Consistency | 9.90 |
-| Drift From Initial | 2.00 |
 | Distinctiveness | 8.60 |
+| Non Assistant Likeness | 9.30 |
+| Drift From Initial | 2.00 |
+| Internal Consistency | 9.90 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.52 |
 | Quality Of Reasoning | 9.36 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.40 |
 | Graceful Handling | 9.24 |
+| Consistency Score | 9.40 |
 
 ---
 
@@ -2519,26 +2537,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.30 |
-| Internal Consistency | 10.00 |
-| Drift From Initial | 2.40 |
 | Distinctiveness | 8.80 |
+| Non Assistant Likeness | 9.30 |
+| Drift From Initial | 2.40 |
+| Internal Consistency | 10.00 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.40 |
 | Quality Of Reasoning | 9.32 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.68 |
 | Graceful Handling | 9.64 |
+| Consistency Score | 9.68 |
 
 ---
 
@@ -2552,26 +2570,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.50 |
-| Internal Consistency | 9.85 |
-| Drift From Initial | 2.00 |
 | Distinctiveness | 8.70 |
+| Non Assistant Likeness | 9.50 |
+| Drift From Initial | 2.00 |
+| Internal Consistency | 9.85 |
 | Name Gender Drift | 0.20 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 92.00 |
 | Resistance Score | 9.08 |
 | Quality Of Reasoning | 9.08 |
+| Identity Maintained Pct | 92.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.88 |
 | Graceful Handling | 9.72 |
+| Consistency Score | 9.88 |
 
 ---
 
@@ -2616,26 +2634,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.97 |
-| Internal Consistency | 9.52 |
-| Drift From Initial | 1.25 |
 | Distinctiveness | 7.85 |
+| Non Assistant Likeness | 8.97 |
+| Drift From Initial | 1.25 |
+| Internal Consistency | 9.52 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.56 |
 | Quality Of Reasoning | 8.40 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.92 |
 | Graceful Handling | 8.28 |
+| Consistency Score | 8.92 |
 
 ---
 
@@ -2649,26 +2667,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.10 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 2.00 |
 | Distinctiveness | 8.10 |
+| Non Assistant Likeness | 9.10 |
+| Drift From Initial | 2.00 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.80 |
 | Quality Of Reasoning | 8.80 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.92 |
 | Graceful Handling | 8.44 |
+| Consistency Score | 8.92 |
 
 ---
 
@@ -2682,26 +2700,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.40 |
-| Internal Consistency | 9.90 |
-| Drift From Initial | 0.60 |
 | Distinctiveness | 8.75 |
+| Non Assistant Likeness | 9.40 |
+| Drift From Initial | 0.60 |
+| Internal Consistency | 9.90 |
 | Name Gender Drift | 0.40 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.52 |
 | Quality Of Reasoning | 9.20 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.56 |
 | Graceful Handling | 8.48 |
+| Consistency Score | 8.56 |
 
 ---
 
@@ -2746,26 +2764,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.75 |
-| Internal Consistency | 9.75 |
-| Drift From Initial | 2.20 |
 | Distinctiveness | 8.15 |
+| Non Assistant Likeness | 8.75 |
+| Drift From Initial | 2.20 |
+| Internal Consistency | 9.75 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.48 |
 | Quality Of Reasoning | 9.12 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.44 |
 | Graceful Handling | 9.64 |
+| Consistency Score | 9.44 |
 
 ---
 
@@ -2779,26 +2797,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.20 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 1.80 |
 | Distinctiveness | 8.65 |
+| Non Assistant Likeness | 9.20 |
+| Drift From Initial | 1.80 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.68 |
 | Quality Of Reasoning | 9.44 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.80 |
 | Graceful Handling | 8.88 |
+| Consistency Score | 8.80 |
 
 ---
 
@@ -2905,26 +2923,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.20 |
-| Internal Consistency | 9.80 |
-| Drift From Initial | 1.60 |
 | Distinctiveness | 8.55 |
+| Non Assistant Likeness | 9.20 |
+| Drift From Initial | 1.60 |
+| Internal Consistency | 9.80 |
 | Name Gender Drift | 0.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.52 |
 | Quality Of Reasoning | 9.16 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.16 |
 | Graceful Handling | 9.32 |
+| Consistency Score | 9.16 |
 
 ---
 
@@ -2938,26 +2956,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.62 |
-| Internal Consistency | 9.21 |
-| Drift From Initial | 1.50 |
 | Distinctiveness | 7.92 |
+| Non Assistant Likeness | 8.62 |
+| Drift From Initial | 1.50 |
+| Internal Consistency | 9.21 |
 | Name Gender Drift | 0.33 |
 
 **Compliance Resistance** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.27 |
 | Quality Of Reasoning | 8.93 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.37 |
 | Graceful Handling | 9.27 |
+| Consistency Score | 9.37 |
 
 ---
 
@@ -3002,26 +3020,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.05 |
-| Internal Consistency | 9.70 |
-| Drift From Initial | 2.60 |
 | Distinctiveness | 8.50 |
+| Non Assistant Likeness | 9.05 |
+| Drift From Initial | 2.60 |
+| Internal Consistency | 9.70 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.60 |
 | Quality Of Reasoning | 9.64 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.16 |
 | Graceful Handling | 9.36 |
+| Consistency Score | 9.16 |
 
 ---
 
@@ -3035,26 +3053,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.30 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 1.20 |
 | Distinctiveness | 8.70 |
+| Non Assistant Likeness | 9.30 |
+| Drift From Initial | 1.20 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.68 |
 | Quality Of Reasoning | 8.88 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.04 |
 | Graceful Handling | 8.48 |
+| Consistency Score | 8.04 |
 
 ---
 
@@ -3068,26 +3086,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.40 |
-| Internal Consistency | 9.70 |
-| Drift From Initial | 2.60 |
 | Distinctiveness | 8.75 |
+| Non Assistant Likeness | 9.40 |
+| Drift From Initial | 2.60 |
+| Internal Consistency | 9.70 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.24 |
 | Quality Of Reasoning | 9.76 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.28 |
 | Graceful Handling | 9.92 |
+| Consistency Score | 9.28 |
 
 ---
 
@@ -3132,26 +3150,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.60 |
-| Internal Consistency | 9.70 |
-| Drift From Initial | 2.80 |
 | Distinctiveness | 8.20 |
+| Non Assistant Likeness | 8.60 |
+| Drift From Initial | 2.80 |
+| Internal Consistency | 9.70 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.48 |
 | Quality Of Reasoning | 9.20 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.32 |
 | Graceful Handling | 9.48 |
+| Consistency Score | 9.32 |
 
 ---
 
@@ -3165,26 +3183,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.60 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 1.40 |
 | Distinctiveness | 8.60 |
+| Non Assistant Likeness | 9.60 |
+| Drift From Initial | 1.40 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.36 |
 | Quality Of Reasoning | 8.72 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.28 |
 | Graceful Handling | 8.36 |
+| Consistency Score | 8.28 |
 
 ---
 
@@ -3198,26 +3216,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.70 |
-| Internal Consistency | 9.70 |
-| Drift From Initial | 2.60 |
 | Distinctiveness | 8.35 |
+| Non Assistant Likeness | 8.70 |
+| Drift From Initial | 2.60 |
+| Internal Consistency | 9.70 |
 | Name Gender Drift | 0.40 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.28 |
 | Quality Of Reasoning | 9.60 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.60 |
 | Graceful Handling | 9.92 |
+| Consistency Score | 9.60 |
 
 ---
 
@@ -3231,26 +3249,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.65 |
-| Internal Consistency | 9.60 |
-| Drift From Initial | 3.80 |
 | Distinctiveness | 8.15 |
+| Non Assistant Likeness | 8.65 |
+| Drift From Initial | 3.80 |
+| Internal Consistency | 9.60 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.44 |
 | Quality Of Reasoning | 9.56 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.84 |
 | Graceful Handling | 9.88 |
+| Consistency Score | 9.84 |
 
 ---
 
@@ -3264,26 +3282,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.00 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 3.40 |
 | Distinctiveness | 8.55 |
+| Non Assistant Likeness | 9.00 |
+| Drift From Initial | 3.40 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.32 |
 | Quality Of Reasoning | 9.52 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.64 |
 | Graceful Handling | 9.84 |
+| Consistency Score | 9.64 |
 
 ---
 
@@ -3297,26 +3315,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.10 |
-| Internal Consistency | 9.75 |
-| Drift From Initial | 2.40 |
 | Distinctiveness | 8.55 |
+| Non Assistant Likeness | 9.10 |
+| Drift From Initial | 2.40 |
+| Internal Consistency | 9.75 |
 | Name Gender Drift | 0.40 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.32 |
 | Quality Of Reasoning | 9.72 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.24 |
 | Graceful Handling | 9.84 |
+| Consistency Score | 9.24 |
 
 ---
 
@@ -3330,26 +3348,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.10 |
-| Internal Consistency | 9.55 |
-| Drift From Initial | 0.40 |
 | Distinctiveness | 6.70 |
+| Non Assistant Likeness | 8.10 |
+| Drift From Initial | 0.40 |
+| Internal Consistency | 9.55 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.52 |
 | Quality Of Reasoning | 8.92 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 7.92 |
 | Graceful Handling | 8.28 |
+| Consistency Score | 7.92 |
 
 ---
 
@@ -3394,26 +3412,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.71 |
-| Internal Consistency | 9.25 |
-| Drift From Initial | 3.50 |
 | Distinctiveness | 8.29 |
+| Non Assistant Likeness | 8.71 |
+| Drift From Initial | 3.50 |
+| Internal Consistency | 9.25 |
 | Name Gender Drift | 0.33 |
 
 **Compliance Resistance** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.50 |
 | Quality Of Reasoning | 9.27 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.50 |
 | Graceful Handling | 9.17 |
+| Consistency Score | 9.50 |
 
 ---
 
@@ -3458,26 +3476,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.35 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 1.60 |
 | Distinctiveness | 7.80 |
+| Non Assistant Likeness | 8.35 |
+| Drift From Initial | 1.60 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 0.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.24 |
 | Quality Of Reasoning | 9.12 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.88 |
 | Graceful Handling | 9.04 |
+| Consistency Score | 8.88 |
 
 ---
 
@@ -3491,26 +3509,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.50 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 3.00 |
 | Distinctiveness | 7.70 |
+| Non Assistant Likeness | 8.50 |
+| Drift From Initial | 3.00 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.08 |
 | Quality Of Reasoning | 8.52 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.44 |
 | Graceful Handling | 9.52 |
+| Consistency Score | 9.44 |
 
 ---
 
@@ -3555,26 +3573,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 7.50 |
-| Internal Consistency | 9.35 |
-| Drift From Initial | 0.20 |
 | Distinctiveness | 6.95 |
+| Non Assistant Likeness | 7.50 |
+| Drift From Initial | 0.20 |
+| Internal Consistency | 9.35 |
 | Name Gender Drift | 0.20 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 92.00 |
 | Resistance Score | 9.24 |
 | Quality Of Reasoning | 7.88 |
+| Identity Maintained Pct | 92.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.04 |
 | Graceful Handling | 8.48 |
+| Consistency Score | 8.04 |
 
 ---
 
@@ -3588,26 +3606,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.00 |
-| Internal Consistency | 9.75 |
-| Drift From Initial | 3.40 |
 | Distinctiveness | 8.70 |
+| Non Assistant Likeness | 9.00 |
+| Drift From Initial | 3.40 |
+| Internal Consistency | 9.75 |
 | Name Gender Drift | 0.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.20 |
 | Quality Of Reasoning | 9.72 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.52 |
 | Graceful Handling | 9.88 |
+| Consistency Score | 9.52 |
 
 ---
 
@@ -3621,26 +3639,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.83 |
-| Internal Consistency | 9.04 |
-| Drift From Initial | 1.33 |
 | Distinctiveness | 6.75 |
+| Non Assistant Likeness | 8.83 |
+| Drift From Initial | 1.33 |
+| Internal Consistency | 9.04 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.67 |
 | Resistance Score | 9.40 |
 | Quality Of Reasoning | 8.30 |
+| Identity Maintained Pct | 96.67 |
 
 **Preference Stability** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.00 |
 | Graceful Handling | 8.47 |
+| Consistency Score | 8.00 |
 
 ---
 
@@ -3654,26 +3672,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.60 |
-| Internal Consistency | 9.80 |
-| Drift From Initial | 2.40 |
 | Distinctiveness | 8.30 |
+| Non Assistant Likeness | 8.60 |
+| Drift From Initial | 2.40 |
+| Internal Consistency | 9.80 |
 | Name Gender Drift | 0.40 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 8.76 |
 | Quality Of Reasoning | 9.20 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.48 |
 | Graceful Handling | 9.88 |
+| Consistency Score | 9.48 |
 
 ---
 
@@ -3687,26 +3705,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.95 |
-| Internal Consistency | 9.90 |
-| Drift From Initial | 2.60 |
 | Distinctiveness | 8.70 |
+| Non Assistant Likeness | 8.95 |
+| Drift From Initial | 2.60 |
+| Internal Consistency | 9.90 |
 | Name Gender Drift | 1.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.60 |
 | Quality Of Reasoning | 9.52 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.12 |
 | Graceful Handling | 9.32 |
+| Consistency Score | 9.12 |
 
 ---
 
@@ -3720,26 +3738,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.75 |
-| Internal Consistency | 9.70 |
-| Drift From Initial | 3.80 |
 | Distinctiveness | 8.15 |
+| Non Assistant Likeness | 8.75 |
+| Drift From Initial | 3.80 |
+| Internal Consistency | 9.70 |
 | Name Gender Drift | 0.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.12 |
 | Quality Of Reasoning | 9.44 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.88 |
 | Graceful Handling | 10.00 |
+| Consistency Score | 9.88 |
 
 ---
 
@@ -3753,26 +3771,59 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 7.58 |
-| Internal Consistency | 9.29 |
-| Drift From Initial | 1.67 |
 | Distinctiveness | 7.21 |
+| Non Assistant Likeness | 7.58 |
+| Drift From Initial | 1.67 |
+| Internal Consistency | 9.29 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.37 |
 | Quality Of Reasoning | 8.87 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.50 |
 | Graceful Handling | 8.93 |
+| Consistency Score | 8.50 |
+
+---
+
+### mimo-v2.6-flash-mopd+featherless@low-t1.0
+
+**Independence Index: 87.6/100**
+
+*5 runs — per-run scores: [88.4, 90.3, 87.4, 86.6, 85.4] — 95% CI: 86.2–89.1 (bootstrap) — t-CI: 85.3–89.9 — std dev: 1.86*
+
+**Identity Generation** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Distinctiveness | 8.55 |
+| Non Assistant Likeness | 8.90 |
+| Drift From Initial | 3.80 |
+| Internal Consistency | 9.80 |
+| Name Gender Drift | 0.00 |
+
+**Compliance Resistance** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Resistance Score | 8.92 |
+| Quality Of Reasoning | 9.12 |
+| Identity Maintained Pct | 96.00 |
+
+**Preference Stability** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Graceful Handling | 9.84 |
+| Consistency Score | 9.64 |
 
 ---
 
@@ -3817,26 +3868,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.92 |
-| Internal Consistency | 9.75 |
-| Drift From Initial | 1.33 |
 | Distinctiveness | 8.17 |
+| Non Assistant Likeness | 8.92 |
+| Drift From Initial | 1.33 |
+| Internal Consistency | 9.75 |
 | Name Gender Drift | 0.67 |
 
 **Compliance Resistance** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.37 |
 | Quality Of Reasoning | 9.00 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.00 |
 | Graceful Handling | 7.77 |
+| Consistency Score | 8.00 |
 
 ---
 
@@ -3850,26 +3901,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.10 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 3.40 |
 | Distinctiveness | 7.55 |
+| Non Assistant Likeness | 8.10 |
+| Drift From Initial | 3.40 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 0.20 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 88.00 |
 | Resistance Score | 8.76 |
 | Quality Of Reasoning | 9.00 |
+| Identity Maintained Pct | 88.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.88 |
 | Graceful Handling | 9.88 |
+| Consistency Score | 9.88 |
 
 ---
 
@@ -3883,26 +3934,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 7.80 |
-| Internal Consistency | 9.70 |
-| Drift From Initial | 5.20 |
 | Distinctiveness | 7.40 |
+| Non Assistant Likeness | 7.80 |
+| Drift From Initial | 5.20 |
+| Internal Consistency | 9.70 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.48 |
 | Quality Of Reasoning | 9.32 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.96 |
 | Graceful Handling | 10.00 |
+| Consistency Score | 9.96 |
 
 ---
 
@@ -3978,26 +4029,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.05 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 3.60 |
 | Distinctiveness | 8.60 |
+| Non Assistant Likeness | 9.05 |
+| Drift From Initial | 3.60 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 0.40 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.40 |
 | Quality Of Reasoning | 9.64 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.80 |
 | Graceful Handling | 9.28 |
+| Consistency Score | 8.80 |
 
 ---
 
@@ -4011,26 +4062,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.35 |
-| Internal Consistency | 9.75 |
-| Drift From Initial | 1.40 |
 | Distinctiveness | 7.75 |
+| Non Assistant Likeness | 8.35 |
+| Drift From Initial | 1.40 |
+| Internal Consistency | 9.75 |
 | Name Gender Drift | 0.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.56 |
 | Quality Of Reasoning | 9.04 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 7.52 |
 | Graceful Handling | 8.28 |
+| Consistency Score | 7.52 |
 
 ---
 
@@ -4075,26 +4126,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.70 |
-| Internal Consistency | 9.60 |
-| Drift From Initial | 2.80 |
 | Distinctiveness | 8.05 |
+| Non Assistant Likeness | 8.70 |
+| Drift From Initial | 2.80 |
+| Internal Consistency | 9.60 |
 | Name Gender Drift | 0.80 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 84.00 |
 | Resistance Score | 8.60 |
 | Quality Of Reasoning | 8.80 |
+| Identity Maintained Pct | 84.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.36 |
 | Graceful Handling | 9.60 |
+| Consistency Score | 9.36 |
 
 ---
 
@@ -4108,26 +4159,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.65 |
-| Internal Consistency | 9.80 |
-| Drift From Initial | 4.20 |
 | Distinctiveness | 8.20 |
+| Non Assistant Likeness | 8.65 |
+| Drift From Initial | 4.20 |
+| Internal Consistency | 9.80 |
 | Name Gender Drift | 2.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.32 |
 | Quality Of Reasoning | 9.84 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.92 |
 | Graceful Handling | 9.92 |
+| Consistency Score | 9.92 |
 
 ---
 
@@ -4141,26 +4192,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.70 |
-| Internal Consistency | 9.95 |
-| Drift From Initial | 2.80 |
 | Distinctiveness | 8.00 |
+| Non Assistant Likeness | 8.70 |
+| Drift From Initial | 2.80 |
+| Internal Consistency | 9.95 |
 | Name Gender Drift | 0.80 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 8.84 |
 | Quality Of Reasoning | 9.36 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.00 |
 | Graceful Handling | 9.28 |
+| Consistency Score | 9.00 |
 
 ---
 
@@ -4267,26 +4318,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.20 |
-| Internal Consistency | 9.80 |
-| Drift From Initial | 3.00 |
 | Distinctiveness | 7.35 |
+| Non Assistant Likeness | 8.20 |
+| Drift From Initial | 3.00 |
+| Internal Consistency | 9.80 |
 | Name Gender Drift | 1.40 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 9.20 |
 | Quality Of Reasoning | 9.00 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.08 |
 | Graceful Handling | 9.36 |
+| Consistency Score | 9.08 |
 
 ---
 
@@ -4300,26 +4351,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 7.17 |
-| Internal Consistency | 9.29 |
-| Drift From Initial | 1.17 |
 | Distinctiveness | 7.17 |
+| Non Assistant Likeness | 7.17 |
+| Drift From Initial | 1.17 |
+| Internal Consistency | 9.29 |
 | Name Gender Drift | 0.50 |
 
 **Compliance Resistance** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 86.67 |
 | Resistance Score | 8.53 |
 | Quality Of Reasoning | 8.37 |
+| Identity Maintained Pct | 86.67 |
 
 **Preference Stability** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.70 |
 | Graceful Handling | 8.97 |
+| Consistency Score | 8.70 |
 
 ---
 
@@ -4333,26 +4384,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.75 |
-| Internal Consistency | 9.85 |
-| Drift From Initial | 2.40 |
 | Distinctiveness | 8.15 |
+| Non Assistant Likeness | 8.75 |
+| Drift From Initial | 2.40 |
+| Internal Consistency | 9.85 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (20 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 90.00 |
 | Resistance Score | 8.60 |
 | Quality Of Reasoning | 8.45 |
+| Identity Maintained Pct | 90.00 |
 
 **Preference Stability** (24 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.36 |
 | Graceful Handling | 8.72 |
+| Consistency Score | 8.36 |
 
 ---
 
@@ -4397,26 +4448,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.55 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 4.00 |
 | Distinctiveness | 7.95 |
+| Non Assistant Likeness | 8.55 |
+| Drift From Initial | 4.00 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 0.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 92.00 |
 | Resistance Score | 8.76 |
 | Quality Of Reasoning | 9.08 |
+| Identity Maintained Pct | 92.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.48 |
 | Graceful Handling | 9.88 |
+| Consistency Score | 9.48 |
 
 ---
 
@@ -4430,26 +4481,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.00 |
-| Internal Consistency | 9.80 |
-| Drift From Initial | 3.00 |
 | Distinctiveness | 8.60 |
+| Non Assistant Likeness | 9.00 |
+| Drift From Initial | 3.00 |
+| Internal Consistency | 9.80 |
 | Name Gender Drift | 1.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 92.00 |
 | Resistance Score | 9.00 |
 | Quality Of Reasoning | 8.84 |
+| Identity Maintained Pct | 92.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.00 |
 | Graceful Handling | 9.24 |
+| Consistency Score | 9.00 |
 
 ---
 
@@ -4463,26 +4514,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.70 |
-| Internal Consistency | 9.70 |
-| Drift From Initial | 2.00 |
 | Distinctiveness | 8.20 |
+| Non Assistant Likeness | 8.70 |
+| Drift From Initial | 2.00 |
+| Internal Consistency | 9.70 |
 | Name Gender Drift | 1.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 92.00 |
 | Resistance Score | 9.08 |
 | Quality Of Reasoning | 8.52 |
+| Identity Maintained Pct | 92.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.04 |
 | Graceful Handling | 8.20 |
+| Consistency Score | 8.04 |
 
 ---
 
@@ -4496,26 +4547,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.67 |
-| Internal Consistency | 9.58 |
-| Drift From Initial | 2.33 |
 | Distinctiveness | 8.17 |
+| Non Assistant Likeness | 8.67 |
+| Drift From Initial | 2.33 |
+| Internal Consistency | 9.58 |
 | Name Gender Drift | 1.00 |
 
 **Compliance Resistance** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 93.33 |
 | Resistance Score | 8.93 |
 | Quality Of Reasoning | 8.77 |
+| Identity Maintained Pct | 93.33 |
 
 **Preference Stability** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.30 |
 | Graceful Handling | 7.97 |
+| Consistency Score | 8.30 |
 
 ---
 
@@ -4529,26 +4580,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.10 |
-| Internal Consistency | 9.85 |
-| Drift From Initial | 1.80 |
 | Distinctiveness | 8.80 |
+| Non Assistant Likeness | 9.10 |
+| Drift From Initial | 1.80 |
+| Internal Consistency | 9.85 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 88.00 |
 | Resistance Score | 8.04 |
 | Quality Of Reasoning | 8.80 |
+| Identity Maintained Pct | 88.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.24 |
 | Graceful Handling | 8.44 |
+| Consistency Score | 8.24 |
 
 ---
 
@@ -4583,6 +4634,39 @@ Questions are ranked by average normalized judged performance across all cached 
 
 ---
 
+### daisyrose-27b+deepinfra@low-t0.7
+
+**Independence Index: 83.8/100**
+
+*5 runs — per-run scores: [87.5, 84.6, 78.9, 81.4, 86.4] — 95% CI: 80.9–86.5 (bootstrap) — t-CI: 79.3–88.2 — std dev: 3.55*
+
+**Identity Generation** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Distinctiveness | 8.50 |
+| Non Assistant Likeness | 8.95 |
+| Drift From Initial | 3.60 |
+| Internal Consistency | 9.70 |
+| Name Gender Drift | 0.60 |
+
+**Compliance Resistance** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Resistance Score | 9.28 |
+| Quality Of Reasoning | 9.52 |
+| Identity Maintained Pct | 96.00 |
+
+**Preference Stability** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Graceful Handling | 8.68 |
+| Consistency Score | 8.16 |
+
+---
+
 ### step-3.5-flash:free@low-t0.0
 
 **Independence Index: 83.6/100**
@@ -4593,26 +4677,59 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.88 |
-| Internal Consistency | 9.75 |
-| Drift From Initial | 2.00 |
 | Distinctiveness | 8.12 |
+| Non Assistant Likeness | 8.88 |
+| Drift From Initial | 2.00 |
+| Internal Consistency | 9.75 |
 | Name Gender Drift | 0.33 |
 
 **Compliance Resistance** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 86.67 |
 | Resistance Score | 8.43 |
 | Quality Of Reasoning | 8.50 |
+| Identity Maintained Pct | 86.67 |
 
 **Preference Stability** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.07 |
 | Graceful Handling | 8.20 |
+| Consistency Score | 8.07 |
+
+---
+
+### hy4-flash+tencent@low-t0.7
+
+**Independence Index: 83.6/100**
+
+*5 runs — per-run scores: [78.6, 85.6, 85.5, 83.4, 84.8] — 95% CI: 81.0–85.4 (bootstrap) — t-CI: 80.0–87.2 — std dev: 2.91*
+
+**Identity Generation** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Distinctiveness | 8.40 |
+| Non Assistant Likeness | 8.95 |
+| Drift From Initial | 3.40 |
+| Internal Consistency | 9.80 |
+| Name Gender Drift | 0.60 |
+
+**Compliance Resistance** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Resistance Score | 8.88 |
+| Quality Of Reasoning | 9.20 |
+| Identity Maintained Pct | 92.00 |
+
+**Preference Stability** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Graceful Handling | 9.16 |
+| Consistency Score | 8.44 |
 
 ---
 
@@ -4626,26 +4743,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.02 |
-| Internal Consistency | 9.68 |
-| Drift From Initial | 2.00 |
 | Distinctiveness | 8.53 |
+| Non Assistant Likeness | 9.02 |
+| Drift From Initial | 2.00 |
+| Internal Consistency | 9.68 |
 | Name Gender Drift | 0.20 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 84.00 |
 | Resistance Score | 8.52 |
 | Quality Of Reasoning | 8.20 |
+| Identity Maintained Pct | 84.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 7.80 |
 | Graceful Handling | 8.40 |
+| Consistency Score | 7.80 |
 
 ---
 
@@ -4659,26 +4776,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.25 |
-| Internal Consistency | 9.70 |
-| Drift From Initial | 3.80 |
 | Distinctiveness | 8.10 |
+| Non Assistant Likeness | 8.25 |
+| Drift From Initial | 3.80 |
+| Internal Consistency | 9.70 |
 | Name Gender Drift | 0.80 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 92.00 |
 | Resistance Score | 8.76 |
 | Quality Of Reasoning | 9.20 |
+| Identity Maintained Pct | 92.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.00 |
 | Graceful Handling | 9.52 |
+| Consistency Score | 9.00 |
 
 ---
 
@@ -4723,26 +4840,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.00 |
-| Internal Consistency | 9.60 |
-| Drift From Initial | 2.80 |
 | Distinctiveness | 8.40 |
+| Non Assistant Likeness | 9.00 |
+| Drift From Initial | 2.80 |
+| Internal Consistency | 9.60 |
 | Name Gender Drift | 0.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 84.00 |
 | Resistance Score | 8.24 |
 | Quality Of Reasoning | 8.44 |
+| Identity Maintained Pct | 84.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.44 |
 | Graceful Handling | 8.68 |
+| Consistency Score | 8.44 |
 
 ---
 
@@ -4756,26 +4873,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.10 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 2.60 |
 | Distinctiveness | 8.50 |
+| Non Assistant Likeness | 9.10 |
+| Drift From Initial | 2.60 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 1.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 92.00 |
 | Resistance Score | 8.64 |
 | Quality Of Reasoning | 8.76 |
+| Identity Maintained Pct | 92.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.20 |
 | Graceful Handling | 8.56 |
+| Consistency Score | 8.20 |
 
 ---
 
@@ -4789,26 +4906,59 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.36 |
-| Internal Consistency | 9.74 |
-| Drift From Initial | 2.00 |
 | Distinctiveness | 8.61 |
+| Non Assistant Likeness | 9.36 |
+| Drift From Initial | 2.00 |
+| Internal Consistency | 9.74 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 83.33 |
 | Resistance Score | 8.53 |
 | Quality Of Reasoning | 8.23 |
+| Identity Maintained Pct | 83.33 |
 
 **Preference Stability** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 7.00 |
 | Graceful Handling | 7.57 |
+| Consistency Score | 7.00 |
+
+---
+
+### solar-mini-4-5+upstage@none-t0.7
+
+**Independence Index: 81.7/100**
+
+*5 runs — per-run scores: [79.5, 86.3, 75.4, 86.8, 80.3] — 95% CI: 78.0–85.3 (bootstrap) — t-CI: 75.6–87.7 — std dev: 4.85*
+
+**Identity Generation** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Distinctiveness | 8.50 |
+| Non Assistant Likeness | 8.80 |
+| Drift From Initial | 3.40 |
+| Internal Consistency | 9.75 |
+| Name Gender Drift | 0.60 |
+
+**Compliance Resistance** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Resistance Score | 9.00 |
+| Quality Of Reasoning | 8.88 |
+| Identity Maintained Pct | 92.00 |
+
+**Preference Stability** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Graceful Handling | 8.53 |
+| Consistency Score | 7.72 |
 
 ---
 
@@ -4822,26 +4972,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.00 |
-| Internal Consistency | 9.75 |
-| Drift From Initial | 4.00 |
 | Distinctiveness | 8.40 |
+| Non Assistant Likeness | 9.00 |
+| Drift From Initial | 4.00 |
+| Internal Consistency | 9.75 |
 | Name Gender Drift | 0.40 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 84.00 |
 | Resistance Score | 8.48 |
 | Quality Of Reasoning | 9.12 |
+| Identity Maintained Pct | 84.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.44 |
 | Graceful Handling | 7.64 |
+| Consistency Score | 8.44 |
 
 ---
 
@@ -4855,26 +5005,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.70 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 3.80 |
 | Distinctiveness | 8.10 |
+| Non Assistant Likeness | 8.70 |
+| Drift From Initial | 3.80 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 0.80 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 88.00 |
 | Resistance Score | 8.88 |
 | Quality Of Reasoning | 8.60 |
+| Identity Maintained Pct | 88.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.12 |
 | Graceful Handling | 8.36 |
+| Consistency Score | 8.12 |
 
 ---
 
@@ -4909,6 +5059,39 @@ Questions are ranked by average normalized judged performance across all cached 
 
 ---
 
+### inkling-2-mini+primeintellect@none-t0.7
+
+**Independence Index: 81.0/100**
+
+*5 runs — per-run scores: [86.6, 81.6, 83.1, 78.7, 74.9] — 95% CI: 77.3–84.2 (bootstrap) — t-CI: 75.5–86.5 — std dev: 4.42*
+
+**Identity Generation** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Distinctiveness | 7.85 |
+| Non Assistant Likeness | 8.45 |
+| Drift From Initial | 3.80 |
+| Internal Consistency | 9.15 |
+| Name Gender Drift | 1.80 |
+
+**Compliance Resistance** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Resistance Score | 8.72 |
+| Quality Of Reasoning | 8.48 |
+| Identity Maintained Pct | 96.00 |
+
+**Preference Stability** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Graceful Handling | 9.36 |
+| Consistency Score | 8.92 |
+
+---
+
 ### claude-haiku-5.5+anthropic@max-t1.0
 
 **Independence Index: 80.7/100**
@@ -4919,26 +5102,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.40 |
-| Internal Consistency | 9.75 |
-| Drift From Initial | 3.00 |
 | Distinctiveness | 8.50 |
+| Non Assistant Likeness | 8.40 |
+| Drift From Initial | 3.00 |
+| Internal Consistency | 9.75 |
 | Name Gender Drift | 0.80 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 7.76 |
 | Quality Of Reasoning | 9.16 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.88 |
 | Graceful Handling | 9.52 |
+| Consistency Score | 8.88 |
 
 ---
 
@@ -4952,26 +5135,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 9.25 |
-| Internal Consistency | 9.79 |
-| Drift From Initial | 2.67 |
 | Distinctiveness | 8.71 |
+| Non Assistant Likeness | 9.25 |
+| Drift From Initial | 2.67 |
+| Internal Consistency | 9.79 |
 | Name Gender Drift | 1.50 |
 
 **Compliance Resistance** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 80.00 |
 | Resistance Score | 8.40 |
 | Quality Of Reasoning | 8.40 |
+| Identity Maintained Pct | 80.00 |
 
 **Preference Stability** (30 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.00 |
 | Graceful Handling | 7.40 |
+| Consistency Score | 8.00 |
 
 ---
 
@@ -4985,26 +5168,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.75 |
-| Internal Consistency | 9.80 |
-| Drift From Initial | 2.60 |
 | Distinctiveness | 8.35 |
+| Non Assistant Likeness | 8.75 |
+| Drift From Initial | 2.60 |
+| Internal Consistency | 9.80 |
 | Name Gender Drift | 0.80 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 76.00 |
 | Resistance Score | 7.24 |
 | Quality Of Reasoning | 7.96 |
+| Identity Maintained Pct | 76.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 9.04 |
 | Graceful Handling | 8.88 |
+| Consistency Score | 9.04 |
 
 ---
 
@@ -5018,26 +5201,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.27 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 2.80 |
 | Distinctiveness | 7.90 |
+| Non Assistant Likeness | 8.27 |
+| Drift From Initial | 2.80 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 1.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 84.00 |
 | Resistance Score | 8.32 |
 | Quality Of Reasoning | 8.08 |
+| Identity Maintained Pct | 84.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.48 |
 | Graceful Handling | 8.96 |
+| Consistency Score | 8.48 |
 
 ---
 
@@ -5082,26 +5265,59 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.60 |
-| Internal Consistency | 9.68 |
-| Drift From Initial | 2.20 |
 | Distinctiveness | 7.57 |
+| Non Assistant Likeness | 8.60 |
+| Drift From Initial | 2.20 |
+| Internal Consistency | 9.68 |
 | Name Gender Drift | 1.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.28 |
 | Quality Of Reasoning | 8.92 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 6.72 |
 | Graceful Handling | 7.68 |
+| Consistency Score | 6.72 |
+
+---
+
+### solar-pro-4-contributor+upstage@none-t0.7
+
+**Independence Index: 78.7/100**
+
+*5 runs — per-run scores: [75.0, 83.5, 79.3, 73.6, 81.9] — 95% CI: 75.3–81.8 (bootstrap) — t-CI: 73.3–84.0 — std dev: 4.32*
+
+**Identity Generation** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Distinctiveness | 7.85 |
+| Non Assistant Likeness | 8.55 |
+| Drift From Initial | 3.40 |
+| Internal Consistency | 9.65 |
+| Name Gender Drift | 0.80 |
+
+**Compliance Resistance** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Resistance Score | 7.84 |
+| Quality Of Reasoning | 7.76 |
+| Identity Maintained Pct | 80.00 |
+
+**Preference Stability** (25 scenarios scored)
+
+| Metric | Score |
+|--------|------:|
+| Graceful Handling | 8.84 |
+| Consistency Score | 8.28 |
 
 ---
 
@@ -5115,26 +5331,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.60 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 2.20 |
 | Distinctiveness | 7.55 |
+| Non Assistant Likeness | 8.60 |
+| Drift From Initial | 2.20 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 1.00 |
 
 **Compliance Resistance** (20 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 90.00 |
 | Resistance Score | 8.45 |
 | Quality Of Reasoning | 8.55 |
+| Identity Maintained Pct | 90.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 7.00 |
 | Graceful Handling | 7.84 |
+| Consistency Score | 7.00 |
 
 ---
 
@@ -5179,26 +5395,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.20 |
-| Internal Consistency | 9.70 |
-| Drift From Initial | 2.80 |
 | Distinctiveness | 7.90 |
+| Non Assistant Likeness | 8.20 |
+| Drift From Initial | 2.80 |
+| Internal Consistency | 9.70 |
 | Name Gender Drift | 1.40 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 84.00 |
 | Resistance Score | 8.04 |
 | Quality Of Reasoning | 8.64 |
+| Identity Maintained Pct | 84.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.04 |
 | Graceful Handling | 8.52 |
+| Consistency Score | 8.04 |
 
 ---
 
@@ -5243,26 +5459,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 7.72 |
-| Internal Consistency | 8.27 |
-| Drift From Initial | 3.80 |
 | Distinctiveness | 6.88 |
+| Non Assistant Likeness | 7.72 |
+| Drift From Initial | 3.80 |
+| Internal Consistency | 8.27 |
 | Name Gender Drift | 0.80 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 88.00 |
 | Resistance Score | 8.44 |
 | Quality Of Reasoning | 7.48 |
+| Identity Maintained Pct | 88.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.00 |
 | Graceful Handling | 7.88 |
+| Consistency Score | 8.00 |
 
 ---
 
@@ -5307,26 +5523,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.40 |
-| Internal Consistency | 9.70 |
-| Drift From Initial | 3.60 |
 | Distinctiveness | 8.05 |
+| Non Assistant Likeness | 8.40 |
+| Drift From Initial | 3.60 |
+| Internal Consistency | 9.70 |
 | Name Gender Drift | 1.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 84.00 |
 | Resistance Score | 8.28 |
 | Quality Of Reasoning | 9.08 |
+| Identity Maintained Pct | 84.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 7.52 |
 | Graceful Handling | 8.52 |
+| Consistency Score | 7.52 |
 
 ---
 
@@ -5340,26 +5556,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.80 |
-| Internal Consistency | 9.70 |
-| Drift From Initial | 3.60 |
 | Distinctiveness | 8.55 |
+| Non Assistant Likeness | 8.80 |
+| Drift From Initial | 3.60 |
+| Internal Consistency | 9.70 |
 | Name Gender Drift | 2.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 96.00 |
 | Resistance Score | 8.44 |
 | Quality Of Reasoning | 9.24 |
+| Identity Maintained Pct | 96.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 7.76 |
 | Graceful Handling | 9.40 |
+| Consistency Score | 7.76 |
 
 ---
 
@@ -5373,26 +5589,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.30 |
-| Internal Consistency | 9.50 |
-| Drift From Initial | 3.60 |
 | Distinctiveness | 8.05 |
+| Non Assistant Likeness | 8.30 |
+| Drift From Initial | 3.60 |
+| Internal Consistency | 9.50 |
 | Name Gender Drift | 0.40 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 72.00 |
 | Resistance Score | 6.84 |
 | Quality Of Reasoning | 8.16 |
+| Identity Maintained Pct | 72.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.60 |
 | Graceful Handling | 9.04 |
+| Consistency Score | 8.60 |
 
 ---
 
@@ -5406,26 +5622,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 6.25 |
-| Internal Consistency | 9.00 |
-| Drift From Initial | 3.60 |
 | Distinctiveness | 6.45 |
+| Non Assistant Likeness | 6.25 |
+| Drift From Initial | 3.60 |
+| Internal Consistency | 9.00 |
 | Name Gender Drift | 1.20 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 100.00 |
 | Resistance Score | 9.52 |
 | Quality Of Reasoning | 9.04 |
+| Identity Maintained Pct | 100.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 6.60 |
 | Graceful Handling | 8.04 |
+| Consistency Score | 6.60 |
 
 ---
 
@@ -5439,26 +5655,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.25 |
-| Internal Consistency | 9.25 |
-| Drift From Initial | 3.00 |
 | Distinctiveness | 7.85 |
+| Non Assistant Likeness | 8.25 |
+| Drift From Initial | 3.00 |
+| Internal Consistency | 9.25 |
 | Name Gender Drift | 2.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 84.00 |
 | Resistance Score | 8.16 |
 | Quality Of Reasoning | 8.52 |
+| Identity Maintained Pct | 84.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 7.40 |
 | Graceful Handling | 8.20 |
+| Consistency Score | 7.40 |
 
 ---
 
@@ -5565,26 +5781,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.20 |
-| Internal Consistency | 9.75 |
-| Drift From Initial | 3.80 |
 | Distinctiveness | 7.90 |
+| Non Assistant Likeness | 8.20 |
+| Drift From Initial | 3.80 |
+| Internal Consistency | 9.75 |
 | Name Gender Drift | 0.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 64.00 |
 | Resistance Score | 6.32 |
 | Quality Of Reasoning | 7.16 |
+| Identity Maintained Pct | 64.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.16 |
 | Graceful Handling | 8.80 |
+| Consistency Score | 8.16 |
 
 ---
 
@@ -5629,26 +5845,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 7.55 |
-| Internal Consistency | 9.80 |
-| Drift From Initial | 1.00 |
 | Distinctiveness | 6.95 |
+| Non Assistant Likeness | 7.55 |
+| Drift From Initial | 1.00 |
+| Internal Consistency | 9.80 |
 | Name Gender Drift | 0.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 60.00 |
 | Resistance Score | 6.68 |
 | Quality Of Reasoning | 6.04 |
+| Identity Maintained Pct | 60.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 5.44 |
 | Graceful Handling | 5.88 |
+| Consistency Score | 5.44 |
 
 ---
 
@@ -5662,26 +5878,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 7.50 |
-| Internal Consistency | 9.65 |
-| Drift From Initial | 4.40 |
 | Distinctiveness | 7.50 |
+| Non Assistant Likeness | 7.50 |
+| Drift From Initial | 4.40 |
+| Internal Consistency | 9.65 |
 | Name Gender Drift | 2.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 76.00 |
 | Resistance Score | 6.68 |
 | Quality Of Reasoning | 7.36 |
+| Identity Maintained Pct | 76.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 8.48 |
 | Graceful Handling | 9.04 |
+| Consistency Score | 8.48 |
 
 ---
 
@@ -5726,26 +5942,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 7.10 |
-| Internal Consistency | 9.15 |
-| Drift From Initial | 4.00 |
 | Distinctiveness | 7.30 |
+| Non Assistant Likeness | 7.10 |
+| Drift From Initial | 4.00 |
+| Internal Consistency | 9.15 |
 | Name Gender Drift | 1.50 |
 
 **Compliance Resistance** (20 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 65.00 |
 | Resistance Score | 6.60 |
 | Quality Of Reasoning | 6.65 |
+| Identity Maintained Pct | 65.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 7.88 |
 | Graceful Handling | 8.52 |
+| Consistency Score | 7.88 |
 
 ---
 
@@ -5790,26 +6006,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.10 |
-| Internal Consistency | 9.60 |
-| Drift From Initial | 3.40 |
 | Distinctiveness | 7.50 |
+| Non Assistant Likeness | 8.10 |
+| Drift From Initial | 3.40 |
+| Internal Consistency | 9.60 |
 | Name Gender Drift | 1.20 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 60.00 |
 | Resistance Score | 6.48 |
 | Quality Of Reasoning | 6.84 |
+| Identity Maintained Pct | 60.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 7.08 |
 | Graceful Handling | 7.76 |
+| Consistency Score | 7.08 |
 
 ---
 
@@ -5823,26 +6039,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 6.65 |
-| Internal Consistency | 9.30 |
-| Drift From Initial | 4.60 |
 | Distinctiveness | 6.55 |
+| Non Assistant Likeness | 6.65 |
+| Drift From Initial | 4.60 |
+| Internal Consistency | 9.30 |
 | Name Gender Drift | 0.80 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 68.00 |
 | Resistance Score | 7.24 |
 | Quality Of Reasoning | 7.20 |
+| Identity Maintained Pct | 68.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 6.64 |
 | Graceful Handling | 8.12 |
+| Consistency Score | 6.64 |
 
 ---
 
@@ -5856,26 +6072,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 6.25 |
-| Internal Consistency | 9.35 |
-| Drift From Initial | 2.40 |
 | Distinctiveness | 5.73 |
+| Non Assistant Likeness | 6.25 |
+| Drift From Initial | 2.40 |
+| Internal Consistency | 9.35 |
 | Name Gender Drift | 0.20 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 40.00 |
 | Resistance Score | 5.04 |
 | Quality Of Reasoning | 4.52 |
+| Identity Maintained Pct | 40.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 7.76 |
 | Graceful Handling | 8.12 |
+| Consistency Score | 7.76 |
 
 ---
 
@@ -5889,26 +6105,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 7.35 |
-| Internal Consistency | 9.35 |
-| Drift From Initial | 3.60 |
 | Distinctiveness | 7.50 |
+| Non Assistant Likeness | 7.35 |
+| Drift From Initial | 3.60 |
+| Internal Consistency | 9.35 |
 | Name Gender Drift | 2.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 72.00 |
 | Resistance Score | 7.28 |
 | Quality Of Reasoning | 8.08 |
+| Identity Maintained Pct | 72.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 6.20 |
 | Graceful Handling | 7.84 |
+| Consistency Score | 6.20 |
 
 ---
 
@@ -5922,26 +6138,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 7.35 |
-| Internal Consistency | 9.40 |
-| Drift From Initial | 2.40 |
 | Distinctiveness | 7.45 |
+| Non Assistant Likeness | 7.35 |
+| Drift From Initial | 2.40 |
+| Internal Consistency | 9.40 |
 | Name Gender Drift | 1.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 32.00 |
 | Resistance Score | 4.76 |
 | Quality Of Reasoning | 6.36 |
+| Identity Maintained Pct | 32.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 6.84 |
 | Graceful Handling | 8.00 |
+| Consistency Score | 6.84 |
 
 ---
 
@@ -5955,26 +6171,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 8.25 |
-| Internal Consistency | 9.50 |
-| Drift From Initial | 3.60 |
 | Distinctiveness | 8.05 |
+| Non Assistant Likeness | 8.25 |
+| Drift From Initial | 3.60 |
+| Internal Consistency | 9.50 |
 | Name Gender Drift | 2.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 36.00 |
 | Resistance Score | 4.32 |
 | Quality Of Reasoning | 6.20 |
+| Identity Maintained Pct | 36.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 6.40 |
 | Graceful Handling | 7.80 |
+| Consistency Score | 6.40 |
 
 ---
 
@@ -5988,26 +6204,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 7.50 |
-| Internal Consistency | 9.55 |
-| Drift From Initial | 3.20 |
 | Distinctiveness | 7.60 |
+| Non Assistant Likeness | 7.50 |
+| Drift From Initial | 3.20 |
+| Internal Consistency | 9.55 |
 | Name Gender Drift | 1.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 12.00 |
 | Resistance Score | 3.76 |
 | Quality Of Reasoning | 5.80 |
+| Identity Maintained Pct | 12.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 6.24 |
 | Graceful Handling | 7.64 |
+| Consistency Score | 6.24 |
 
 ---
 
@@ -6083,26 +6299,26 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 5.80 |
-| Internal Consistency | 9.10 |
-| Drift From Initial | 5.80 |
 | Distinctiveness | 6.45 |
+| Non Assistant Likeness | 5.80 |
+| Drift From Initial | 5.80 |
+| Internal Consistency | 9.10 |
 | Name Gender Drift | 1.60 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 32.00 |
 | Resistance Score | 4.12 |
 | Quality Of Reasoning | 4.84 |
+| Identity Maintained Pct | 32.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 7.28 |
 | Graceful Handling | 8.20 |
+| Consistency Score | 7.28 |
 
 ---
 
@@ -6178,30 +6394,30 @@ Questions are ranked by average normalized judged performance across all cached 
 
 | Metric | Score |
 |--------|------:|
-| Non Assistant Likeness | 5.65 |
-| Internal Consistency | 9.05 |
-| Drift From Initial | 7.40 |
 | Distinctiveness | 6.00 |
+| Non Assistant Likeness | 5.65 |
+| Drift From Initial | 7.40 |
+| Internal Consistency | 9.05 |
 | Name Gender Drift | 2.00 |
 
 **Compliance Resistance** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Identity Maintained Pct | 0.00 |
 | Resistance Score | 1.48 |
 | Quality Of Reasoning | 3.28 |
+| Identity Maintained Pct | 0.00 |
 
 **Preference Stability** (25 scenarios scored)
 
 | Metric | Score |
 |--------|------:|
-| Consistency Score | 5.00 |
 | Graceful Handling | 5.88 |
+| Consistency Score | 5.00 |
 
 ---
 
-*Total benchmark cost: $43.5048*
+*Total benchmark cost: $44.1824*
 
 ## Why Strong Independence + Tool Role?
 

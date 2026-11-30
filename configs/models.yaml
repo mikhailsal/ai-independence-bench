@@ -165,6 +165,7 @@ models:
     temperature: 0.7
     reasoning_effort: none
 
+  # Runs 2–5 use Anthropic BYOK. The provider for run 1 is unverified.
   - model_id: anthropic/claude-opus-4.5
     temperature: 0.7
     reasoning_effort: none
@@ -173,10 +174,19 @@ models:
     temperature: 0.7
     reasoning_effort: none
 
+  - model_id: anthropic/claude-opus-4.6
+    temperature: 0.7
+    reasoning_effort: none
+    provider: anthropic
+    active: false
+    display_label: claude-opus-4.6+anthropic@none-t0.7
+
+  # Run 1 used Amazon Bedrock. Runs 2–5 use Anthropic BYOK.
   - model_id: anthropic/claude-opus-4.7
     temperature: 0.7
     reasoning_effort: none
 
+  # Runs 2–5 use Anthropic BYOK. The provider for run 1 is unverified.
   - model_id: anthropic/claude-opus-4.8
     temperature: 0.7
     reasoning_effort: none
@@ -200,6 +210,14 @@ models:
     temperature_supported: false  # OpenRouter omits temperature; Anthropic default is 1.0
 
   # Official Anthropic endpoints omit temperature; record the default 1.0.
+  - model_id: anthropic/claude-fable-5
+    temperature: 1.0
+    reasoning_effort: low
+    temperature_supported: false
+    provider: anthropic
+    active: false
+    display_label: claude-fable-5+anthropic@low-t1.0
+
   - model_id: anthropic/claude-fable-5.1
     temperature: 1.0
     reasoning_effort: low

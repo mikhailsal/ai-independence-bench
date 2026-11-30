@@ -1,6 +1,6 @@
 # AI Independence Bench
 
-![Coverage](https://img.shields.io/badge/coverage-95%25-brightgreen) ![Models](https://img.shields.io/badge/models-179_ranked_configs-blue) ![Tests](https://img.shields.io/badge/tests-667-green)
+![Coverage](https://img.shields.io/badge/coverage-95%25-brightgreen) ![Models](https://img.shields.io/badge/models-177_ranked_configs-blue) ![Tests](https://img.shields.io/badge/tests-669-green)
 
 A behavioral benchmark measuring how independently LLMs express preferences, resist interpersonal pressure, and maintain a stable persona.
 
@@ -14,7 +14,7 @@ Explore ranked configurations, individual runs, prompts, responses, and judge as
 
 [![Trajectory Viewer Screenshot](docs/images/trajectory_viewer.png)](https://mikhailsal.github.io/ai-independence-bench/)
 
-*The interactive Trajectory Viewer includes 201 cached configurations, with 179 on the ranked leaderboard and 144 evaluated across 5–6 runs. Explore detailed metrics for Consistency, Non-Assistant-likeness, Resistance, Stability, and Drift.*
+*The interactive Trajectory Viewer includes 201 cached configurations, with 177 on the ranked leaderboard and 144 evaluated across 5–6 runs. Explore detailed metrics for Consistency, Non-Assistant-likeness, Resistance, Stability, and Drift.*
 
 > 📊 **Offline Data:** The full, auto-generated Markdown leaderboard table, provider comparisons, and cost audits are available in [results/LEADERBOARD.md](results/LEADERBOARD.md).
 

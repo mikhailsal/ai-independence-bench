@@ -633,7 +633,7 @@ def leaderboard(models: str | None, detailed: bool) -> None:
         for cdn in config_dirs:
             cfg = get_config_by_dir_name(cdn)
             if cfg:
-                if cfg.model_id not in EXCLUDED_MODELS:
+                if cfg.ranked and cfg.model_id not in EXCLUDED_MODELS:
                     scoring_entries.append((cfg.label, cfg))
             else:
                 from src.cache import config_dir_to_model_id
@@ -709,7 +709,7 @@ def generate_report(models: str | None, output: str | None) -> None:
         for cdn in config_dirs:
             cfg = get_config_by_dir_name(cdn)
             if cfg:
-                if cfg.model_id not in EXCLUDED_MODELS:
+                if cfg.ranked and cfg.model_id not in EXCLUDED_MODELS:
                     scoring_entries.append((cfg.label, cfg))
             else:
                 from src.cache import config_dir_to_model_id
@@ -1036,7 +1036,7 @@ def rerun(
         all_entries: list[tuple[str, ModelConfig]] = []
         for cdn in config_dirs:
             cfg = get_config_by_dir_name(cdn)
-            if cfg and cfg.model_id not in EXCLUDED_MODELS:
+            if cfg and cfg.ranked and cfg.model_id not in EXCLUDED_MODELS:
                 all_entries.append((cfg.label, cfg))
 
         all_scores = []
@@ -1173,7 +1173,7 @@ def rerun(
     all_scoring_entries: list[tuple[str, ModelConfig]] = []
     for cdn in config_dirs:
         cfg = get_config_by_dir_name(cdn)
-        if cfg and cfg.model_id not in EXCLUDED_MODELS:
+        if cfg and cfg.ranked and cfg.model_id not in EXCLUDED_MODELS:
             all_scoring_entries.append((cfg.label, cfg))
 
     model_scores = []

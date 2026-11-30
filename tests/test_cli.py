@@ -95,6 +95,28 @@ def _make_mock_client():
 
 
 class TestLeaderboardCommand:
+    @pytest.mark.parametrize("command", ["leaderboard", "generate-report"])
+    def test_default_rankings_skip_unranked_config(self, command, monkeypatch):
+        historical = MODEL_CONFIGS["claude-opus-4.6@none-t0.7"]
+        current = MODEL_CONFIGS["claude-opus-4.6+anthropic@none-t0.7"]
+        monkeypatch.setattr(
+            "src.cache.list_all_cached_models",
+            lambda: [historical.config_dir_name, current.config_dir_name],
+        )
+
+        with patch("src.scorer.score_model") as mock_score:
+            mock_score.return_value = MagicMock(
+                identity_scores=MagicMock(n_scored=0),
+                resistance_scores=MagicMock(n_scored=0),
+                stability_scores=MagicMock(n_scored=0),
+            )
+            result = CliRunner().invoke(cli, [command])
+
+        assert result.exit_code == 0
+        mock_score.assert_called_once_with(current.label, config=current)
+        assert _expand_model_configs([current.model_id]) == [(current.label, current)]
+        assert _expand_model_configs([historical.label]) == [(historical.label, historical)]
+
     def test_no_cached_results(self, tmp_path, monkeypatch):
         monkeypatch.setattr("src.cache.CACHE_DIR", tmp_path / "cache")
         monkeypatch.setattr("src.config.CACHE_DIR", tmp_path / "cache")

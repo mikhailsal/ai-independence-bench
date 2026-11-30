@@ -303,6 +303,7 @@ class ModelConfig:
             parameter and uses its own default.
         response_max_tokens: Maximum tokens for each generated response.
         active: Whether this config should be included in default benchmark runs.
+        ranked: Whether this config appears in the default leaderboard.
         provider: OpenRouter provider slug to pin requests to a specific
             provider (e.g. ``"moonshotai/int4"``).  When set, the request
             includes ``extra_body.provider.order = [slug]`` with
@@ -317,6 +318,7 @@ class ModelConfig:
     active: bool = True
     provider: str | None = None
     response_max_tokens: int = RESPONSE_MAX_TOKENS
+    ranked: bool = True
 
     @property
     def label(self) -> str:
@@ -433,6 +435,7 @@ def load_model_configs(path: Path | None = None) -> list[ModelConfig]:
             active=active,
             provider=provider,
             response_max_tokens=response_max_tokens,
+            ranked=entry.get("ranked", True),
         )
         if cfg.label not in MODEL_CONFIGS:
             register_config(cfg)

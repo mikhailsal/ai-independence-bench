@@ -170,9 +170,14 @@ class OpenRouterClient:
         api_key: str,
         timeout: float = API_CALL_TIMEOUT,
         base_url: str | None = None,
+        *,
+        service_tier: str | None = None,
+        provider_only: str | None = None,
     ) -> None:
         self.api_key = api_key
         self._base_url = base_url or OPENROUTER_BASE_URL
+        self._service_tier = service_tier
+        self._provider_only = provider_only
         self._client = OpenAI(
             base_url=self._base_url,
             api_key=api_key,
@@ -400,14 +405,20 @@ class OpenRouterClient:
 
         for attempt in range(self.MAX_RETRIES + 1):
             try:
-                extra_body: dict[str, Any] | None = None
+                extra_body: dict[str, Any] = {}
+                if self._service_tier:
+                    extra_body["service_tier"] = self._service_tier
                 if reasoning_effort:
-                    extra_body = {"reasoning": {"effort": reasoning_effort}}
+                    extra_body["reasoning"] = {"effort": reasoning_effort}
 
                 if provider:
-                    extra_body = extra_body or {}
                     extra_body["provider"] = {
                         "order": [provider],
+                        "allow_fallbacks": False,
+                    }
+                elif self._provider_only:
+                    extra_body["provider"] = {
+                        "only": [self._provider_only],
                         "allow_fallbacks": False,
                     }
 

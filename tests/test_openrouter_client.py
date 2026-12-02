@@ -561,6 +561,27 @@ class TestChat:
         assert eb["provider"]["order"] == ["deepinfra"]
         assert eb["provider"]["allow_fallbacks"] is False
 
+    def test_flex_tier_combined_with_reasoning_and_strict_endpoint(self) -> None:
+        with patch("src.openrouter_client.OpenAI"):
+            client = OpenRouterClient(
+                api_key="test-key",
+                service_tier="flex",
+                provider_only="google-ai-studio/flex",
+            )
+        client._client.chat.completions.create.return_value = _make_openai_response()
+        client._chat_single(
+            model="google/gemini-3-flash-preview",
+            messages=[{"role": "user", "content": "Q?"}],
+            max_tokens=1024,
+            temperature=0.0,
+            reasoning_effort="none",
+        )
+        assert client._client.chat.completions.create.call_args.kwargs["extra_body"] == {
+            "service_tier": "flex",
+            "reasoning": {"effort": "none"},
+            "provider": {"only": ["google-ai-studio/flex"], "allow_fallbacks": False},
+        }
+
     def test_no_provider_no_provider_in_extra_body(self) -> None:
         client = self._make_client_with_pricing()
         client._client.chat.completions.create.return_value = _make_openai_response("OK")

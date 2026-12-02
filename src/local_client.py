@@ -47,6 +47,8 @@ class LocalModelClient(OpenRouterClient):
         # Don't call super().__init__ — we set up the client ourselves
         # to avoid requiring an OpenRouter API key.
         self.api_key = "local-no-key"
+        self._service_tier = None
+        self._provider_only = None
         self._client = OpenAI(
             base_url=base_url,
             api_key="lm-studio",

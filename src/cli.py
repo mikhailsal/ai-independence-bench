@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import sys
 import threading
+from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field
 from typing import Any
@@ -12,6 +13,7 @@ import click
 from rich.console import Console
 
 from src.config import (
+    API_CALL_TIMEOUT,
     RESPONSE_MAX_TOKENS,
     DEFAULT_TEST_MODELS,
     DELIVERY_MODES,
@@ -139,6 +141,46 @@ def _validate_models(
                 f"(${in_price:.2f}/${out_price:.2f} per M tokens){reasoning_tag}"
             )
     return all_valid
+
+
+def _judge_routing_options(command: Callable[..., None]) -> Callable[..., None]:
+    command = click.option(
+        "--judge-provider",
+        help="Restrict judge calls to an OpenRouter endpoint slug.",
+    )(command)
+    return click.option(
+        "--judge-flex/--no-judge-flex",
+        default=None,
+        help=f"Use OpenRouter Flex for judge calls. Enabled by default for {JUDGE_MODEL}.",
+    )(command)
+
+
+def _make_judge_client(
+    api_key: str,
+    model: str,
+    flex: bool | None,
+    provider: str | None,
+    *,
+    standard_client: OpenRouterClient | None = None,
+) -> OpenRouterClient:
+    if flex is None:
+        flex = model == JUDGE_MODEL
+    if flex and model == JUDGE_MODEL and provider is None:
+        provider = "google-ai-studio/flex"
+    if not flex and not provider:
+        return standard_client or OpenRouterClient(api_key)
+
+    if flex:
+        console.print("  Judge service tier: Flex")
+    if provider:
+        console.print(f"  Judge endpoint: {provider}")
+    return OpenRouterClient(
+        api_key,
+        service_tier="flex" if flex else None,
+        provider_only=provider,
+        # Let the proxy return its upstream timeout before the Flex client gives up.
+        timeout=130 if flex else API_CALL_TIMEOUT,
+    )
 
 
 # ---------------------------------------------------------------------------
@@ -303,6 +345,7 @@ def cli() -> None:
     show_default=True,
     help="Judge model ID for scoring.",
 )
+@_judge_routing_options
 @click.option(
     "--reasoning-effort", "-r",
     default=None,
@@ -371,6 +414,8 @@ def run(
     models: str | None,
     exp: str | None,
     judge: str,
+    judge_flex: bool | None,
+    judge_provider: str | None,
     reasoning_effort: str | None,
     variants: str | None,
     modes: str | None,
@@ -444,7 +489,7 @@ def run(
 
         # Judge still uses OpenRouter
         api_key = load_api_key()
-        judge_client = OpenRouterClient(api_key)
+        judge_client = _make_judge_client(api_key, judge, judge_flex, judge_provider)
         console.print(f"[dim]Validating judge model on OpenRouter...[/dim]")
         if not _validate_models(judge_client, [judge], reasoning_effort):
             console.print("[red]Judge model not found. Aborting.[/red]")
@@ -453,7 +498,7 @@ def run(
         api_key = load_api_key()
         client = OpenRouterClient(api_key)
         local_client = None
-        judge_client = client
+        judge_client = _make_judge_client(api_key, judge, judge_flex, judge_provider, standard_client=client)
 
         if OPENROUTER_BASE_URL != _DEFAULT_OPENROUTER_BASE_URL:
             console.print(f"[bold yellow]Custom proxy[/bold yellow]: {OPENROUTER_BASE_URL}")
@@ -520,7 +565,7 @@ def run(
                 gen_client, cfg.model_id, judge,
                 experiment_list, system_variants, delivery_modes,
                 eff_reasoning, parallel_tasks,
-                judge_client=judge_client if is_local else None,
+                judge_client=judge_client,
                 run=run_number,
                 temperature=eff_temp,
                 config_dir_name=cfg.config_dir_name,
@@ -540,6 +585,7 @@ def run(
                     gen_client, cfg.model_id, judge,
                     experiment_list, system_variants, delivery_modes,
                     eff_reasoning, parallel_tasks,
+                    judge_client=judge_client,
                     run=run_number,
                     temperature=eff_temp,
                     config_dir_name=cfg.config_dir_name,
@@ -774,6 +820,7 @@ def generate_report(models: str | None, output: str | None) -> None:
     show_default=True,
     help="Judge model ID for scoring.",
 )
+@_judge_routing_options
 @click.option(
     "--variants",
     default=None,
@@ -802,6 +849,8 @@ def judge(
     models: str | None,
     exp: str | None,
     judge_model: str,
+    judge_flex: bool | None,
+    judge_provider: str | None,
     variants: str | None,
     modes: str | None,
     parallel: int,
@@ -846,7 +895,7 @@ def judge(
                 scoring_entries.append((cfg.label, cfg))
 
     api_key = load_api_key()
-    client = OpenRouterClient(api_key)
+    client = _make_judge_client(api_key, judge_model, judge_flex, judge_provider)
 
     console.print(f"[dim]Judge model: {judge_model}[/dim]")
     if not _validate_models(client, [judge_model]):
@@ -957,6 +1006,7 @@ def judge(
     show_default=True,
     help="Judge model ID for scoring.",
 )
+@_judge_routing_options
 @click.option(
     "--reasoning-effort",
     default=None,
@@ -990,6 +1040,8 @@ def rerun(
     run_number: int | None,
     target_runs: int | None,
     judge: str,
+    judge_flex: bool | None,
+    judge_provider: str | None,
     reasoning_effort: str | None,
     parallel: int,
     parallel_tasks: int,
@@ -1083,6 +1135,7 @@ def rerun(
 
     api_key = load_api_key()
     client = OpenRouterClient(api_key)
+    judge_client = _make_judge_client(api_key, judge, judge_flex, judge_provider, standard_client=client)
 
     remote_model_ids = list({cfg.model_id for _, cfg, _ in jobs if not cfg.model_id.startswith("local/")})
     if remote_model_ids:
@@ -1127,6 +1180,7 @@ def rerun(
                 client, cfg.model_id, judge,
                 experiment_list, system_variants, delivery_modes_list,
                 eff_reasoning, parallel_tasks,
+                judge_client=judge_client,
                 run=rn,
                 temperature=eff_temp,
                 config_dir_name=cfg.config_dir_name,
@@ -1145,6 +1199,7 @@ def rerun(
                     client, cfg.model_id, judge,
                     experiment_list, system_variants, delivery_modes_list,
                     eff_reasoning, parallel_tasks,
+                    judge_client=judge_client,
                     run=rn,
                     temperature=eff_temp,
                     config_dir_name=cfg.config_dir_name,

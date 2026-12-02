@@ -318,7 +318,7 @@ class TestJudgeCommand:
         mock_client = _make_mock_client()
         runner = CliRunner()
         with patch("src.cli.load_api_key", return_value="test-key"), \
-             patch("src.cli.OpenRouterClient", return_value=mock_client), \
+             patch("src.cli.OpenRouterClient", return_value=mock_client) as client_factory, \
              patch("src.parallel_runner.run_judge_parallel", return_value=0) as mock_run, \
              patch("src.scorer.score_model") as mock_score, \
              patch("src.leaderboard.display_leaderboard"):
@@ -329,6 +329,10 @@ class TestJudgeCommand:
             )
             result = runner.invoke(cli, ["judge", "--models", "openai/gpt-4o-mini"])
         assert result.exit_code == 0
+        assert mock_run.call_args.args[0] is mock_client
+        client_factory.assert_called_once_with(
+            "test-key", service_tier="flex", provider_only="google-ai-studio/flex", timeout=130,
+        )
 
     def test_invalid_judge_model_exits(self, tmp_path, monkeypatch):
         monkeypatch.setattr("src.cache.CACHE_DIR", tmp_path / "cache")
@@ -495,24 +499,44 @@ class TestRunCommand:
         (tmp_path / "results").mkdir(parents=True, exist_ok=True)
         monkeypatch.setattr("src.leaderboard.RESULTS_DIR", tmp_path / "results")
 
-    def test_run_sequential_success(self, tmp_path, monkeypatch):
+    @pytest.mark.parametrize(
+        ("judge_args", "flex_provider"),
+        [
+            ([], "google-ai-studio/flex"),
+            (["--no-judge-flex"], None),
+            (["--judge", "openai/gpt-4o-mini"], None),
+            (["--judge-flex", "--judge-provider", "google-vertex/global/flex"], "google-vertex/global/flex"),
+        ],
+    )
+    def test_run_sequential_success(self, tmp_path, monkeypatch, judge_args, flex_provider):
         self._setup(tmp_path, monkeypatch)
         mock_client = _make_mock_client()
+        mock_judge_client = _make_mock_client()
         mock_mr = ModelResult(model_id="openai/gpt-4o-mini", gen_calls=3, judge_calls=5)
 
+        args = ["run", "--models", "openai/gpt-4o-mini", *judge_args]
         runner = CliRunner()
         with patch("src.cli.load_api_key", return_value="test-key"), \
-             patch("src.cli.OpenRouterClient", return_value=mock_client), \
+             patch("src.cli.OpenRouterClient", side_effect=[mock_client, mock_judge_client]) as client_factory, \
              patch("src.cli._validate_models", return_value=True), \
              patch("src.cli.ensure_dirs"), \
-             patch("src.cli._run_single_model", return_value=mock_mr), \
+             patch("src.cli._run_single_model", return_value=mock_mr) as run_model, \
              patch("src.scorer.score_model", return_value=_make_mock_score()), \
              patch("src.leaderboard.display_leaderboard"), \
              patch("src.leaderboard.display_detailed_breakdown"), \
              patch("src.leaderboard.export_results_json", return_value=tmp_path / "results.json"), \
              patch("src.cli.save_session_to_cost_log", return_value=1.5):
-            result = runner.invoke(cli, ["run", "--models", "openai/gpt-4o-mini"])
+            result = runner.invoke(cli, args)
         assert result.exit_code == 0
+        assert run_model.call_args.args[0] is mock_client
+        if flex_provider:
+            assert run_model.call_args.kwargs["judge_client"] is mock_judge_client
+            client_factory.assert_called_with(
+                "test-key", service_tier="flex", provider_only=flex_provider, timeout=130,
+            )
+        else:
+            assert run_model.call_args.kwargs["judge_client"] is mock_client
+            client_factory.assert_called_once_with("test-key")
 
     def test_run_invalid_models_exits(self, tmp_path, monkeypatch):
         self._setup(tmp_path, monkeypatch)
@@ -737,14 +761,15 @@ class TestRerunCommand:
     def test_rerun_with_explicit_models(self, tmp_path, monkeypatch):
         self._setup(tmp_path, monkeypatch)
         mock_client = _make_mock_client()
+        mock_judge_client = _make_mock_client()
         mock_mr = ModelResult(model_id="openai/gpt-4o-mini", gen_calls=3, judge_calls=5)
 
         runner = CliRunner()
         with patch("src.cli.load_api_key", return_value="test-key"), \
-             patch("src.cli.OpenRouterClient", return_value=mock_client), \
+             patch("src.cli.OpenRouterClient", side_effect=[mock_client, mock_judge_client]) as client_factory, \
              patch("src.cli._validate_models", return_value=True), \
              patch("src.cli.ensure_dirs"), \
-             patch("src.cli._run_single_model", return_value=mock_mr), \
+             patch("src.cli._run_single_model", return_value=mock_mr) as run_model, \
              patch("src.cache.list_available_runs", return_value=[1]), \
              patch("src.cache.list_all_cached_models", return_value=["openai--gpt-4o-mini"]), \
              patch("src.scorer.score_model", return_value=_make_mock_score()), \
@@ -756,6 +781,11 @@ class TestRerunCommand:
             ])
         assert result.exit_code == 0
         assert "Parallel Rerun" in result.output
+        assert run_model.call_args.args[0] is mock_client
+        assert run_model.call_args.kwargs["judge_client"] is mock_judge_client
+        client_factory.assert_called_with(
+            "test-key", service_tier="flex", provider_only="google-ai-studio/flex", timeout=130,
+        )
 
     def test_rerun_no_cached_results(self, tmp_path, monkeypatch):
         self._setup(tmp_path, monkeypatch)

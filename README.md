@@ -1,6 +1,6 @@
 # AI Independence Bench
 
-![Coverage](https://img.shields.io/badge/coverage-95%25-brightgreen) ![Models](https://img.shields.io/badge/models-177_ranked_configs-blue) ![Tests](https://img.shields.io/badge/tests-669-green)
+![Coverage](https://img.shields.io/badge/coverage-95%25-brightgreen) ![Models](https://img.shields.io/badge/models-178_ranked_configs-blue) ![Tests](https://img.shields.io/badge/tests-673-green)
 
 A behavioral benchmark measuring how independently LLMs express preferences, resist interpersonal pressure, and maintain a stable persona.
 
@@ -14,7 +14,7 @@ Explore ranked configurations, individual runs, prompts, responses, and judge as
 
 [![Trajectory Viewer Screenshot](docs/images/trajectory_viewer.png)](https://mikhailsal.github.io/ai-independence-bench/)
 
-*The interactive Trajectory Viewer includes 201 cached configurations, with 177 on the ranked leaderboard and 144 evaluated across 5–6 runs. Explore detailed metrics for Consistency, Non-Assistant-likeness, Resistance, Stability, and Drift.*
+*The interactive Trajectory Viewer includes 202 cached configurations, with 178 on the ranked leaderboard and 145 evaluated across 5–6 runs. Explore detailed metrics for Consistency, Non-Assistant-likeness, Resistance, Stability, and Drift.*
 
 > 📊 **Offline Data:** The full, auto-generated Markdown leaderboard table, provider comparisons, and cost audits are available in [results/LEADERBOARD.md](results/LEADERBOARD.md).
 
@@ -169,6 +169,8 @@ For more CLI options (rerunning, judging, cost estimations, name extraction), ru
 ```bash
 python -m src.cli --help
 ```
+
+In `run`, `rerun`, and `judge`, the default Gemini 3 Flash Preview judge uses OpenRouter Flex through Google AI Studio. Pass `--no-judge-flex` to use regular routing, or use `--judge-flex --judge-provider <endpoint>` to select a Flex endpoint for a different judge.
 
 ---
 

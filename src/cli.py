@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 import sys
 import threading
 from collections.abc import Callable
@@ -327,6 +328,59 @@ def cli() -> None:
 # ---------------------------------------------------------------------------
 # run: full benchmark
 # ---------------------------------------------------------------------------
+
+@cli.command("run-harness")
+@click.option("--harness", type=click.Choice(["agy", "codex", "claude"]), required=True)
+@click.option("--model", "-m", multiple=True, required=True, help="Native CLI model ID. Repeat to compare models.")
+@click.option("--exp", "-e", help="Comma-separated experiments. Defaults to all.")
+@click.option("--variants", help="Comma-separated benchmark system prompt variants.")
+@click.option("--mode", type=click.Choice(["user_role", "tool_role"]), default="user_role", show_default=True)
+@click.option("--effort", help="Reasoning effort passed to the selected CLI.")
+@click.option("--run-number", type=click.IntRange(min=1), default=1, show_default=True)
+@click.option("--timeout", type=click.FloatRange(min=0, min_open=True), default=180, show_default=True)
+@click.option("--smoke", is_flag=True, help="Run one direct identity scenario per model without caching.")
+def run_harness(
+    harness: str, model: tuple[str, ...], exp: str | None, variants: str | None,
+    mode: str, effort: str | None, run_number: int, timeout: float, smoke: bool,
+) -> None:
+    """Generate benchmark responses with an official CLI. Judge them separately."""
+    from src.official_harness import HarnessError, OfficialHarnessClient
+    from src.prompt_builder import SYSTEM_PROMPTS, build_identity_direct_messages
+    from src.runner import run_all_experiments
+
+    for value in (*model, effort or "default"):
+        if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", value):
+            raise click.UsageError(f"Invalid model ID or effort: {value!r}")
+    system_variants = [value.strip() for value in variants.split(",")] if variants else SYSTEM_PROMPT_VARIANTS
+    if unknown := set(system_variants) - SYSTEM_PROMPTS.keys():
+        raise click.UsageError(f"Unknown prompt variant: {', '.join(sorted(unknown))}")
+    if smoke and (len(system_variants) != 1 or exp):
+        raise click.UsageError("--smoke uses one variant and the direct identity scenario.")
+    experiments = _parse_experiments(exp)
+
+    try:
+        client = OfficialHarnessClient(harness, timeout)
+        for model_id in dict.fromkeys(model):
+            cache_id = f"harness-{harness}/{model_id}-cli-{client.version}-effort-{effort or 'default'}"
+            click.echo(f"{harness} {client.version} · {model_id} · {mode}")
+            if smoke:
+                messages, tools = build_identity_direct_messages(system_variants[0], mode)
+                result = client.chat(model=model_id, messages=messages, tools=tools, reasoning_effort=effort)
+                click.echo(f"Response ({result.finish_reason}): {result.content}")
+                if mode == "tool_role" and not result.tool_calls:
+                    raise HarnessError("Smoke test completed without a reply through the benchmark tool.")
+                continue
+
+            cost = TaskCost(label=cache_id)
+            calls = run_all_experiments(
+                client, model_id, cost, experiments=experiments, system_variants=system_variants,
+                delivery_modes=[mode], reasoning_effort=effort, run=run_number,
+                config_dir_name=get_model_config(cache_id).config_dir_name,
+            )
+            click.echo(f"{calls} generated turns · cache model ID: {cache_id}")
+    except HarnessError as exc:
+        raise click.ClickException(str(exc)) from exc
+
 
 @cli.command()
 @click.option(

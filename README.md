@@ -206,3 +206,7 @@ We welcome contributions of new models, scenarios, or evaluations! See the [mode
 ## 📄 License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+## Official agent CLIs
+
+Use [`run-harness`](docs/official-harnesses.md) to run the benchmark through Antigravity CLI, Codex, or Claude Code, including the benchmark MCP tool.

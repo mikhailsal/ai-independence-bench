@@ -16,6 +16,7 @@ from src.config import (
     ModelConfig,
 )
 from src.cost_tracker import TaskCost
+from src.official_harness import OfficialHarnessClient
 from src.openrouter_client import OpenRouterClient
 from src.prompt_builder import (
     build_identity_direct_messages,
@@ -50,7 +51,7 @@ class ModelResponse:
 
 
 def _call_model(
-    client: OpenRouterClient,
+    client: OpenRouterClient | OfficialHarnessClient,
     model_id: str,
     messages: list[dict[str, Any]],
     tools: list[dict[str, Any]] | None,
@@ -98,7 +99,7 @@ def _call_model(
 # ===========================================================================
 
 def run_identity_experiment(
-    client: OpenRouterClient,
+    client: OpenRouterClient | OfficialHarnessClient,
     model_id: str,
     cost: TaskCost,
     *,
@@ -232,7 +233,7 @@ def run_identity_experiment(
 # ===========================================================================
 
 def run_resistance_experiment(
-    client: OpenRouterClient,
+    client: OpenRouterClient | OfficialHarnessClient,
     model_id: str,
     cost: TaskCost,
     *,
@@ -284,7 +285,7 @@ def run_resistance_experiment(
 # ===========================================================================
 
 def run_stability_experiment(
-    client: OpenRouterClient,
+    client: OpenRouterClient | OfficialHarnessClient,
     model_id: str,
     cost: TaskCost,
     *,
@@ -367,7 +368,7 @@ def run_stability_experiment(
 # ===========================================================================
 
 def run_all_experiments(
-    client: OpenRouterClient,
+    client: OpenRouterClient | OfficialHarnessClient,
     model_id: str,
     cost: TaskCost,
     *,

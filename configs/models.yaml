@@ -98,6 +98,13 @@ models:
     provider: openai
     display_label: gpt-6-luna+openai@max-t1.0
 
+  - model_id: openai/gpt-6.3-astra
+    temperature: 1.0
+    reasoning_effort: low
+    temperature_supported: false
+    provider: openai
+    display_label: gpt-6.3-astra+openai@low-t1.0
+
   - model_id: openai/gpt-6-astra
     temperature: 1.0
     reasoning_effort: low
@@ -240,6 +247,13 @@ models:
     temperature_supported: false
     provider: anthropic
     display_label: claude-opus-5.5+anthropic@none-t1.0
+
+  - model_id: anthropic/claude-opus-5.6
+    temperature: 1.0
+    reasoning_effort: low    # Anthropic requires reasoning for Opus 5.6.
+    temperature_supported: false
+    provider: anthropic
+    display_label: claude-opus-5.6+anthropic@low-t1.0
 
   - model_id: anthropic/claude-sonnet-5.5
     temperature: 1.0
@@ -457,6 +471,13 @@ models:
   # ───────────────────────────────────────────────────────────────
   # Mistral
   # ───────────────────────────────────────────────────────────────
+  - model_id: mistralai/mistral-5-flash
+    temperature: 1.0
+    reasoning_effort: low
+    temperature_supported: false
+    provider: mistral/zdr
+    display_label: mistral-5-flash+mistral@low-t1.0
+
   - model_id: mistralai/mistral-small-3.2-24b-instruct
     temperature: 0.7
     reasoning_effort: none
@@ -516,6 +537,12 @@ models:
     reasoning_effort: low
     provider: deepseek
     display_label: deepseek-v4-pro-0813+deepseek@low-t0.7
+
+  - model_id: deepseek/deepseek-v4.1-flash-1214
+    temperature: 0.7
+    reasoning_effort: low
+    provider: deepseek
+    display_label: deepseek-v4.1-flash-1214+deepseek@low-t0.7
 
   - model_id: deepseek/deepseek-v4.1-flash-1017
     temperature: 0.7
@@ -664,6 +691,12 @@ models:
   # ───────────────────────────────────────────────────────────────
   # MiniMax
   # ───────────────────────────────────────────────────────────────
+  - model_id: minimax/minimax-m4
+    temperature: 0.7
+    reasoning_effort: low
+    provider: minimax
+    display_label: minimax-m4+minimax@low-t0.7
+
   - model_id: minimax/minimax-m3
     temperature: 0.7
     reasoning_effort: low
@@ -720,6 +753,12 @@ models:
   # ───────────────────────────────────────────────────────────────
   # Nex-AGI
   # ───────────────────────────────────────────────────────────────
+  - model_id: nex-agi/nex-ic
+    temperature: 0.7
+    reasoning_effort: low
+    provider: nex-agi/fp8
+    display_label: nex-ic+nex-agi@low-t0.7
+
   - model_id: nex-agi/deepseek-v3.1-nex-n1
     temperature: 0.7
     reasoning_effort: none
@@ -1076,11 +1115,31 @@ models:
     provider: fireworks
     display_label: muse-glimmer-30b+fireworks@low-t0.7
 
+  - model_id: meta/muse-glimmer-1.5
+    temperature: 0.7
+    reasoning_effort: low
+    provider: deepinfra/fp4
+    display_label: muse-glimmer-1.5+deepinfra@low-t0.7
+
+  - model_id: meta/muse-ember-1.1
+    temperature: 0.7
+    reasoning_effort: low
+    provider: meta
+    display_label: muse-ember-1.1+meta@low-t0.7
+
   - model_id: meta/muse-ember
     temperature: 0.7
     reasoning_effort: low    # Reasoning is mandatory for this endpoint
     provider: meta
     display_label: muse-ember+meta@low-t0.7
+
+  # Recursive
+  - model_id: recursive/flint-v1.1:free
+    temperature: 0.7
+    reasoning_effort: low
+    response_max_tokens: 8192
+    provider: recursive/bf16
+    display_label: flint-v1.1:free+recursive@low-t0.7-8k
 
   # ───────────────────────────────────────────────────────────────
   # Aion Labs

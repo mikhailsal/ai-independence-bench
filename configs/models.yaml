@@ -105,6 +105,20 @@ models:
     provider: openai
     display_label: gpt-6.3-astra+openai@low-t1.0
 
+  - model_id: openai/gpt-6.2-astra
+    temperature: 1.0
+    reasoning_effort: low
+    temperature_supported: false
+    provider: openai
+    display_label: gpt-6.2-astra+openai@low-t1.0
+
+  - model_id: openai/gpt-6-sol
+    temperature: 1.0
+    reasoning_effort: low
+    temperature_supported: false
+    provider: openai
+    display_label: gpt-6-sol+openai@low-t1.0
+
   - model_id: openai/gpt-6-astra
     temperature: 1.0
     reasoning_effort: low
@@ -247,6 +261,14 @@ models:
     temperature_supported: false
     provider: anthropic
     display_label: claude-opus-5.5+anthropic@none-t1.0
+    active: false  # Historical run. OpenRouter now requires reasoning.
+
+  - model_id: anthropic/claude-opus-5.5
+    temperature: 1.0
+    reasoning_effort: low
+    temperature_supported: false
+    provider: anthropic
+    display_label: claude-opus-5.5+anthropic@low-t1.0
 
   - model_id: anthropic/claude-opus-5.6
     temperature: 1.0
@@ -261,6 +283,21 @@ models:
     temperature_supported: false
     provider: anthropic
     display_label: claude-sonnet-5.5+anthropic@none-t1.0
+    active: false  # Historical run. OpenRouter now requires reasoning.
+
+  - model_id: anthropic/claude-sonnet-5.5
+    temperature: 1.0
+    reasoning_effort: low
+    temperature_supported: false
+    provider: anthropic
+    display_label: claude-sonnet-5.5+anthropic@low-t1.0
+
+  - model_id: anthropic/claude-sonnet-5.6
+    temperature: 1.0
+    reasoning_effort: low    # Anthropic requires reasoning for Sonnet 5.6.
+    temperature_supported: false
+    provider: anthropic
+    display_label: claude-sonnet-5.6+anthropic@low-t1.0
 
   - model_id: anthropic/claude-haiku-5.5
     temperature: 1.0
@@ -1194,6 +1231,49 @@ models:
     reasoning_effort: none
     provider: primeintellect/fp4
     display_label: inkling-2-mini+primeintellect@none-t0.7
+
+  - model_id: thinkingmachines/inkling-2-small
+    temperature: 0.7
+    reasoning_effort: none
+    provider: arena
+    display_label: inkling-2-small+arena@none-t0.7
+
+  # Arena comparisons are opt-in by label. Keep the default routes unchanged.
+  - model_id: google/gemini-helium
+    temperature: 0.7
+    reasoning_effort: low
+    provider: arena
+    active: false
+    display_label: gemini-helium+arena@low-t0.7
+
+  - model_id: moonshotai/kimi-k3
+    temperature: 1.0
+    reasoning_effort: none
+    temperature_supported: false
+    provider: arena
+    active: false
+    display_label: kimi-k3+arena@none-t1.0
+
+  - model_id: moonshotai/kimi-k3.1-pro
+    temperature: 0.7
+    reasoning_effort: low
+    provider: arena
+    active: false
+    display_label: kimi-k3.1-pro+arena@low-t0.7
+
+  - model_id: qwen/qwen3.8-max
+    temperature: 0.7
+    reasoning_effort: low
+    provider: arena
+    active: false
+    display_label: qwen3.8-max+arena@low-t0.7
+
+  - model_id: qwen/qwen4-max
+    temperature: 0.7
+    reasoning_effort: low
+    provider: arena
+    active: false
+    display_label: qwen4-max+arena@low-t0.7
 
   # ───────────────────────────────────────────────────────────────
   # RadixArk

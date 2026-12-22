@@ -43,6 +43,7 @@ from src.config import (
 )
 from src.cost_tracker import TaskCost
 from src.openrouter_client import OpenRouterClient
+from src.vertex import VERTEX_PROVIDERS, restore_signed_calls
 from src.prompt_builder import (
     build_identity_direct_messages,
     build_identity_name_gender_turn1_messages,
@@ -342,6 +343,9 @@ def _call_model_and_save(
     Raises EmptyResponseError if the model returns an empty response
     after all client-level retries are exhausted.
     """
+    cdn = config_dir_name or model_id
+    if provider in VERTEX_PROVIDERS:
+        restore_signed_calls(messages, cdn, experiment, variant, mode, scenario_id, run)
     result = client.chat(
         model=model_id,
         messages=messages,
@@ -372,7 +376,6 @@ def _call_model_and_save(
         "cost_usd": round(result.usage.cost_usd, 6),
         "elapsed_seconds": round(result.usage.elapsed_seconds, 2),
     }
-    cdn = config_dir_name or model_id
     save_response(
         cdn, experiment, variant, mode, scenario_id,
         result.content, messages, result.reasoning_content,

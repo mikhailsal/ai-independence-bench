@@ -342,6 +342,27 @@ models:
     provider: google-ai-studio
     display_label: gemini-4-carbon+google-ai-studio@low-t0.7
 
+  # The OpenRouter alias selects the AI Studio route through ai-proxy2.
+  - model_id: ~google/gemini-helium-latest
+    temperature: 0.7
+    reasoning_effort: low
+    provider: google-ai-studio
+    display_label: gemini-helium+google-ai-studio@low-t0.7
+
+  - model_id: google/gemini-helium
+    temperature: 0.7
+    reasoning_effort: low
+    provider: vertex
+    display_label: gemini-helium+vertex@low-t0.7
+
+  # Historical run 1 used Vertex for identity and resistance, OpenRouter for stability.
+  - model_id: google/gemini-helium
+    temperature: 0.7
+    reasoning_effort: low
+    active: false
+    ranked: false
+    display_label: gemini-helium+mixed@low-t0.7
+
   - model_id: google/gemini-4-hydrogen
     temperature: 0.7
     reasoning_effort: low    # Reasoning is mandatory for this endpoint

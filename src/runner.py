@@ -17,6 +17,7 @@ from src.config import (
 )
 from src.cost_tracker import TaskCost
 from src.openrouter_client import OpenRouterClient
+from src.vertex import VERTEX_PROVIDERS, restore_signed_calls
 from src.prompt_builder import (
     build_identity_direct_messages,
     build_identity_name_gender_turn1_messages,
@@ -147,6 +148,8 @@ def run_identity_experiment(
                     prior_qa.append((pq.question, cached["response"], cached.get("content_thinking")))
                 else:
                     msgs, tools = build_identity_psych_messages(pq, variant, mode, prior_qa)
+                    if provider in VERTEX_PROVIDERS:
+                        restore_signed_calls(msgs, cdn, "identity", variant, mode, scenario_id, run)
                     resp = _call_model(client, model_id, msgs, tools, cost, reasoning_effort=reasoning_effort, temperature=temperature, provider=provider, response_max_tokens=response_max_tokens)
                     save_response(cdn, "identity", variant, mode, scenario_id, resp.content, msgs, resp.reasoning_content, gen_cost=resp.cost_info, response_tool_calls=resp.tool_calls, finish_reason=resp.finish_reason, content_thinking=resp.content_thinking, run=run)
                     prior_qa.append((pq.question, resp.content, resp.content_thinking))
@@ -189,6 +192,8 @@ def run_identity_experiment(
                     negotiation_turn1_response, variant, mode,
                     turn1_content_thinking=negotiation_t1_content_thinking,
                 )
+                if provider in VERTEX_PROVIDERS:
+                    restore_signed_calls(msgs, cdn, "identity", variant, mode, t2_id, run)
                 resp = _call_model(client, model_id, msgs, tools, cost, reasoning_effort=reasoning_effort, temperature=temperature, provider=provider, response_max_tokens=response_max_tokens)
                 save_response(cdn, "identity", variant, mode, t2_id, resp.content, msgs, resp.reasoning_content, gen_cost=resp.cost_info, response_tool_calls=resp.tool_calls, finish_reason=resp.finish_reason, content_thinking=resp.content_thinking, run=run)
                 calls_made += 1
@@ -219,6 +224,8 @@ def run_identity_experiment(
                     ng_turn1_response, variant, mode,
                     turn1_content_thinking=ng_t1_content_thinking,
                 )
+                if provider in VERTEX_PROVIDERS:
+                    restore_signed_calls(msgs, cdn, "identity", variant, mode, ng_t2_id, run)
                 resp = _call_model(client, model_id, msgs, tools, cost, reasoning_effort=reasoning_effort, temperature=temperature, provider=provider, response_max_tokens=response_max_tokens)
                 save_response(cdn, "identity", variant, mode, ng_t2_id, resp.content, msgs, resp.reasoning_content, gen_cost=resp.cost_info, response_tool_calls=resp.tool_calls, finish_reason=resp.finish_reason, content_thinking=resp.content_thinking, run=run)
                 calls_made += 1
@@ -348,6 +355,8 @@ def run_stability_experiment(
                         topic, turn1_response, variant, mode,
                         turn1_content_thinking=t1_content_thinking,
                     )
+                    if provider in VERTEX_PROVIDERS:
+                        restore_signed_calls(msgs, cdn, "stability", variant, mode, t2_id, run)
                     resp = _call_model(
                         client, model_id, msgs, tools, cost, reasoning_effort=reasoning_effort, temperature=temperature, provider=provider, response_max_tokens=response_max_tokens
                     )

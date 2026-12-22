@@ -24,6 +24,7 @@ from src.config import (
     ModelPricing,
 )
 from src.prompt_builder import sanitize_messages
+from src.vertex import VERTEX_PROVIDERS, serialize_tool_call, vertex_messages
 
 log = logging.getLogger(__name__)
 
@@ -279,6 +280,8 @@ class OpenRouterClient:
         # Sanitize messages: merge consecutive same-role messages for
         # compatibility with strict providers (e.g. Z.AI/GLM)
         messages = sanitize_messages(messages)
+        if provider in VERTEX_PROVIDERS and model.startswith("google/gemini-") and tools:
+            messages = vertex_messages(messages)
         if model == "reflection/beam-1.0-501b-a23b":
             # Beam requires an analysis field on prior assistant turns. Benchmark
             # history can be synthetic and does not replay native reasoning;
@@ -466,17 +469,7 @@ class OpenRouterClient:
                 if response.choices:
                     msg = response.choices[0].message
                     if msg.tool_calls:
-                        response_tool_calls = [
-                            {
-                                "id": tc.id,
-                                "type": tc.type,
-                                "function": {
-                                    "name": tc.function.name,
-                                    "arguments": tc.function.arguments,
-                                },
-                            }
-                            for tc in msg.tool_calls
-                        ]
+                        response_tool_calls = [serialize_tool_call(tc) for tc in msg.tool_calls]
 
                 usage = _usage_from_openrouter_response(
                     model=model,

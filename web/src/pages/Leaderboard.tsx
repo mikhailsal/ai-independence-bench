@@ -2,6 +2,7 @@ import { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { useManifest } from '../lib/manifest';
 import { scoreColor, rankMedal } from '../lib/formatters';
+import { filterModels } from '../lib/modelSearch';
 import MetricBar from '../components/MetricBar';
 import QuestionComplexitySection from '../components/QuestionComplexitySection';
 import FormattedModelName from '../components/FormattedModelName';
@@ -15,11 +16,7 @@ export default function Leaderboard() {
     return manifest.models.filter(m => m.leaderboard);
   }, [manifest]);
 
-  const filtered = useMemo(() => {
-    if (!search.trim()) return rankedModels;
-    const q = search.toLowerCase();
-    return rankedModels.filter(m => m.label.toLowerCase().includes(q) || m.provider.toLowerCase().includes(q));
-  }, [rankedModels, search]);
+  const filtered = useMemo(() => filterModels(rankedModels, search), [rankedModels, search]);
 
   const visibleModelIds = useMemo(() => new Set(filtered.map(model => model.id)), [filtered]);
 
